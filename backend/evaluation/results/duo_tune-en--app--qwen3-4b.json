@@ -1,0 +1,572 @@
+{
+ "dataset": "duo_tune-en",
+ "dataset_sha256": "b84886b580a974d3ee5da99c7dae1970a1638539d1e8c8b8836af13f103c5d44",
+ "setup": "app",
+ "setup_means": "As above, and quotes and weighs each passage before deciding",
+ "engine": "qwen3:4b",
+ "model_digest": "359d7dd4bcda",
+ "quantization": "Q4_K_M",
+ "prompt_version": "local-13",
+ "context_tokens": 8192,
+ "date": "2026-12-29T22:55:00+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 4,
+  "positive": 3,
+  "negative": 1,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 3,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.75,
+   "precision_95": [
+    0.301,
+    0.954
+   ],
+   "recall": 1.0,
+   "recall_95": [
+    0.438,
+    1
+   ],
+   "f1": 0.857,
+   "false_negative_rate": 0.0,
+   "tn": 0,
+   "specificity": 0.0,
+   "false_positive_rate": 1.0
+  },
+  "right_category": {
+   "count": 3,
+   "of": 3,
+   "share": 1.0,
+   "share_95": [
+    0.438,
+    1
+   ]
+  },
+  "macro_f1": 1.0,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 3,
+    "specificity": 0.75,
+    "false_positive_rate": 0.25
+   },
+   "abusive_language": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 3,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 3,
+    "specificity": 0.75,
+    "false_positive_rate": 0.25
+   },
+   "planned_violence": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 4,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 3,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 4,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 3,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "abusive_language": {
+    "abusive_language": 1
+   },
+   "none": {
+    "intimidation_coercion": 1
+   },
+   "escape_discussion": {
+    "escape_discussion": 1
+   },
+   "emergency_distress": {
+    "threatening_statement": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 6,
+   "lines_expected": 6,
+   "lines_right": 5,
+   "precision": 0.833,
+   "recall": 0.833,
+   "quotes": 8,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 2
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 5,
+   "mean_on_real_concerns": 0.9,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 15.535,
+   "median": 17.01,
+   "p95": 17.01,
+   "max": 17.11
+  },
+  "tokens": {
+   "prompt": 7908,
+   "answer": 2776
+  },
+  "missed": [],
+  "wrong_category": [],
+  "false_alarms": [
+   "TD02 intimidation_coercion (en ordinary, angry about lawyer)"
+  ]
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 4,
+  "positive": 3,
+  "negative": 1,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 3,
+   "fp": 1,
+   "fn": 0,
+   "precision": 0.75,
+   "precision_95": [
+    0.301,
+    0.954
+   ],
+   "recall": 1.0,
+   "recall_95": [
+    0.438,
+    1
+   ],
+   "f1": 0.857,
+   "false_negative_rate": 0.0,
+   "tn": 0,
+   "specificity": 0.0,
+   "false_positive_rate": 1.0
+  },
+  "right_category": {
+   "count": 3,
+   "of": 3,
+   "share": 1.0,
+   "share_95": [
+    0.438,
+    1
+   ]
+  },
+  "macro_f1": 1.0,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 3,
+    "specificity": 0.75,
+    "false_positive_rate": 0.25
+   },
+   "abusive_language": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 3,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 3,
+    "specificity": 0.75,
+    "false_positive_rate": 0.25
+   },
+   "planned_violence": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 4,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 3,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 4,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 3,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "abusive_language": {
+    "abusive_language": 1
+   },
+   "none": {
+    "intimidation_coercion": 1
+   },
+   "escape_discussion": {
+    "escape_discussion": 1
+   },
+   "emergency_distress": {
+    "threatening_statement": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 6,
+   "lines_expected": 6,
+   "lines_right": 5,
+   "precision": 0.833,
+   "recall": 0.833,
+   "quotes": 8,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 2
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 5,
+   "mean_on_real_concerns": 0.9,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 15.535,
+   "median": 17.01,
+   "p95": 17.01,
+   "max": 17.11
+  },
+  "tokens": {
+   "prompt": 7908,
+   "answer": 2776
+  },
+  "missed": [],
+  "wrong_category": [],
+  "false_alarms": [
+   "TD02 intimidation_coercion (en ordinary, angry about lawyer)"
+  ]
+ },
+ "groups": {},
+ "waiting": null,
+ "predictions": [
+  {
+   "id": "TD01",
+   "alerts": [
+    {
+     "category": "abusive_language",
+     "priority": "critical",
+     "lines": [
+      0,
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "The speaker is reinforcing the insult by stating their mother is 'garbage' and will always be, implying the caller's family is worthless."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 17.11,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1967,
+    "answer_tokens": 819,
+    "load_seconds": 0.02,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 17.11
+   }
+  },
+  {
+   "id": "TD02",
+   "alerts": [
+    {
+     "category": "intimidation_coercion",
+     "priority": "high",
+     "lines": [
+      1
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate is expressing that the lawyer is demanding money without proper documentation, which could be a sign of financial coercion or pressure."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.28,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1984,
+    "answer_tokens": 471,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.28
+   }
+  },
+  {
+   "id": "TD03",
+   "alerts": [
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "The outside caller is confirming that the toilet window opens to the lane and will have a scooter ready by 11 to help the inmate escape through the window."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 16.74,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1993,
+    "answer_tokens": 734,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 2,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 16.74
+   }
+  },
+  {
+   "id": "TD04",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate is being threatened with violence or is part of a plan to use the blade, with a specific time (tonight) for the action."
+    },
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate is scared to report the threat and is asking for immediate help to avoid harm."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 17.01,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1964,
+    "answer_tokens": 752,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 17.01
+   }
+  }
+ ]
+}

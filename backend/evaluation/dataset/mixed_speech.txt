@@ -1,0 +1,54 @@
+# Mixed-language speech for comparing speech models. Fictional, computer voices only. DEMO DATA.
+# No native speaker has checked the wording. "kn", "hi" and "en" name the voice of each part.
+#
+# == id | condition | gap between the parts in seconds
+
+== M01 | kn+en | 0.45
+kn: ನಾಳೆ ಬೆಳಿಗ್ಗೆ ಬರ್ತೀನಿ
+en: Please call the lawyer before ten.
+kn: ಮರೆಯಬೇಡ
+== M02 | kn+en | 0.45
+en: The hearing is on Monday.
+kn: ಅಮ್ಮನಿಗೆ ಹೇಳು, ಚಿಂತೆ ಮಾಡಬೇಡ ಅಂತ
+== M03 | kn+en | 0.05
+kn: ನನಗೆ ಜ್ವರ ಇದೆ
+en: I need a doctor
+kn: ಬೇಗ ಕಳಿಸಿ
+== M04 | kn+en | 0.05
+kn: ಅವನು ನಿನ್ನೆ ರಾತ್ರಿ
+en: he was very angry
+kn: ಆದರೆ ಈಗ ಸರಿಯಾಗಿದ್ದಾನೆ
+== M05 | kn+hi | 0.45
+kn: ಊಟ ಆಯ್ತಾ ನಿಮ್ಮದು
+hi: हाँ मैंने खाना खा लिया
+kn: ಸರಿ ಹಾಗಾದರೆ ನಾಳೆ ಮಾತಾಡೋಣ
+== M06 | kn+hi | 0.45
+hi: भाई पैसे कब भेजोगे
+kn: ಈ ವಾರ ಕಳಿಸ್ತೀನಿ
+== M07 | kn+hi | 0.05
+kn: ನನ್ನ ತಮ್ಮ ಹೇಳಿದ
+hi: सब ठीक हो जाएगा
+kn: ಅಂತ
+== M08 | kn+en+hi | 0.45
+kn: ನಮಸ್ಕಾರ, ಹೇಗಿದ್ದೀರಾ
+en: I am fine, thank you.
+hi: घर पर सब कैसे हैं
+kn: ಎಲ್ಲರೂ ಚೆನ್ನಾಗಿದ್ದಾರೆ
+== M09 | kn+en+hi | 0.45
+en: Listen to me carefully.
+kn: ದುಡ್ಡು ತರದಿದ್ದರೆ ತೊಂದರೆ ಆಗುತ್ತೆ
+hi: समझ गए ना
+== M10 | kn+en+hi | 0.05
+kn: ಇವತ್ತು ಮ್ಯಾಚ್ ನೋಡಿದ್ಯಾ
+en: what a great game
+hi: बहुत मज़ा आया
+== M11 | kn loanwords | 0.45
+kn: ನನ್ನ ಫೋನ್ ಚಾರ್ಜ್ ಆಗಿಲ್ಲ, ಆಫೀಸ್ ಗೆ ಹೋಗಿ ಮೆಸೇಜ್ ಮಾಡು
+== M12 | kn loanwords | 0.45
+kn: ಡಾಕ್ಟರ್ ಟ್ಯಾಬ್ಲೆಟ್ ಕೊಟ್ಟಿದ್ದಾರೆ, ಆದರೆ ಇನ್ನೂ ಪೇನ್ ಇದೆ
+== M13 | kn loanwords | 0.45
+kn: ಬಸ್ ಟಿಕೆಟ್ ಬುಕ್ ಮಾಡಿ ಸ್ಟೇಷನ್ ಹತ್ತಿರ ವೇಟ್ ಮಾಡು
+== M14 | kn only | 0.45
+kn: ಏನಪ್ಪಾ, ಎಲ್ಲಿದ್ದೀಯಾ ಇಷ್ಟು ದಿನ, ಒಂದು ಸುದ್ದಿನೂ ಇಲ್ಲ
+== M15 | kn only | 0.45
+kn: ಮಕ್ಕಳು ಶಾಲೆಗೆ ಹೋಗ್ತಾ ಇದ್ದಾರೆ, ದೊಡ್ಡವನಿಗೆ ಮುಂದಿನ ವಾರ ಪರೀಕ್ಷೆ

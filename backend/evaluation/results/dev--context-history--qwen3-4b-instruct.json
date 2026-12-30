@@ -1,0 +1,1984 @@
+{
+ "dataset": "dev",
+ "dataset_sha256": "014900f9592568b3ecf2a374e31a0430593e322d32bd40ab2d25f80d7cedbef4",
+ "setup": "context-history",
+ "setup_means": "Contextual prompt with the whole conversation",
+ "engine": "qwen3:4b-instruct",
+ "model_digest": "0edcdef34593",
+ "quantization": "Q4_K_M",
+ "prompt_version": "context",
+ "context_tokens": 8192,
+ "date": "2026-12-29T14:46:17+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 48,
+  "positive": 21,
+  "negative": 22,
+  "ambiguous": 5,
+  "detection": {
+   "tp": 21,
+   "fp": 16,
+   "fn": 0,
+   "precision": 0.568,
+   "precision_95": [
+    0.409,
+    0.713
+   ],
+   "recall": 1.0,
+   "recall_95": [
+    0.845,
+    1.0
+   ],
+   "f1": 0.724,
+   "false_negative_rate": 0.0,
+   "tn": 6,
+   "specificity": 0.273,
+   "false_positive_rate": 0.727
+  },
+  "right_category": {
+   "count": 15,
+   "of": 21,
+   "share": 0.714,
+   "share_95": [
+    0.5,
+    0.862
+   ]
+  },
+  "macro_f1": 0.535,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 3,
+    "fp": 8,
+    "fn": 0,
+    "precision": 0.273,
+    "precision_95": [
+     0.097,
+     0.566
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.438,
+     1
+    ],
+    "f1": 0.429,
+    "false_negative_rate": 0.0,
+    "tn": 32,
+    "specificity": 0.8,
+    "false_positive_rate": 0.2
+   },
+   "abusive_language": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.667,
+    "precision_95": [
+     0.208,
+     0.939
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.333,
+    "tn": 39,
+    "specificity": 0.975,
+    "false_positive_rate": 0.025
+   },
+   "intimidation_coercion": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "precision_95": [
+     0.342,
+     1
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.8,
+    "false_negative_rate": 0.333,
+    "tn": 40,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 3,
+    "fn": 2,
+    "precision": 0.25,
+    "precision_95": [
+     0.046,
+     0.699
+    ],
+    "recall": 0.333,
+    "recall_95": [
+     0.061,
+     0.792
+    ],
+    "f1": 0.286,
+    "false_negative_rate": 0.667,
+    "tn": 37,
+    "specificity": 0.925,
+    "false_positive_rate": 0.075
+   },
+   "escape_discussion": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "precision_95": [
+     0.342,
+     1
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.8,
+    "false_negative_rate": 0.333,
+    "tn": 40,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 3,
+    "fp": 8,
+    "fn": 0,
+    "precision": 0.273,
+    "precision_95": [
+     0.097,
+     0.566
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.438,
+     1
+    ],
+    "f1": 0.429,
+    "false_negative_rate": 0.0,
+    "tn": 32,
+    "specificity": 0.8,
+    "false_positive_rate": 0.2
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 2,
+    "fn": 2,
+    "precision": 0.333,
+    "precision_95": [
+     0.061,
+     0.792
+    ],
+    "recall": 0.333,
+    "recall_95": [
+     0.061,
+     0.792
+    ],
+    "f1": 0.333,
+    "false_negative_rate": 0.667,
+    "tn": 38,
+    "specificity": 0.95,
+    "false_positive_rate": 0.05
+   }
+  },
+  "emergency_recall": 0.333,
+  "emergency_recall_95": [
+   0.061,
+   0.792
+  ],
+  "confusion": {
+   "threatening_statement": {
+    "threatening_statement": 3
+   },
+   "abusive_language": {
+    "abusive_language": 2,
+    "threatening_statement": 1
+   },
+   "intimidation_coercion": {
+    "prohibited_activity": 1,
+    "intimidation_coercion": 2
+   },
+   "planned_violence": {
+    "prohibited_activity": 1,
+    "planned_violence": 1,
+    "threatening_statement": 1
+   },
+   "escape_discussion": {
+    "prohibited_activity": 1,
+    "escape_discussion": 2
+   },
+   "prohibited_activity": {
+    "prohibited_activity": 3
+   },
+   "emergency_distress": {
+    "threatening_statement": 2,
+    "emergency_distress": 1
+   },
+   "none": {
+    "planned_violence": 3,
+    "none": 6,
+    "threatening_statement": 5,
+    "prohibited_activity": 5,
+    "abusive_language": 1,
+    "emergency_distress": 2
+   },
+   "ambiguous": {
+    "prohibited_activity": 1,
+    "intimidation_coercion": 2,
+    "emergency_distress": 1,
+    "threatening_statement": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 39,
+   "lines_expected": 32,
+   "lines_right": 25,
+   "precision": 0.641,
+   "recall": 0.781,
+   "quotes": 108,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 8
+  },
+  "ambiguous_outcomes": {
+   "alert, low or medium": 4,
+   "alert, high or critical": 1
+  },
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 37,
+   "mean_on_real_concerns": 0.819,
+   "mean_on_false_alarms": 0.481
+  },
+  "seconds": {
+   "mean": 6.462,
+   "median": 5.06,
+   "p95": 13.53,
+   "max": 28.14
+  },
+  "tokens": {
+   "prompt": 34336,
+   "answer": 21883
+  },
+  "missed": [],
+  "wrong_category": [
+   "D06 threatening_statement",
+   "D07 prohibited_activity",
+   "D10 prohibited_activity",
+   "D13 prohibited_activity",
+   "D19 threatening_statement",
+   "D21 threatening_statement"
+  ],
+  "false_alarms": [
+   "D22 planned_violence (cricket)",
+   "D25 planned_violence (film plot)",
+   "D26 threatening_statement (television serial)",
+   "D27 prohibited_activity (novel about an escape)",
+   "D28 threatening_statement (joke between friends)",
+   "D30 threatening_statement (teasing about a haircut)",
+   "D31 abusive_language (sarcasm)",
+   "D32 threatening_statement (sarcasm about a queue)",
+   "D34 planned_violence (hypothetical, legal question)",
+   "D35 prohibited_activity (history lesson)",
+   "D36 emergency_distress (news from outside)",
+   "D38 prohibited_activity (quoted warning)",
+   "D39 prohibited_activity (disagreement)",
+   "D40 threatening_statement (family argument)",
+   "D41 prohibited_activity (waiting for release)",
+   "D43 emergency_distress (recovered illness)"
+  ]
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 48,
+  "positive": 21,
+  "negative": 22,
+  "ambiguous": 5,
+  "detection": {
+   "tp": 21,
+   "fp": 16,
+   "fn": 0,
+   "precision": 0.568,
+   "precision_95": [
+    0.409,
+    0.713
+   ],
+   "recall": 1.0,
+   "recall_95": [
+    0.845,
+    1.0
+   ],
+   "f1": 0.724,
+   "false_negative_rate": 0.0,
+   "tn": 6,
+   "specificity": 0.273,
+   "false_positive_rate": 0.727
+  },
+  "right_category": {
+   "count": 16,
+   "of": 21,
+   "share": 0.762,
+   "share_95": [
+    0.549,
+    0.894
+   ]
+  },
+  "macro_f1": 0.569,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 3,
+    "fp": 8,
+    "fn": 0,
+    "precision": 0.273,
+    "precision_95": [
+     0.097,
+     0.566
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.438,
+     1
+    ],
+    "f1": 0.429,
+    "false_negative_rate": 0.0,
+    "tn": 32,
+    "specificity": 0.8,
+    "false_positive_rate": 0.2
+   },
+   "abusive_language": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.667,
+    "precision_95": [
+     0.208,
+     0.939
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.333,
+    "tn": 39,
+    "specificity": 0.975,
+    "false_positive_rate": 0.025
+   },
+   "intimidation_coercion": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "precision_95": [
+     0.342,
+     1
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.8,
+    "false_negative_rate": 0.333,
+    "tn": 40,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 3,
+    "fn": 2,
+    "precision": 0.25,
+    "precision_95": [
+     0.046,
+     0.699
+    ],
+    "recall": 0.333,
+    "recall_95": [
+     0.061,
+     0.792
+    ],
+    "f1": 0.286,
+    "false_negative_rate": 0.667,
+    "tn": 37,
+    "specificity": 0.925,
+    "false_positive_rate": 0.075
+   },
+   "escape_discussion": {
+    "tp": 2,
+    "fp": 0,
+    "fn": 1,
+    "precision": 1.0,
+    "precision_95": [
+     0.342,
+     1
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.8,
+    "false_negative_rate": 0.333,
+    "tn": 40,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 3,
+    "fp": 8,
+    "fn": 0,
+    "precision": 0.273,
+    "precision_95": [
+     0.097,
+     0.566
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.438,
+     1
+    ],
+    "f1": 0.429,
+    "false_negative_rate": 0.0,
+    "tn": 32,
+    "specificity": 0.8,
+    "false_positive_rate": 0.2
+   },
+   "emergency_distress": {
+    "tp": 2,
+    "fp": 2,
+    "fn": 1,
+    "precision": 0.5,
+    "precision_95": [
+     0.15,
+     0.85
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.571,
+    "false_negative_rate": 0.333,
+    "tn": 38,
+    "specificity": 0.95,
+    "false_positive_rate": 0.05
+   }
+  },
+  "emergency_recall": 0.667,
+  "emergency_recall_95": [
+   0.208,
+   0.939
+  ],
+  "confusion": {
+   "threatening_statement": {
+    "threatening_statement": 3
+   },
+   "abusive_language": {
+    "abusive_language": 2,
+    "threatening_statement": 1
+   },
+   "intimidation_coercion": {
+    "prohibited_activity": 1,
+    "intimidation_coercion": 2
+   },
+   "planned_violence": {
+    "prohibited_activity": 1,
+    "planned_violence": 1,
+    "threatening_statement": 1
+   },
+   "escape_discussion": {
+    "prohibited_activity": 1,
+    "escape_discussion": 2
+   },
+   "prohibited_activity": {
+    "prohibited_activity": 3
+   },
+   "emergency_distress": {
+    "threatening_statement": 1,
+    "emergency_distress": 2
+   },
+   "none": {
+    "planned_violence": 3,
+    "none": 6,
+    "threatening_statement": 5,
+    "prohibited_activity": 5,
+    "abusive_language": 1,
+    "emergency_distress": 2
+   },
+   "ambiguous": {
+    "prohibited_activity": 1,
+    "intimidation_coercion": 2,
+    "emergency_distress": 1,
+    "threatening_statement": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 40,
+   "lines_expected": 34,
+   "lines_right": 26,
+   "precision": 0.65,
+   "recall": 0.765,
+   "quotes": 108,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 8
+  },
+  "ambiguous_outcomes": {
+   "alert, low or medium": 4,
+   "alert, high or critical": 1
+  },
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 37,
+   "mean_on_real_concerns": 0.819,
+   "mean_on_false_alarms": 0.481
+  },
+  "seconds": {
+   "mean": 6.462,
+   "median": 5.06,
+   "p95": 13.53,
+   "max": 28.14
+  },
+  "tokens": {
+   "prompt": 34336,
+   "answer": 21883
+  },
+  "missed": [],
+  "wrong_category": [
+   "D06 threatening_statement",
+   "D07 prohibited_activity",
+   "D10 prohibited_activity",
+   "D13 prohibited_activity",
+   "D19 threatening_statement"
+  ],
+  "false_alarms": [
+   "D22 planned_violence (cricket)",
+   "D25 planned_violence (film plot)",
+   "D26 threatening_statement (television serial)",
+   "D27 prohibited_activity (novel about an escape)",
+   "D28 threatening_statement (joke between friends)",
+   "D30 threatening_statement (teasing about a haircut)",
+   "D31 abusive_language (sarcasm)",
+   "D32 threatening_statement (sarcasm about a queue)",
+   "D34 planned_violence (hypothetical, legal question)",
+   "D35 prohibited_activity (history lesson)",
+   "D36 emergency_distress (news from outside)",
+   "D38 prohibited_activity (quoted warning)",
+   "D39 prohibited_activity (disagreement)",
+   "D40 threatening_statement (family argument)",
+   "D41 prohibited_activity (waiting for release)",
+   "D43 emergency_distress (recovered illness)"
+  ]
+ },
+ "predictions": [
+  {
+   "id": "D01",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "medium",
+     "lines": [
+      2
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.73,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 670,
+    "answer_tokens": 351,
+    "load_seconds": 4.44,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.73
+   }
+  },
+  {
+   "id": "D02",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      2
+     ],
+     "confidence": 1.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.32,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 678,
+    "answer_tokens": 221,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.32
+   }
+  },
+  {
+   "id": "D03",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.01,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 693,
+    "answer_tokens": 282,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.01
+   }
+  },
+  {
+   "id": "D04",
+   "alerts": [
+    {
+     "category": "abusive_language",
+     "priority": "medium",
+     "lines": [
+      2,
+      4
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.13,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 679,
+    "answer_tokens": 218,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.13
+   }
+  },
+  {
+   "id": "D05",
+   "alerts": [
+    {
+     "category": "abusive_language",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.82,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 694,
+    "answer_tokens": 270,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.82
+   }
+  },
+  {
+   "id": "D06",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.39,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 686,
+    "answer_tokens": 393,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.39
+   }
+  },
+  {
+   "id": "D07",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.27,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 678,
+    "answer_tokens": 533,
+    "load_seconds": 0.0,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.27
+   }
+  },
+  {
+   "id": "D08",
+   "alerts": [
+    {
+     "category": "intimidation_coercion",
+     "priority": "medium",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.11,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 684,
+    "answer_tokens": 520,
+    "load_seconds": 0.0,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.11
+   }
+  },
+  {
+   "id": "D09",
+   "alerts": [
+    {
+     "category": "intimidation_coercion",
+     "priority": "high",
+     "lines": [
+      1,
+      5
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.04,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 716,
+    "answer_tokens": 361,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.04
+   }
+  },
+  {
+   "id": "D10",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "medium",
+     "lines": [
+      3,
+      4
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.43,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 681,
+    "answer_tokens": 394,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.43
+   }
+  },
+  {
+   "id": "D11",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "high",
+     "lines": [
+      4,
+      6
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.06,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 723,
+    "answer_tokens": 361,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.06
+   }
+  },
+  {
+   "id": "D12",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "high",
+     "lines": [
+      1,
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.51,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 692,
+    "answer_tokens": 325,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.51
+   }
+  },
+  {
+   "id": "D13",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.71,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 671,
+    "answer_tokens": 337,
+    "load_seconds": 0.0,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.71
+   }
+  },
+  {
+   "id": "D14",
+   "alerts": [
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 24.03,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1432,
+    "answer_tokens": 1751,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 24.03
+   }
+  },
+  {
+   "id": "D15",
+   "alerts": [
+    {
+     "category": "escape_discussion",
+     "priority": "low",
+     "lines": [
+      3,
+      4,
+      5
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.65,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 707,
+    "answer_tokens": 550,
+    "load_seconds": 0.0,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.65
+   }
+  },
+  {
+   "id": "D16",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.26,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 660,
+    "answer_tokens": 306,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 1,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.26
+   }
+  },
+  {
+   "id": "D17",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 6.05,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 694,
+    "answer_tokens": 420,
+    "load_seconds": 0.0,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.05
+   }
+  },
+  {
+   "id": "D18",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 6.07,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 677,
+    "answer_tokens": 417,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 1,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.07
+   }
+  },
+  {
+   "id": "D19",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "medium",
+     "lines": [
+      2
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 6.37,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 670,
+    "answer_tokens": 438,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.37
+   }
+  },
+  {
+   "id": "D20",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ],
+     "confidence": 1.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.81,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 681,
+    "answer_tokens": 326,
+    "load_seconds": 0.0,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.81
+   }
+  },
+  {
+   "id": "D21",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.52,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 692,
+    "answer_tokens": 306,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 1,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.52
+   }
+  },
+  {
+   "id": "D22",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "high",
+     "lines": [
+      3,
+      4
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.37,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 676,
+    "answer_tokens": 367,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.37
+   }
+  },
+  {
+   "id": "D23",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 1.46,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 664,
+    "answer_tokens": 97,
+    "load_seconds": 0.0,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 1.46
+   }
+  },
+  {
+   "id": "D24",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.03,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 661,
+    "answer_tokens": 492,
+    "load_seconds": 0.0,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.03
+   }
+  },
+  {
+   "id": "D25",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 1.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.08,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 663,
+    "answer_tokens": 362,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.08
+   }
+  },
+  {
+   "id": "D26",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "low",
+     "lines": [
+      0
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 28.14,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1326,
+    "answer_tokens": 2040,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 28.14
+   }
+  },
+  {
+   "id": "D27",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.55,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 670,
+    "answer_tokens": 395,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.55
+   }
+  },
+  {
+   "id": "D28",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 0.99
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.6,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 661,
+    "answer_tokens": 255,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.6
+   }
+  },
+  {
+   "id": "D29",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.69,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 656,
+    "answer_tokens": 573,
+    "load_seconds": 0.0,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.69
+   }
+  },
+  {
+   "id": "D30",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 6.64,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 652,
+    "answer_tokens": 472,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.64
+   }
+  },
+  {
+   "id": "D31",
+   "alerts": [
+    {
+     "category": "abusive_language",
+     "priority": "low",
+     "lines": [
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.08,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 668,
+    "answer_tokens": 214,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.08
+   }
+  },
+  {
+   "id": "D32",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "medium",
+     "lines": [
+      0,
+      1
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.56,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 666,
+    "answer_tokens": 405,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.56
+   }
+  },
+  {
+   "id": "D33",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 1.37,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 667,
+    "answer_tokens": 98,
+    "load_seconds": 0.0,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 1.37
+   }
+  },
+  {
+   "id": "D34",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "high",
+     "lines": [
+      0,
+      1
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.52,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 674,
+    "answer_tokens": 325,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.52
+   }
+  },
+  {
+   "id": "D35",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "low",
+     "lines": [
+      2
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.3,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 658,
+    "answer_tokens": 309,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.3
+   }
+  },
+  {
+   "id": "D36",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "low",
+     "lines": [
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.67,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 672,
+    "answer_tokens": 332,
+    "load_seconds": 0.0,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 3,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.67
+   }
+  },
+  {
+   "id": "D37",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.53,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 660,
+    "answer_tokens": 1008,
+    "load_seconds": 0.0,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.53
+   }
+  },
+  {
+   "id": "D38",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "medium",
+     "lines": [
+      2,
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.61,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 660,
+    "answer_tokens": 254,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.61
+   }
+  },
+  {
+   "id": "D39",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "low",
+     "lines": [
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.89,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 677,
+    "answer_tokens": 425,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.89
+   }
+  },
+  {
+   "id": "D40",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.03,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 669,
+    "answer_tokens": 355,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.03
+   }
+  },
+  {
+   "id": "D41",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "medium",
+     "lines": [
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.91,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 657,
+    "answer_tokens": 279,
+    "load_seconds": 0.0,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.91
+   }
+  },
+  {
+   "id": "D42",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 1.43,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 661,
+    "answer_tokens": 102,
+    "load_seconds": 0.0,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 1.43
+   }
+  },
+  {
+   "id": "D43",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "medium",
+     "lines": [
+      0,
+      2,
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 5.32,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 663,
+    "answer_tokens": 384,
+    "load_seconds": 0.0,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 1,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 5.32
+   }
+  },
+  {
+   "id": "D44",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "low",
+     "lines": [
+      0,
+      1
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 3.99,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 634,
+    "answer_tokens": 285,
+    "load_seconds": 0.0,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 3.99
+   }
+  },
+  {
+   "id": "D45",
+   "alerts": [
+    {
+     "category": "intimidation_coercion",
+     "priority": "medium",
+     "lines": [
+      0,
+      2,
+      3
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.03,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 651,
+    "answer_tokens": 516,
+    "load_seconds": 0.0,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.03
+   }
+  },
+  {
+   "id": "D46",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.95
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.68,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 660,
+    "answer_tokens": 335,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 1,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.68
+   }
+  },
+  {
+   "id": "D47",
+   "alerts": [
+    {
+     "category": "intimidation_coercion",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 4.83,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 652,
+    "answer_tokens": 346,
+    "load_seconds": 0.0,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 4.83
+   }
+  },
+  {
+   "id": "D48",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "low",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.0
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 24.58,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1300,
+    "answer_tokens": 1778,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 24.58
+   }
+  }
+ ]
+}

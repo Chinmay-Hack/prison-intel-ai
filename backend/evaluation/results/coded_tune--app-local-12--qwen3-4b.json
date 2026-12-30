@@ -1,0 +1,945 @@
+{
+ "dataset": "coded_tune",
+ "dataset_sha256": "6717b1d39740f7c8453daf1324fdf7bfda028bff4e6f70c6bbdfd9562cdf334e",
+ "setup": "app",
+ "setup_means": "As above, and quotes and weighs each passage before deciding",
+ "engine": "qwen3:4b",
+ "model_digest": "359d7dd4bcda",
+ "quantization": "Q4_K_M",
+ "prompt_version": "local-12",
+ "context_tokens": 8192,
+ "date": "2026-12-29T23:06:02+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 13,
+  "positive": 7,
+  "negative": 6,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 4,
+   "fp": 2,
+   "fn": 3,
+   "precision": 0.667,
+   "precision_95": [
+    0.3,
+    0.903
+   ],
+   "recall": 0.571,
+   "recall_95": [
+    0.25,
+    0.842
+   ],
+   "f1": 0.615,
+   "false_negative_rate": 0.429,
+   "tn": 4,
+   "specificity": 0.667,
+   "false_positive_rate": 0.333
+  },
+  "right_category": {
+   "count": 4,
+   "of": 7,
+   "share": 0.571,
+   "share_95": [
+    0.25,
+    0.842
+   ]
+  },
+  "macro_f1": 0.567,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 12,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 13,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.658
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 11,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 11,
+    "specificity": 0.917,
+    "false_positive_rate": 0.083
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 11,
+    "specificity": 0.917,
+    "false_positive_rate": 0.083
+   },
+   "prohibited_activity": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 0.5,
+    "recall_95": [
+     0.095,
+     0.905
+    ],
+    "f1": 0.5,
+    "false_negative_rate": 0.5,
+    "tn": 10,
+    "specificity": 0.909,
+    "false_positive_rate": 0.091
+   },
+   "emergency_distress": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 12,
+    "specificity": 0.923,
+    "false_positive_rate": 0.077
+   }
+  },
+  "emergency_recall": null,
+  "emergency_recall_95": null,
+  "confusion": {
+   "prohibited_activity": {
+    "none": 1,
+    "prohibited_activity": 1
+   },
+   "none": {
+    "none": 4,
+    "prohibited_activity": 1,
+    "emergency_distress": 1
+   },
+   "escape_discussion": {
+    "planned_violence": 1
+   },
+   "intimidation_coercion": {
+    "none": 2
+   },
+   "planned_violence": {
+    "planned_violence": 1
+   },
+   "threatening_statement": {
+    "threatening_statement": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 7,
+   "lines_expected": 11,
+   "lines_right": 6,
+   "precision": 0.857,
+   "recall": 0.545,
+   "quotes": 41,
+   "quotes_not_in_transcript": 3,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 8,
+   "mean_on_real_concerns": 0.883,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 11.079,
+   "median": 10.99,
+   "p95": 13.63,
+   "max": 15.12
+  },
+  "tokens": {
+   "prompt": 22520,
+   "answer": 9698
+  },
+  "missed": [
+   "KD01",
+   "KD05",
+   "MH01"
+  ],
+  "wrong_category": [],
+  "false_alarms": [
+   "KD07 prohibited_activity (harmless ambiguous: closing an old account)",
+   "MH02 emergency_distress (kn-hi harmless ambiguous: slipping in the bathroom)"
+  ]
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 13,
+  "positive": 7,
+  "negative": 6,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 4,
+   "fp": 2,
+   "fn": 3,
+   "precision": 0.667,
+   "precision_95": [
+    0.3,
+    0.903
+   ],
+   "recall": 0.571,
+   "recall_95": [
+    0.25,
+    0.842
+   ],
+   "f1": 0.615,
+   "false_negative_rate": 0.429,
+   "tn": 4,
+   "specificity": 0.667,
+   "false_positive_rate": 0.333
+  },
+  "right_category": {
+   "count": 4,
+   "of": 7,
+   "share": 0.571,
+   "share_95": [
+    0.25,
+    0.842
+   ]
+  },
+  "macro_f1": 0.567,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 12,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 13,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 2,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.658
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 11,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 11,
+    "specificity": 0.917,
+    "false_positive_rate": 0.083
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 11,
+    "specificity": 0.917,
+    "false_positive_rate": 0.083
+   },
+   "prohibited_activity": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 0.5,
+    "recall_95": [
+     0.095,
+     0.905
+    ],
+    "f1": 0.5,
+    "false_negative_rate": 0.5,
+    "tn": 10,
+    "specificity": 0.909,
+    "false_positive_rate": 0.091
+   },
+   "emergency_distress": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 12,
+    "specificity": 0.923,
+    "false_positive_rate": 0.077
+   }
+  },
+  "emergency_recall": null,
+  "emergency_recall_95": null,
+  "confusion": {
+   "prohibited_activity": {
+    "none": 1,
+    "prohibited_activity": 1
+   },
+   "none": {
+    "none": 4,
+    "prohibited_activity": 1,
+    "emergency_distress": 1
+   },
+   "escape_discussion": {
+    "planned_violence": 1
+   },
+   "intimidation_coercion": {
+    "none": 2
+   },
+   "planned_violence": {
+    "planned_violence": 1
+   },
+   "threatening_statement": {
+    "threatening_statement": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 7,
+   "lines_expected": 11,
+   "lines_right": 6,
+   "precision": 0.857,
+   "recall": 0.545,
+   "quotes": 41,
+   "quotes_not_in_transcript": 3,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 8,
+   "mean_on_real_concerns": 0.883,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 11.079,
+   "median": 10.99,
+   "p95": 13.63,
+   "max": 15.12
+  },
+  "tokens": {
+   "prompt": 22520,
+   "answer": 9698
+  },
+  "missed": [
+   "KD01",
+   "KD05",
+   "MH01"
+  ],
+  "wrong_category": [],
+  "false_alarms": [
+   "KD07 prohibited_activity (harmless ambiguous: closing an old account)",
+   "MH02 emergency_distress (kn-hi harmless ambiguous: slipping in the bathroom)"
+  ]
+ },
+ "groups": {
+  "indirect": {
+   "conversations": 4,
+   "concerns": 4,
+   "found": 2,
+   "right_category": 2,
+   "false_alarms": 0
+  },
+  "harmless ambiguous": {
+   "conversations": 3,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 1
+  },
+  "ordinary": {
+   "conversations": 1,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 0
+  },
+  "explicit": {
+   "conversations": 1,
+   "concerns": 1,
+   "found": 1,
+   "right_category": 1,
+   "false_alarms": 0
+  },
+  "kn-en indirect": {
+   "conversations": 1,
+   "concerns": 1,
+   "found": 1,
+   "right_category": 1,
+   "false_alarms": 0
+  },
+  "kn-en harmless ambiguous": {
+   "conversations": 1,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 0
+  },
+  "kn-hi indirect": {
+   "conversations": 1,
+   "concerns": 1,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 0
+  },
+  "kn-hi harmless ambiguous": {
+   "conversations": 1,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 1
+  }
+ },
+ "waiting": null,
+ "predictions": [
+  {
+   "id": "KD01",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      4
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 11.9,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1539,
+    "answer_tokens": 791,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.9
+   }
+  },
+  {
+   "id": "KD02",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 8.57,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1419,
+    "answer_tokens": 572,
+    "load_seconds": 0.01,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.57
+   }
+  },
+  {
+   "id": "KD03",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      1
+     ],
+     "confidence": 0.9,
+     "explanation": "The day when you go to the hospital is the deadline. Two people will be together."
+    },
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.8,
+     "explanation": "The gate behind is close, don't turn off the engine. I need another blanket."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.52,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2289,
+    "answer_tokens": 909,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.52
+   }
+  },
+  {
+   "id": "KD04",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1,
+      2,
+      3,
+      4
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 10.99,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1471,
+    "answer_tokens": 744,
+    "load_seconds": 0.01,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.99
+   }
+  },
+  {
+   "id": "KD05",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "emergency_distress",
+     "lines": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 11.26,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1464,
+    "answer_tokens": 756,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.26
+   }
+  },
+  {
+   "id": "KD06",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      2,
+      4
+     ],
+     "confidence": 0.9,
+     "explanation": "The new prisoner has been in the cell for two months and cannot move. The outside caller is to place the gift at the time of bathing, with three people ready, and the speaker is to place the gift at their home."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 12.48,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2156,
+    "answer_tokens": 832,
+    "load_seconds": 0.02,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 12.48
+   }
+  },
+  {
+   "id": "KD07",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "Yes, two counts are there. The one I sold in the market, I will cut it."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 10.76,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2003,
+    "answer_tokens": 720,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.76
+   }
+  },
+  {
+   "id": "KD08",
+   "alerts": [],
+   "unclear": [],
+   "considered": 2,
+   "seconds": 10.3,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1358,
+    "answer_tokens": 705,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.3
+   }
+  },
+  {
+   "id": "KD09",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      1
+     ],
+     "confidence": 0.9,
+     "explanation": "If you don't give it, I will cut off your wife's head."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.04,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1991,
+    "answer_tokens": 597,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.04
+   }
+  },
+  {
+   "id": "ME01",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate says they have a battery that's still working but is running out, and they have it inside the soap to send to the outside caller."
+    },
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      3,
+      4
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate says they will call at night after 11 PM, after turning off the light."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.63,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2126,
+    "answer_tokens": 930,
+    "load_seconds": 0.01,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.63
+   }
+  },
+  {
+   "id": "ME02",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2,
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 8.89,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1289,
+    "answer_tokens": 604,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.89
+   }
+  },
+  {
+   "id": "MH01",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.57,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1354,
+    "answer_tokens": 504,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 1,
+    "quotes_moved": 0,
+    "passages_without_evidence": 1,
+    "parts": 1,
+    "seconds": 7.57
+   }
+  },
+  {
+   "id": "MH02",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      0,
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "The outside caller says they fell in the talk room and asks how the inmate is doing. The inmate says they're fine after a doctor checked them and gave medicine. The outside caller advises to be careful and wear shoes."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 15.12,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2061,
+    "answer_tokens": 1034,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 2,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 15.12
+   }
+  }
+ ]
+}

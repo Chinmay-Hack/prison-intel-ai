@@ -1,0 +1,29 @@
+# Core API
+fastapi>=0.115,<1.0
+uvicorn[standard]>=0.32,<1.0
+pydantic>=2.9,<3.0
+pydantic-settings>=2.6,<3.0
+python-multipart>=0.0.18
+
+# Database
+SQLAlchemy>=2.0.36,<2.1
+psycopg[binary]>=3.2,<4.0
+
+# Security
+argon2-cffi>=23.1
+cryptography>=51,<52
+
+# Speech recognition. The two NVIDIA packages are only used when a GPU is present.
+faster-whisper>=1.2,<2.0
+nvidia-cublas-cu12>=12.9,<13; sys_platform == "win32"
+nvidia-cudnn-cu12>=9.29,<10; sys_platform == "win32"
+
+# Tells the two voices of a mixed recording apart, on the processor
+sherpa-onnx>=2.0,<3
+
+# Contextual analysis
+anthropic>=2.25,<3.0
+
+# Tests
+pytest>=8.3
+httpx>=0.27,<1.0

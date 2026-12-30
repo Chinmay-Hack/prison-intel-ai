@@ -1,0 +1,38 @@
+{
+ "alternating": {
+  "error_rate": 0.454,
+  "wrong_voice": 0.017,
+  "unknown": 0.349,
+  "missed": 0.031,
+  "invented": 0.056,
+  "seconds_per_audio_minute": 57.0,
+  "calls": 6
+ },
+ "short answers": {
+  "error_rate": 0.784,
+  "wrong_voice": 0.057,
+  "unknown": 0.621,
+  "missed": 0.021,
+  "invented": 0.084,
+  "seconds_per_audio_minute": 39.2,
+  "calls": 6
+ },
+ "interruptions": {
+  "error_rate": 0.546,
+  "wrong_voice": 0.021,
+  "unknown": 0.396,
+  "missed": 0.09,
+  "invented": 0.039,
+  "seconds_per_audio_minute": 49.0,
+  "calls": 6
+ },
+ "telephone+noise": {
+  "error_rate": 0.694,
+  "wrong_voice": 0.22,
+  "unknown": 0.363,
+  "missed": 0.034,
+  "invented": 0.077,
+  "seconds_per_audio_minute": 52.8,
+  "calls": 6
+ }
+}

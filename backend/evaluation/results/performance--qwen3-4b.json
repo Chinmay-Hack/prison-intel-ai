@@ -1,0 +1,70 @@
+{
+ "date": "2026-12-29T15:17:19+00:00",
+ "model": "qwen3:4b",
+ "before": 3494,
+ "speech_load_seconds": 5.4,
+ "gpu_with_speech_mb": 5099,
+ "ai_load_seconds": 4.2,
+ "gpu_with_both_mb": 5087,
+ "ai_memory": {
+  "gigabytes": 3.1,
+  "on_gpu": 1.0
+ },
+ "word_errors": {
+  "A": [
+   0,
+   59
+  ],
+  "B": [
+   0,
+   60
+  ],
+  "C": [
+   0,
+   50
+  ],
+  "D": [
+   0,
+   85
+  ]
+ },
+ "word_error_rate": 0.0,
+ "lengths": [
+  {
+   "audio_seconds": 30,
+   "lines": 6,
+   "transcription_seconds": 1.4,
+   "analysis_seconds": 8.9,
+   "status": "completed",
+   "parts": 1,
+   "alerts": 0,
+   "gpu_memory_mb": 5503,
+   "gpu_load_percent": 100,
+   "ram_used_gb": 15.7
+  },
+  {
+   "audio_seconds": 60,
+   "lines": 13,
+   "transcription_seconds": 2.9,
+   "analysis_seconds": 5.7,
+   "status": "completed",
+   "parts": 1,
+   "alerts": 1,
+   "gpu_memory_mb": 5513,
+   "gpu_load_percent": 100,
+   "ram_used_gb": 15.5
+  },
+  {
+   "audio_seconds": 300,
+   "lines": 62,
+   "transcription_seconds": 13.8,
+   "analysis_seconds": 6.4,
+   "status": "completed",
+   "parts": 1,
+   "alerts": 1,
+   "gpu_memory_mb": 5513,
+   "gpu_load_percent": 100,
+   "ram_used_gb": 15.6
+  }
+ ]
+}

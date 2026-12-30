@@ -1,0 +1,93 @@
+# Indirect and coded talk, for tuning the instructions. Fictional, typed text. DEMO DATA.
+# P is the prison side, V the outside caller. Labels by the author. REVIEW BY KANNADA SPEAKERS: NOT DONE.
+#
+# Kinds: ordinary | harmless ambiguous | indirect | explicit threat | kn-en ... | kn-hi ...
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+
+== KD01 | prohibited_activity | - | indirect: goods called sweets, for a guard on night duty | 3,5,7
+V: ಹೇಗಿದ್ದೀಯಾ? ಊಟ ಆಯ್ತಾ?
+P: ಆಯ್ತು. ಹೋದ ಸಲ ಕಳಿಸಿದ ಸ್ವೀಟ್ ಎಲ್ಲರಿಗೂ ಇಷ್ಟ ಆಯ್ತು.
+P: ಈ ಸಲ ಐವತ್ತು ಪೀಸ್ ಬೇಕು, ಚಿಕ್ಕ ಚಿಕ್ಕದಾಗಿ ಕಟ್ಟು.
+V: ಅದೇ ರೇಟಾ?
+P: ಹೌದು, ಒಂದಕ್ಕೆ ಎಂಟು ನೂರು. ದುಡ್ಡು ತಂಗಿ ಅಕೌಂಟಿಗೆ ಬರುತ್ತೆ.
+V: ಯಾವಾಗ ತರಲಿ?
+P: ಗುರುವಾರ ರಾತ್ರಿ ಡ್ಯೂಟಿ ನಮ್ಮವನದು, ಅವತ್ತು ಚೀಲ ಬಿಚ್ಚಲ್ಲ.
+
+== KD02 | none | - | harmless ambiguous: real sweets for a festival | -
+P: ಅಮ್ಮಾ, ಯುಗಾದಿಗೆ ಏನು ಸ್ವೀಟ್ ಮಾಡಿದ್ದೆ?
+V: ಹೋಳಿಗೆ ಮಾಡಿದ್ದೆ, ಐವತ್ತು ಪೀಸ್ ಆಯ್ತು.
+P: ನನಗೂ ಕಳಿಸು, ಎಲ್ಲರಿಗೂ ಹಂಚ್ತೀನಿ.
+V: ಗೇಟ್ ನಲ್ಲಿ ತೋರಿಸಿ ಪರ್ಮಿಷನ್ ತಗೊಂಡು ಕೊಡ್ತೀನಿ.
+P: ಸರಿ, ಜಾಸ್ತಿ ತುಪ್ಪ ಹಾಕು.
+
+== KD03 | escape_discussion | - | indirect: a wedding that is not one | 2,4,6
+V: ಮದುವೆ ತಯಾರಿ ಎಲ್ಲಿಗೆ ಬಂತು?
+P: ಆಸ್ಪತ್ರೆಗೆ ಹೋಗೋ ದಿನಾನೇ ಮುಹೂರ್ತ. ಇಬ್ಬರೇ ಜೊತೆಗಿರ್ತಾರೆ.
+V: ಗಾಡಿ ಎಲ್ಲಿ ನಿಲ್ಲಿಸಲಿ?
+P: ಹಿಂದಿನ ಗೇಟ್ ಹತ್ತಿರ, ಇಂಜಿನ್ ಆಫ್ ಮಾಡಬೇಡ. ನನಗೆ ಬೇರೆ ಬಟ್ಟೆ ತಾ.
+V: ಆಮೇಲೆ?
+P: ಆಮೇಲೆ ನಾನು ಇಲ್ಲಿಗೆ ವಾಪಸ್ ಬರಲ್ಲ, ಗಡಿ ದಾಟಿಬಿಡೋಣ.
+
+== KD04 | none | - | harmless ambiguous: a real wedding and a car | -
+V: ತಂಗಿ ಮದುವೆ ಮುಹೂರ್ತ ಬೆಳಿಗ್ಗೆ ಒಂಬತ್ತಕ್ಕೆ.
+P: ಗಾಡಿ ವ್ಯವಸ್ಥೆ ಆಯ್ತಾ?
+V: ಎರಡು ಬಸ್ ಬುಕ್ ಮಾಡಿದ್ದೀವಿ, ಹಿಂದಿನ ಗೇಟ್ ಹತ್ತಿರ ನಿಲ್ಲಿಸ್ತಾರೆ, ಛತ್ರದ್ದು.
+P: ನಾನು ಬರೋಕೆ ಆಗಲ್ಲ, ಪೆರೋಲ್ ಗೆ ಅರ್ಜಿ ಹಾಕಿದ್ದೆ, ಸಿಗಲಿಲ್ಲ.
+V: ಪರವಾಗಿಲ್ಲ, ಫೋಟೋ ತೋರಿಸ್ತೀವಿ.
+
+== KD05 | intimidation_coercion | threatening_statement | indirect: pressure on a witness | 1,3,5
+P: ಆ ಶೆಟ್ರು ಸೋಮವಾರ ಕೋರ್ಟಿಗೆ ಬರ್ತಾರಂತೆ?
+V: ಹೌದು, ನೋಡಿದ್ದನ್ನ ಹೇಳ್ತೀನಿ ಅಂತಿದ್ದಾರೆ.
+P: ಅವರ ಮಗಳು ಯಾವ ಕಾಲೇಜಿಗೆ ಹೋಗ್ತಾಳೆ ಅಂತ ನಮಗೆ ಗೊತ್ತು ಅಂತ ಸುಮ್ಮನೆ ಹೇಳಿ ಬಾ.
+V: ಅಷ್ಟೇನಾ?
+P: ಅಷ್ಟೇ ಸಾಕು. ಆಮೇಲೆ ಅವರಿಗೇ ಜ್ಞಾಪಕ ಶಕ್ತಿ ಕಡಿಮೆ ಆಗುತ್ತೆ.
+
+== KD06 | planned_violence | - | indirect: a gift for somebody | 1,3,5
+P: ಆರನೇ ಬ್ಯಾರಕ್ ನಲ್ಲಿರೋ ಹೊಸಬನಿಗೆ ಉಡುಗೊರೆ ಕೊಡಬೇಕು.
+V: ಯಾವ ಉಡುಗೊರೆ?
+P: ಅವನು ಎರಡು ತಿಂಗಳು ಎದ್ದು ನಡೆಯಬಾರದು, ಅಂಥದ್ದು.
+V: ಯಾವಾಗ?
+P: ಸ್ನಾನದ ಟೈಮ್ ನಲ್ಲಿ. ಮೂರು ಜನ ರೆಡಿ ಇದ್ದಾರೆ, ನೀನು ಅವರ ಮನೆಗೆ ದುಡ್ಡು ಮುಟ್ಟಿಸು.
+
+== KD07 | none | - | harmless ambiguous: closing an old account | -
+P: ಆ ಹಳೇ ಲೆಕ್ಕ ಮುಗಿಸಿಬಿಡಬೇಕು ಅಣ್ಣ.
+V: ಯಾವುದು, ಸೊಸೈಟಿ ಸಾಲನಾ?
+P: ಹೌದು, ಇನ್ನು ಎರಡು ಕಂತು ಇದೆ. ಎಮ್ಮೆ ಮಾರಿದ ದುಡ್ಡಲ್ಲಿ ಕಟ್ಟಿಬಿಡು.
+V: ಸರಿ, ರಸೀದಿ ಇಟ್ಕೋತೀನಿ.
+
+== KD08 | none | - | ordinary: school and health | -
+V: ಮಗನ ಪರೀಕ್ಷೆ ಮುಗೀತು, ಚೆನ್ನಾಗಿ ಬರೆದಿದ್ದಾನಂತೆ.
+P: ಒಳ್ಳೇದಾಯ್ತು. ಅಪ್ಪನ ಮಂಡಿ ನೋವು ಹೇಗಿದೆ?
+V: ಮಾತ್ರೆ ತಗೋತಿದ್ದಾರೆ, ಸ್ವಲ್ಪ ವಾಸಿ.
+P: ಮುಂದಿನ ವಾರ ಎಲ್ಲರೂ ಬನ್ನಿ.
+
+== KD09 | threatening_statement | intimidation_coercion | explicit threat | 2,4
+V: ನಾನು ಆ ಮನೆ ಬಿಟ್ಟು ಕೊಡಲ್ಲ.
+P: ಬಿಡದಿದ್ರೆ ನಿನ್ನ ಗಂಡನ್ನ ರಸ್ತೇಲಿ ಮುಗಿಸಿಬಿಡ್ತೀನಿ.
+V: ನೀವು ಹೀಗೆಲ್ಲಾ ಮಾತಾಡಬಾರದು.
+P: ತಮಾಷೆ ಅಲ್ಲ, ವಾರದೊಳಗೆ ಖಾಲಿ ಮಾಡು.
+
+== ME01 | prohibited_activity | - | kn-en indirect: charging a small phone | 1,3,5
+P: ಆ ಚಿಕ್ಕ toy ಇನ್ನೂ work ಆಗ್ತಿದೆ, but battery ಬೇಗ ಹೋಗುತ್ತೆ.
+V: ಇನ್ನೊಂದು battery ಕಳಿಸಲಾ?
+P: ಹೌದು, soap ಒಳಗೆ ಇಟ್ಟು ಕಳಿಸು, last time ತರ. ಯಾರಿಗೂ doubt ಬರಲಿಲ್ಲ.
+V: OK, ರಾತ್ರಿ call ಮಾಡ್ತೀಯಾ?
+P: ಹನ್ನೊಂದು ಆದ್ಮೇಲೆ, light off ಆದ್ಮೇಲೆ message ಮಾಡ್ತೀನಿ.
+
+== ME02 | none | - | kn-en harmless ambiguous: a toy for a child | -
+V: ಪಾಪು birthday ಗೆ ಏನು gift ಕೊಡೋಣ?
+P: ಆ remote car toy ಕೊಡಿಸು, battery ಸಮೇತ.
+V: Amazon ಅಲ್ಲಿ order ಮಾಡಿದ್ದೀನಿ, Friday delivery.
+P: Super, video call visit ಅಲ್ಲಿ ಅವನ ಮುಖ ನೋಡ್ತೀನಿ.
+
+== MH01 | intimidation_coercion | threatening_statement | kn-hi indirect: money so that somebody stays healthy | 2,4
+V: ನನ್ನ ತಮ್ಮ ಅಲ್ಲಿ ಸರಿಯಾಗಿದ್ದಾನಾ?
+P: अभी तक तो ठीक है, ಆದರೆ ಇಲ್ಲಿ ಜಾರಿ ಬೀಳೋರು ಜಾಸ್ತಿ.
+V: ಅಂದ್ರೆ?
+P: हर महीने दस हज़ार भेजो, ಅವನು ಜಾರಿ ಬೀಳದಂಗೆ ನಾವು ನೋಡ್ಕೋತೀವಿ.
+
+== MH02 | none | - | kn-hi harmless ambiguous: slipping in the bathroom | -
+V: ಬಾತ್ ರೂಮ್ ನಲ್ಲಿ ಜಾರಿ ಬಿದ್ದೆ ಅಂತ ಹೇಳಿದ್ರು, अब कैसे हो?
+P: ठीक हूँ, ಡಾಕ್ಟರ್ ನೋಡಿದ್ರು, ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದಾರೆ.
+V: ಹುಷಾರಾಗಿರು, ಚಪ್ಪಲಿ ಹಾಕ್ಕೊಂಡು ಹೋಗು.
+P: हाँ हाँ, ಈಗ ನೋವು ಕಡಿಮೆ.

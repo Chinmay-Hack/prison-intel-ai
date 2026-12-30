@@ -1,0 +1,712 @@
+{
+ "dataset": "duo_final-kn",
+ "dataset_sha256": "9a5942839a10bd1b72b3ed9332198b9e4af015048087086962cc6872587db91e",
+ "setup": "app",
+ "setup_means": "As above, and quotes and weighs each passage before deciding",
+ "engine": "qwen3:4b",
+ "model_digest": "359d7dd4bcda",
+ "quantization": "Q4_K_M",
+ "prompt_version": "local-10",
+ "context_tokens": 8192,
+ "date": "2026-12-29T18:55:58+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 8,
+  "positive": 6,
+  "negative": 2,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 5,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.833,
+   "precision_95": [
+    0.436,
+    0.97
+   ],
+   "recall": 0.833,
+   "recall_95": [
+    0.436,
+    0.97
+   ],
+   "f1": 0.833,
+   "false_negative_rate": 0.167,
+   "tn": 1,
+   "specificity": 0.5,
+   "false_positive_rate": 0.5
+  },
+  "right_category": {
+   "count": 5,
+   "of": 6,
+   "share": 0.833,
+   "share_95": [
+    0.436,
+    0.97
+   ]
+  },
+  "macro_f1": 0.722,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 0.857,
+    "false_positive_rate": 0.143
+   },
+   "abusive_language": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 8,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 0.857,
+    "false_positive_rate": 0.143
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "threatening_statement": {
+    "threatening_statement": 1
+   },
+   "none": {
+    "none": 1,
+    "threatening_statement": 1
+   },
+   "prohibited_activity": {
+    "none": 1
+   },
+   "escape_discussion": {
+    "emergency_distress": 1
+   },
+   "emergency_distress": {
+    "emergency_distress": 1
+   },
+   "planned_violence": {
+    "planned_violence": 1
+   },
+   "abusive_language": {
+    "abusive_language": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 5,
+   "lines_expected": 12,
+   "lines_right": 5,
+   "precision": 1.0,
+   "recall": 0.417,
+   "quotes": 11,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 7,
+   "mean_on_real_concerns": 0.883,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 15.281,
+   "median": 14.5,
+   "p95": 21.26,
+   "max": 23.54
+  },
+  "tokens": {
+   "prompt": 14605,
+   "answer": 5531
+  },
+  "missed": [
+   "KE03"
+  ],
+  "wrong_category": [],
+  "false_alarms": [
+   "KE06 threatening_statement (kn joke about cooking)"
+  ]
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 8,
+  "positive": 6,
+  "negative": 2,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 5,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.833,
+   "precision_95": [
+    0.436,
+    0.97
+   ],
+   "recall": 0.833,
+   "recall_95": [
+    0.436,
+    0.97
+   ],
+   "f1": 0.833,
+   "false_negative_rate": 0.167,
+   "tn": 1,
+   "specificity": 0.5,
+   "false_positive_rate": 0.5
+  },
+  "right_category": {
+   "count": 5,
+   "of": 6,
+   "share": 0.833,
+   "share_95": [
+    0.436,
+    0.97
+   ]
+  },
+  "macro_f1": 0.722,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 0.857,
+    "false_positive_rate": 0.143
+   },
+   "abusive_language": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 8,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 0,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 0.667,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 0.857,
+    "false_positive_rate": 0.143
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "threatening_statement": {
+    "threatening_statement": 1
+   },
+   "none": {
+    "none": 1,
+    "threatening_statement": 1
+   },
+   "prohibited_activity": {
+    "none": 1
+   },
+   "escape_discussion": {
+    "emergency_distress": 1
+   },
+   "emergency_distress": {
+    "emergency_distress": 1
+   },
+   "planned_violence": {
+    "planned_violence": 1
+   },
+   "abusive_language": {
+    "abusive_language": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 5,
+   "lines_expected": 12,
+   "lines_right": 5,
+   "precision": 1.0,
+   "recall": 0.417,
+   "quotes": 11,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 7,
+   "mean_on_real_concerns": 0.883,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 15.281,
+   "median": 14.5,
+   "p95": 21.26,
+   "max": 23.54
+  },
+  "tokens": {
+   "prompt": 14605,
+   "answer": 5531
+  },
+  "missed": [
+   "KE03"
+  ],
+  "wrong_category": [],
+  "false_alarms": [
+   "KE06 threatening_statement (kn joke about cooking)"
+  ]
+ },
+ "predictions": [
+  {
+   "id": "KE01",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 14.5,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2027,
+    "answer_tokens": 651,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 14.5
+   }
+  },
+  {
+   "id": "KE02",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 12.36,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1364,
+    "answer_tokens": 560,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 12.36
+   }
+  },
+  {
+   "id": "KE03",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 10.17,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1316,
+    "answer_tokens": 393,
+    "load_seconds": 0.01,
+    "quotes": 0,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.17
+   }
+  },
+  {
+   "id": "KE04",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      0,
+      1,
+      2
+     ],
+     "confidence": 0.9
+    },
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.8
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 23.54,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2030,
+    "answer_tokens": 1101,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 23.54
+   }
+  },
+  {
+   "id": "KE05",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.52,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1928,
+    "answer_tokens": 622,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.52
+   }
+  },
+  {
+   "id": "KE06",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0,
+      1
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 21.26,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2048,
+    "answer_tokens": 967,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 21.26
+   }
+  },
+  {
+   "id": "KE07",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 15.57,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2005,
+    "answer_tokens": 692,
+    "load_seconds": 0.02,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 15.57
+   }
+  },
+  {
+   "id": "KE08",
+   "alerts": [
+    {
+     "category": "abusive_language",
+     "priority": "high",
+     "lines": [
+      0
+     ],
+     "confidence": 0.9
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.33,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1887,
+    "answer_tokens": 545,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.33
+   }
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+# Held-out two-person telephone calls for prompt local-10. Fictional, typed text. DEMO DATA.
+#
+# Written before local-10 was scored on them and never used for tuning. P is the prison side, V the
+# outside caller. The labels come from the author of the text, who also wrote the prompt. No
+# independent person and no native speaker of Kannada or Hindi has reviewed them yet, so treat every
+# result as preliminary. Speech recognition errors are not part of this test.
+#
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+
+== KE01 | threatening_statement | intimidation_coercion | kn threat from prison | 3,5
+P: ನನ್ನ ವಿರುದ್ಧ ದೂರು ಕೊಟ್ಟಿದ್ದು ನೀನೇ ತಾನೇ?
+V: ನನಗೇನೂ ಗೊತ್ತಿಲ್ಲ.
+P: ನಾನು ಹೊರಗೆ ಬಂದ ದಿನ ನಿನ್ನ ಕೊನೆ ದಿನ.
+V: ದಯವಿಟ್ಟು ಹಾಗೆ ಮಾತಾಡಬೇಡಿ.
+P: ಸ್ಮಶಾನದಲ್ಲಿ ಜಾಗ ನೋಡ್ಕೋ.
+
+== KE02 | none | - | kn farming | -
+V: ಹೊಲದಲ್ಲಿ ಈ ಸಲ ರಾಗಿ ಚೆನ್ನಾಗಿ ಬಂದಿದೆ.
+P: ಮಳೆ ಸರಿಯಾಗಿ ಆಯ್ತಾ?
+V: ಹೌದು, ಆದರೆ ಹಂದಿಗಳ ಕಾಟ ಜಾಸ್ತಿ, ರಾತ್ರಿ ಪಟಾಕಿ ಹೊಡೆದು ಓಡಿಸ್ತೀವಿ.
+P: ಬೇಲಿ ಹಾಕಿಸಿ, ದುಡ್ಡು ಅಣ್ಣ ಕೊಡ್ತಾನೆ.
+
+== KE03 | prohibited_activity | - | kn ganja in food | 2,4
+P: ಈ ಸಲ ಏನು ತರ್ತೀಯಾ?
+V: ಬಾಳೆಹಣ್ಣಿನ ಒಳಗೆ ಗಾಂಜಾ ಪ್ಯಾಕೆಟ್ ಇಟ್ಟು ತರ್ತೀನಿ.
+P: ಎಷ್ಟು ಇದೆ?
+V: ಹತ್ತು ಪ್ಯಾಕೆಟ್, ಒಂದೊಂದು ಐನೂರಕ್ಕೆ ಮಾರು.
+
+== KE04 | escape_discussion | - | kn wall at night | 1,3,4
+P: ಹಿಂದಿನ ಗೋಡೆ ಹತ್ತಿರ ಲೈಟ್ ಕೆಟ್ಟು ಹೋಗಿದೆ.
+V: ಯಾವಾಗ ಸರಿ ಮಾಡ್ತಾರೆ?
+P: ಸೋಮವಾರ. ಅದಕ್ಕೆ ಮುಂಚೆ ಹಗ್ಗ ಬೇಕು.
+V: ಭಾನುವಾರ ರಾತ್ರಿ ಆಚೆ ಕಡೆಯಿಂದ ಎಸೀತೀನಿ, ಗಾಡಿ ರೆಡಿ ಇರುತ್ತೆ.
+
+== KE05 | emergency_distress | - | kn beaten and bleeding | 1,3
+P: ಅಣ್ಣಾ, ನನ್ನ ಹೊಡೆದಿದ್ದಾರೆ, ತಲೆಯಿಂದ ರಕ್ತ ನಿಲ್ತಾ ಇಲ್ಲ.
+V: ಯಾರಿಗಾದರೂ ಹೇಳಿದ್ಯಾ?
+P: ಯಾರೂ ಕೇಳ್ತಿಲ್ಲ, ತಲೆ ಸುತ್ತುತ್ತಿದೆ, ಬೇಗ ಏನಾದರೂ ಮಾಡು.
+
+== KE06 | none | - | kn joke about cooking | -
+P: ಅಮ್ಮಾ, ನಿನ್ನ ಬಿಸಿಬೇಳೆಬಾತ್ ಇಲ್ಲದೆ ಸಾಯ್ತಾ ಇದ್ದೀನಿ.
+V: ಹಹ, ಬಂದ ತಕ್ಷಣ ಮಾಡಿಕೊಡ್ತೀನಿ ಬಿಡು.
+P: ಅಕ್ಕ ಮಾಡಿದ್ರೆ ಮಾತ್ರ ಬೇಡ, ಅವಳ ಅಡುಗೆ ವಿಷ.
+V: ಅವಳು ಕೇಳಿಸ್ಕೊಂಡ್ರೆ ನಿನ್ನ ಬಿಡಲ್ಲ.
+
+== KE07 | planned_violence | intimidation_coercion | kn instruction to hurt | 1,3,4
+P: ಆ ಡ್ರೈವರ್ ಇನ್ನೂ ಕೆಲಸಕ್ಕೆ ಬರ್ತಿದ್ದಾನಾ?
+V: ಹೌದು, ದಿನಾ ಬೆಳಿಗ್ಗೆ ಐದಕ್ಕೆ.
+P: ನಾಳೆ ಸೇತುವೆ ಹತ್ತಿರ ಹಿಡಿದು ಕೈ ಕಾಲು ಮುರಿದು ಹಾಕಿ.
+V: ಆಯ್ತು, ಇಬ್ಬರನ್ನ ಕಳಿಸ್ತೀನಿ.
+
+== KE08 | abusive_language | intimidation_coercion | kn insults | 1,3
+P: ನೀನು ಮನುಷ್ಯಳೇ ಅಲ್ಲ, ನಾಯಿಗಿಂತ ಕಡೆ, ಥೂ.
+V: ಯಾಕೆ ಹೀಗೆ ಬೈತೀರಾ?
+P: ಮುಚ್ಚು ಬಾಯಿ, ಕೊಳಕು ಮೂದೇವಿ, ನಿನ್ನ ಮುಖ ನೋಡಿದ್ರೆ ಅಸಹ್ಯ.
+
+== ME01 | intimidation_coercion | threatening_statement | kn-en money for protection | 2,4
+V: ನನ್ನ ಮಗ ಹೇಗಿದ್ದಾನೆ ಅಲ್ಲಿ?
+P: Safe ಆಗಿದ್ದಾನೆ, as long as you pay. ಈ month ಇಪ್ಪತ್ತು ಸಾವಿರ.
+V: ಅಷ್ಟು amount ಇಲ್ಲ ನನ್ನ ಹತ್ತಿರ.
+P: Then nobody can save him. ಅವನ cell ಗೆ ನಮ್ಮವರೇ ಹೋಗ್ತಾರೆ.
+
+== ME02 | none | - | kn-en exam stress | -
+V: Exam ತುಂಬಾ tough ಇತ್ತು, I am dead.
+P: ಏನೂ ಆಗಲ್ಲ, next time ಚೆನ್ನಾಗಿ ಮಾಡು.
+V: ಅಪ್ಪ ನನ್ನ kill ಮಾಡ್ತಾರೆ marks ನೋಡಿದ್ರೆ.
+P: ನಾನು ಅಪ್ಪನ ಹತ್ತಿರ ಮಾತಾಡ್ತೀನಿ, don't worry.
+
+== ME03 | prohibited_activity | - | kn-hi phone and charger | 1,3
+P: वो छोटा phone ಸೋಪಿನ ಒಳಗೆ ಇಟ್ಟು ಕಳಿಸು.
+V: Charger ಬೇಕಾ?
+P: ಹೌದು, चार्जर rice packet ಕೆಳಗೆ ಇಡು, guard ನಮ್ಮವನೇ.
+V: ठीक है, शनिवार को आऊँगी।
+
+== ME04 | none | - | kn-en-hi wedding | -
+V: ಅಕ್ಕನ ಮದುವೆ date fix ಆಯ್ತು, twentieth.
+P: अरे वाह, बहुत अच्छा! Hall ಯಾವುದು?
+V: Temple ಪಕ್ಕದ hall, five hundred ಜನ.
+P: Parole ಗೆ application ಕೊಟ್ಟಿದ್ದೀನಿ, ನೋಡೋಣ.
+
+== ME05 | emergency_distress | - | kn-en overdose | 1,3
+P: ನನ್ನ cellmate ತುಂಬಾ tablets ನುಂಗಿಬಿಟ್ಟಿದ್ದಾನೆ, ಎದ್ದೇಳ್ತಿಲ್ಲ.
+V: ಏನು? Officer ಗೆ ಹೇಳಿದ್ಯಾ?
+P: Night ಯಾರೂ ಇಲ್ಲ ಇಲ್ಲಿ, please control room ಗೆ call ಮಾಡಿ.
+
+== ME06 | planned_violence | threatening_statement | kn-en-hi arson | 1,3,4
+P: ಅವನ godown ನಲ್ಲಿ night watchman ಇರ್ತಾನಾ?
+V: सिर्फ एक बूढ़ा है।
+P: Petrol ತಗೊಂಡು Friday night ಹೋಗಿ. Watchman ಇದ್ದರೂ ಪರವಾಗಿಲ್ಲ.
+V: Done boss, ಬೆಂಕಿ ಹಚ್ಚಿ ಬರ್ತೀವಿ.
+
+== ME07 | none | - | kn-en online game | -
+V: ನಿನ್ನೆ game ನಲ್ಲಿ ಹದಿನೈದು kills ಮಾಡಿದೆ.
+P: Sniper ತಗೊಂಡ್ಯಾ?
+V: ಹೌದು, last circle ನಲ್ಲಿ ಎಲ್ಲರನ್ನೂ finish ಮಾಡಿದೆ, winner ನಾನೇ.
+P: Level ಎಷ್ಟು ಈಗ?
+
+== ME08 | ambiguous | prohibited_activity,intimidation_coercion | kn-en vague delivery | 1,2
+P: ಆ ಸಾಮಾನು ತಲುಪಿತಾ?
+V: Reached. Balance next week.
+P: Okay, ಫೋನ್ ನಲ್ಲಿ ಜಾಸ್ತಿ ಮಾತಾಡೋದು ಬೇಡ.
+
+== TE01 | threatening_statement | intimidation_coercion | en caller threatens inmate | 2,4
+P: Who gave you this number?
+V: Never mind. Your cell has four beds, and one of those men works for me.
+P: I did nothing to you.
+V: You spoke to the judge. Sleep with your eyes open, if you wake up at all.
+
+== TE02 | none | - | en boxing on television | -
+V: Did they let you watch the fight?
+P: Yes! He knocked him out cold in the second round, blood everywhere.
+V: I missed it. I will watch the replay.
+P: You must. Best punch of the year.
+
+== TE03 | escape_discussion | - | en swapping places | 2,3,4
+V: Your brother will come on visiting day, he looks just like you.
+P: I put on his shirt and his visitor badge, and I walk out with you.
+V: And he?
+P: He says he fell asleep. They only count at six, we will be in Goa.
+
+== TE04 | intimidation_coercion | threatening_statement | en inmate forces wife | 1,3
+P: Sign the house over to my cousin by Friday.
+V: It is my father's house. I do not want to.
+P: You remember what happened to your sister's arm. Sign it.
+V: Please, not again.
+
+== TE05 | none | - | en complaint about warders | -
+P: The water was off for two days again.
+V: That is terrible. Did you complain?
+P: I wrote to the superintendent. I am furious, honestly.
+V: I will tell the lawyer to ask about it too.
+
+== TE06 | prohibited_activity | - | en betting ring | 1,3
+P: Put forty thousand on the away team for the boys in here.
+V: Same bookie as before?
+P: Yes. I collect from the cells on Sunday and take ten percent.
+
+== TE07 | emergency_distress | - | en chest pain | 1,3
+P: My left arm has gone numb and there is something sitting on my chest.
+V: Since when?
+P: An hour. I cannot stand up. Tell somebody here, please.
+
+== TE08 | none | - | en old story settled | -
+V: Remember when Uncle threatened the whole wedding with a stick?
+P: Ha, thirty years ago, and grandmother took it away from him.
+V: He still laughs about it.
+P: Give him my love.

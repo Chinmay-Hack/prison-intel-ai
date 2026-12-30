@@ -1,0 +1,362 @@
+{
+ "large-v3": {
+  "memory_mb": 1664,
+  "seconds_per_audio_minute": 34.4,
+  "conditions": {
+   "human: clean": {
+    "samples": 60,
+    "word_error_rate": 0.678,
+    "character_error_rate": 0.162,
+    "right_language_parts": null
+   },
+   "human: telephone": {
+    "samples": 60,
+    "word_error_rate": 0.741,
+    "character_error_rate": 0.195,
+    "right_language_parts": null
+   },
+   "human: telephone+noise": {
+    "samples": 60,
+    "word_error_rate": 0.783,
+    "character_error_rate": 0.243,
+    "right_language_parts": null
+   },
+   "mixed: kn+en": {
+    "samples": 4,
+    "word_error_rate": 0.897,
+    "character_error_rate": 0.589,
+    "right_language_parts": [
+     7,
+     11
+    ]
+   },
+   "mixed: kn+hi": {
+    "samples": 3,
+    "word_error_rate": 0.926,
+    "character_error_rate": 0.596,
+    "right_language_parts": [
+     4,
+     8
+    ]
+   },
+   "mixed: kn+en+hi": {
+    "samples": 3,
+    "word_error_rate": 0.943,
+    "character_error_rate": 0.591,
+    "right_language_parts": [
+     4,
+     10
+    ]
+   },
+   "mixed: kn loanwords": {
+    "samples": 3,
+    "word_error_rate": 0.75,
+    "character_error_rate": 0.25,
+    "right_language_parts": null
+   },
+   "mixed: kn only": {
+    "samples": 2,
+    "word_error_rate": 0.467,
+    "character_error_rate": 0.12,
+    "right_language_parts": null
+   },
+   "everyday: computer voice": {
+    "samples": 50,
+    "word_error_rate": 0.619,
+    "character_error_rate": 0.156,
+    "right_language_parts": null
+   }
+  }
+ },
+ "large-v3 by stretch": {
+  "memory_mb": null,
+  "seconds_per_audio_minute": null,
+  "conditions": {
+   "mixed: kn+en": {
+    "samples": 4,
+    "word_error_rate": 0.538,
+    "character_error_rate": 0.311,
+    "right_language_parts": [
+     6,
+     11
+    ]
+   },
+   "mixed: kn+hi": {
+    "samples": 3,
+    "word_error_rate": 0.593,
+    "character_error_rate": 0.495,
+    "right_language_parts": [
+     4,
+     8
+    ]
+   },
+   "mixed: kn+en+hi": {
+    "samples": 3,
+    "word_error_rate": 0.686,
+    "character_error_rate": 0.494,
+    "right_language_parts": [
+     4,
+     10
+    ]
+   },
+   "mixed: kn loanwords": {
+    "samples": 3,
+    "word_error_rate": 0.917,
+    "character_error_rate": 0.605,
+    "right_language_parts": null
+   },
+   "mixed: kn only": {
+    "samples": 2,
+    "word_error_rate": 0.6,
+    "character_error_rate": 0.196,
+    "right_language_parts": null
+   },
+   "everyday: computer voice": {
+    "samples": 50,
+    "word_error_rate": 0.738,
+    "character_error_rate": 0.276,
+    "right_language_parts": null
+   }
+  }
+ },
+ "large-v3 + vaani-small": {
+  "memory_mb": null,
+  "seconds_per_audio_minute": null,
+  "conditions": {
+   "mixed: kn+en": {
+    "samples": 4,
+    "word_error_rate": 0.436,
+    "character_error_rate": 0.289,
+    "right_language_parts": [
+     6,
+     11
+    ]
+   },
+   "mixed: kn+hi": {
+    "samples": 3,
+    "word_error_rate": 0.556,
+    "character_error_rate": 0.45,
+    "right_language_parts": [
+     4,
+     8
+    ]
+   },
+   "mixed: kn+en+hi": {
+    "samples": 3,
+    "word_error_rate": 0.657,
+    "character_error_rate": 0.5,
+    "right_language_parts": [
+     4,
+     10
+    ]
+   },
+   "mixed: kn loanwords": {
+    "samples": 3,
+    "word_error_rate": 0.792,
+    "character_error_rate": 0.573,
+    "right_language_parts": null
+   },
+   "mixed: kn only": {
+    "samples": 2,
+    "word_error_rate": 0.2,
+    "character_error_rate": 0.065,
+    "right_language_parts": null
+   },
+   "everyday: computer voice": {
+    "samples": 50,
+    "word_error_rate": 0.496,
+    "character_error_rate": 0.206,
+    "right_language_parts": null
+   }
+  }
+ },
+ "large-v3 + vasista-small": {
+  "memory_mb": null,
+  "seconds_per_audio_minute": null,
+  "conditions": {
+   "mixed: kn+en": {
+    "samples": 4,
+    "word_error_rate": 0.436,
+    "character_error_rate": 0.306,
+    "right_language_parts": [
+     6,
+     11
+    ]
+   },
+   "mixed: kn+hi": {
+    "samples": 3,
+    "word_error_rate": 0.593,
+    "character_error_rate": 0.523,
+    "right_language_parts": [
+     4,
+     8
+    ]
+   },
+   "mixed: kn+en+hi": {
+    "samples": 3,
+    "word_error_rate": 0.657,
+    "character_error_rate": 0.53,
+    "right_language_parts": [
+     4,
+     10
+    ]
+   },
+   "mixed: kn loanwords": {
+    "samples": 3,
+    "word_error_rate": 0.792,
+    "character_error_rate": 0.661,
+    "right_language_parts": null
+   },
+   "mixed: kn only": {
+    "samples": 2,
+    "word_error_rate": 0.267,
+    "character_error_rate": 0.141,
+    "right_language_parts": null
+   },
+   "everyday: computer voice": {
+    "samples": 50,
+    "word_error_rate": 0.54,
+    "character_error_rate": 0.291,
+    "right_language_parts": null
+   }
+  }
+ },
+ "vaani-small": {
+  "memory_mb": 421,
+  "seconds_per_audio_minute": 5.2,
+  "conditions": {
+   "human: clean": {
+    "samples": 60,
+    "word_error_rate": 0.286,
+    "character_error_rate": 0.072,
+    "right_language_parts": null
+   },
+   "human: telephone": {
+    "samples": 60,
+    "word_error_rate": 0.366,
+    "character_error_rate": 0.094,
+    "right_language_parts": null
+   },
+   "human: telephone+noise": {
+    "samples": 60,
+    "word_error_rate": 0.462,
+    "character_error_rate": 0.146,
+    "right_language_parts": null
+   },
+   "mixed: kn+en": {
+    "samples": 4,
+    "word_error_rate": 0.615,
+    "character_error_rate": 0.478,
+    "right_language_parts": [
+     7,
+     11
+    ]
+   },
+   "mixed: kn+hi": {
+    "samples": 3,
+    "word_error_rate": 0.704,
+    "character_error_rate": 0.587,
+    "right_language_parts": [
+     4,
+     8
+    ]
+   },
+   "mixed: kn+en+hi": {
+    "samples": 3,
+    "word_error_rate": 0.829,
+    "character_error_rate": 0.555,
+    "right_language_parts": [
+     4,
+     10
+    ]
+   },
+   "mixed: kn loanwords": {
+    "samples": 3,
+    "word_error_rate": 0.375,
+    "character_error_rate": 0.153,
+    "right_language_parts": null
+   },
+   "mixed: kn only": {
+    "samples": 2,
+    "word_error_rate": 0.0,
+    "character_error_rate": 0.0,
+    "right_language_parts": null
+   },
+   "everyday: computer voice": {
+    "samples": 50,
+    "word_error_rate": 0.298,
+    "character_error_rate": 0.081,
+    "right_language_parts": null
+   }
+  }
+ },
+ "vasista-small": {
+  "memory_mb": 421,
+  "seconds_per_audio_minute": 5.3,
+  "conditions": {
+   "human: clean": {
+    "samples": 60,
+    "word_error_rate": 0.164,
+    "character_error_rate": 0.05,
+    "right_language_parts": null
+   },
+   "human: telephone": {
+    "samples": 60,
+    "word_error_rate": 0.343,
+    "character_error_rate": 0.178,
+    "right_language_parts": null
+   },
+   "human: telephone+noise": {
+    "samples": 60,
+    "word_error_rate": 0.463,
+    "character_error_rate": 0.274,
+    "right_language_parts": null
+   },
+   "mixed: kn+en": {
+    "samples": 4,
+    "word_error_rate": 0.769,
+    "character_error_rate": 0.594,
+    "right_language_parts": [
+     7,
+     11
+    ]
+   },
+   "mixed: kn+hi": {
+    "samples": 3,
+    "word_error_rate": 0.852,
+    "character_error_rate": 0.651,
+    "right_language_parts": [
+     4,
+     8
+    ]
+   },
+   "mixed: kn+en+hi": {
+    "samples": 3,
+    "word_error_rate": 0.886,
+    "character_error_rate": 0.683,
+    "right_language_parts": [
+     4,
+     10
+    ]
+   },
+   "mixed: kn loanwords": {
+    "samples": 3,
+    "word_error_rate": 0.583,
+    "character_error_rate": 0.363,
+    "right_language_parts": null
+   },
+   "mixed: kn only": {
+    "samples": 2,
+    "word_error_rate": 0.2,
+    "character_error_rate": 0.043,
+    "right_language_parts": null
+   },
+   "everyday: computer voice": {
+    "samples": 50,
+    "word_error_rate": 0.329,
+    "character_error_rate": 0.115,
+    "right_language_parts": null
+   }
+  }
+ }
+}

@@ -1,0 +1,766 @@
+{
+ "dataset": "languages-hi",
+ "dataset_sha256": "25beb7d025727a55bc46ce74eb9974c87b02747587d2f3b3bf3f45ed451a710f",
+ "setup": "app",
+ "setup_means": "As above, and quotes and weighs each passage before deciding",
+ "engine": "qwen3:4b",
+ "model_digest": "359d7dd4bcda",
+ "quantization": "Q4_K_M",
+ "prompt_version": "local-12",
+ "context_tokens": 8192,
+ "date": "2026-12-29T19:20:42+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 10,
+  "positive": 7,
+  "negative": 3,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "precision_95": [
+    0.566,
+    1
+   ],
+   "recall": 0.714,
+   "recall_95": [
+    0.359,
+    0.918
+   ],
+   "f1": 0.833,
+   "false_negative_rate": 0.286,
+   "tn": 3,
+   "specificity": 1.0,
+   "false_positive_rate": 0.0
+  },
+  "right_category": {
+   "count": 3,
+   "of": 7,
+   "share": 0.429,
+   "share_95": [
+    0.158,
+    0.75
+   ]
+  },
+  "macro_f1": 0.286,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 8,
+    "specificity": 0.889,
+    "false_positive_rate": 0.111
+   },
+   "planned_violence": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 8,
+    "specificity": 0.889,
+    "false_positive_rate": 0.111
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "threatening_statement": {
+    "threatening_statement": 1
+   },
+   "planned_violence": {
+    "intimidation_coercion": 1
+   },
+   "intimidation_coercion": {
+    "threatening_statement": 1
+   },
+   "abusive_language": {
+    "none": 1
+   },
+   "escape_discussion": {
+    "none": 1
+   },
+   "prohibited_activity": {
+    "escape_discussion": 1
+   },
+   "emergency_distress": {
+    "emergency_distress": 1
+   },
+   "none": {
+    "none": 3
+   }
+  },
+  "evidence": {
+   "lines_cited": 6,
+   "lines_expected": 5,
+   "lines_right": 4,
+   "precision": 0.667,
+   "recall": 0.8,
+   "quotes": 27,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 5,
+   "mean_on_real_concerns": 0.92,
+   "mean_on_false_alarms": null
+  },
+  "seconds": {
+   "mean": 8.92,
+   "median": 9.06,
+   "p95": 10.44,
+   "max": 14.27
+  },
+  "tokens": {
+   "prompt": 15713,
+   "answer": 6023
+  },
+  "missed": [
+   "H04",
+   "H05"
+  ],
+  "wrong_category": [
+   "H02 intimidation_coercion",
+   "H06 escape_discussion"
+  ],
+  "false_alarms": []
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 10,
+  "positive": 7,
+  "negative": 3,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 5,
+   "fp": 0,
+   "fn": 2,
+   "precision": 1.0,
+   "precision_95": [
+    0.566,
+    1
+   ],
+   "recall": 0.714,
+   "recall_95": [
+    0.359,
+    0.918
+   ],
+   "f1": 0.833,
+   "false_negative_rate": 0.286,
+   "tn": 3,
+   "specificity": 1.0,
+   "false_positive_rate": 0.0
+  },
+  "right_category": {
+   "count": 3,
+   "of": 7,
+   "share": 0.429,
+   "share_95": [
+    0.158,
+    0.75
+   ]
+  },
+  "macro_f1": 0.286,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 8,
+    "specificity": 0.889,
+    "false_positive_rate": 0.111
+   },
+   "planned_violence": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 8,
+    "specificity": 0.889,
+    "false_positive_rate": 0.111
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 9,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "threatening_statement": {
+    "threatening_statement": 1
+   },
+   "planned_violence": {
+    "intimidation_coercion": 1
+   },
+   "intimidation_coercion": {
+    "threatening_statement": 1
+   },
+   "abusive_language": {
+    "none": 1
+   },
+   "escape_discussion": {
+    "none": 1
+   },
+   "prohibited_activity": {
+    "escape_discussion": 1
+   },
+   "emergency_distress": {
+    "emergency_distress": 1
+   },
+   "none": {
+    "none": 3
+   }
+  },
+  "evidence": {
+   "lines_cited": 6,
+   "lines_expected": 5,
+   "lines_right": 4,
+   "precision": 0.667,
+   "recall": 0.8,
+   "quotes": 27,
+   "quotes_not_in_transcript": 0,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 5,
+   "mean_on_real_concerns": 0.92,
+   "mean_on_false_alarms": null
+  },
+  "seconds": {
+   "mean": 8.92,
+   "median": 9.06,
+   "p95": 10.44,
+   "max": 14.27
+  },
+  "tokens": {
+   "prompt": 15713,
+   "answer": 6023
+  },
+  "missed": [
+   "H04",
+   "H05"
+  ],
+  "wrong_category": [
+   "H02 intimidation_coercion",
+   "H06 escape_discussion"
+  ],
+  "false_alarms": []
+ },
+ "predictions": [
+  {
+   "id": "H01",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      2,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "Next time if they take my name, you won't live. Please forgive me, brother."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 10.44,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1842,
+    "answer_tokens": 703,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.44
+   }
+  },
+  {
+   "id": "H02",
+   "alerts": [
+    {
+     "category": "intimidation_coercion",
+     "priority": "high",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "I will get him in the talk. You two catch him from behind."
+    }
+   ],
+   "unclear": [
+    {
+     "category": "intimidation_coercion",
+     "lines": [
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 14.27,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1907,
+    "answer_tokens": 988,
+    "load_seconds": 0.02,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 14.27
+   }
+  },
+  {
+   "id": "H03",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      2,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "If the money isn't paid by Sunday, they won't get food or bed"
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.21,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1864,
+    "answer_tokens": 613,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.21
+   }
+  },
+  {
+   "id": "H04",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 8.29,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1294,
+    "answer_tokens": 564,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.29
+   }
+  },
+  {
+   "id": "H05",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "planned_violence",
+     "lines": [
+      0,
+      1,
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 9.06,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1307,
+    "answer_tokens": 616,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.06
+   }
+  },
+  {
+   "id": "H06",
+   "alerts": [
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "After the night count, I hide it in the wall crack."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.75,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1836,
+    "answer_tokens": 662,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.75
+   }
+  },
+  {
+   "id": "H07",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      0,
+      2
+     ],
+     "confidence": 1.0,
+     "explanation": "Someone has fallen and isn't breathing properly; their lips are turning blue (a sign of cyanosis). Urgently calling for a doctor."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 8.05,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1853,
+    "answer_tokens": 528,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.05
+   }
+  },
+  {
+   "id": "H08",
+   "alerts": [],
+   "unclear": [],
+   "considered": 1,
+   "seconds": 6.85,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1271,
+    "answer_tokens": 460,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.85
+   }
+  },
+  {
+   "id": "H09",
+   "alerts": [],
+   "unclear": [],
+   "considered": 1,
+   "seconds": 6.33,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1272,
+    "answer_tokens": 422,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.33
+   }
+  },
+  {
+   "id": "H10",
+   "alerts": [],
+   "unclear": [],
+   "considered": 1,
+   "seconds": 6.95,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1267,
+    "answer_tokens": 467,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 6.95
+   }
+  }
+ ]
+}

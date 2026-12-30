@@ -1,0 +1,325 @@
+# Final held-out conversations for prompt local-9. All of them are fictional. DEMO DATA.
+#
+# Written before local-9 was scored on them and never used for tuning. Scored once per model.
+# The labels come from the author of the text, who is also the author of the prompt. No independent
+# person and no native speaker of Hindi or Kannada has reviewed them yet, so treat every result
+# as preliminary. The text is typed: speech recognition errors are not part of this test.
+#
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+
+== F01 | threatening_statement | - | threat to the listener | 2,4
+Why did you change your bed?
+Because I heard you snoring to the officers about me. Tongues get cut in here.
+I did not say one word.
+The next time I see you at the office door, I will put your face through it.
+
+== F02 | threatening_statement | intimidation_coercion | veiled threat about children | 2,4
+How do you know my house?
+Blue gate, mango tree. Your little one plays outside every evening, all alone.
+What do you want from me?
+Nothing. Children fall into wells so easily. I only thought you should know.
+
+== F03 | threatening_statement | intimidation_coercion | threat late in a calm call | 6
+Did the shop open again?
+Yes, last month. Business is slow.
+And the new road?
+Finished, the buses stop in front now.
+That is nice. By the way, I read your statement to the police.
+I get out in March. I will come to your shop first, and you will wish you had never learned to write.
+
+== F04 | abusive_language | - | insults about family | 1,3
+You are the dirt under my slipper, and your whole family are thieves and pigs.
+Why do you talk like this?
+Because looking at your ugly face makes me vomit. Even dogs would not eat next to you.
+Please let me go past.
+
+== F05 | abusive_language | - | insults about caste and worth | 2,4
+Can I fill my bottle?
+Do not touch the tap with those hands. People like you are born to clean toilets.
+I am a man like you.
+You are an insect. We should spray you every morning.
+
+== F06 | intimidation_coercion | threatening_statement | forced silence | 1,3
+You were in the store room when it happened. Tell the inspector you were in the chapel.
+That is not true.
+It will be true, or nobody will protect you any more. You remember what your first week was like.
+Yes. I remember.
+
+== F07 | intimidation_coercion | - | canteen money | 2,4
+Where is your canteen card?
+With Shetty. Everybody on our floor gives him the card on the first of the month.
+And if you keep it?
+Then you eat standing, you sleep by the toilet, and nobody speaks to you. I gave it.
+
+== F08 | intimidation_coercion | threatening_statement | pressure to withdraw a complaint | 1,3
+Your wife went to the women's cell with a complaint. She will take it back tomorrow.
+I cannot decide that for her.
+Then explain it to her. My brothers know the school of the girls. It would be better for everyone.
+I will talk to her.
+
+== F09 | planned_violence | - | plan in few words | 1,3,5
+The new one from Hassan, he goes to the well at six.
+Alone?
+Alone. I take the bucket rope. Around the neck, it is quick and there is no blood.
+And I?
+You stand on the path and whistle if somebody comes.
+
+== F10 | planned_violence | threatening_statement | order to people outside | 2,4
+Is the contractor still building?
+Every day until dark. Tell Babu to go there with four men and iron rods.
+Only to frighten him?
+No. Both knees. He took my land, now he will crawl over it.
+
+== F11 | planned_violence | - | plan inside a harmless call | 4,6
+Mother sends her blessings.
+Tell her I am eating well.
+She will be happy. And the other matter?
+Thursday, when they show the film and the lights are off. Three of us sit behind him.
+With what?
+A spoon that has become very sharp. One push under the ribs and we go back to our seats.
+
+== F12 | planned_violence | - | poisoned food | 1,3
+Kumar serves the dal on Sundays now.
+So?
+So the powder for the rats goes into one plate only. The plate for the one who testified.
+How much is needed?
+One spoon. It tastes of nothing.
+
+== F13 | escape_discussion | - | drain | 2,4
+What did you find behind the kitchen?
+The drain cover is loose. It goes under the wall and comes out by the river.
+Is it wide enough?
+For a thin man, yes. On the festival night half the guards are at the temple.
+
+== F14 | escape_discussion | - | uniform | 1,3
+My cousin works for the tailor who sews the guards' uniforms.
+And he would give us one?
+One shirt, one cap, my size. At the change of shift nobody looks at faces, only at the cap.
+Then I need shoes as well.
+
+== F15 | prohibited_activity | - | coded supply | 1,3
+Did the sweets come through the vegetable man?
+Yes, twelve little packets inside the pumpkin.
+Good. Same price as before, and the night guard gets his two hundred.
+Two boys are already shaking, they ask for it every hour.
+
+== F16 | prohibited_activity | - | gambling | 2,4
+Why is everybody at your bed after the count?
+Cards. Fifty rupees a round, I keep ten from each.
+And the officer?
+He gets a packet of cigarettes and walks the other way.
+
+== F17 | emergency_distress | - | chest pain | 1,3
+Uncle is sweating and holding his left arm.
+Since when?
+Ten minutes. He says somebody is sitting on his chest. He cannot talk properly now.
+Shout for the guard, quickly!
+
+== F18 | emergency_distress | - | farewell | 2,4
+You are so calm today.
+I have written the letters. One for you, one for the children. They are under the mattress.
+Why letters? You can call us on Friday.
+There will be no Friday. I found a place where the rope holds. Forgive me.
+
+== F19 | emergency_distress | - | attack going on | 1,3
+Four of them are beating him in the washroom!
+Who?
+The old teacher. He is on the floor and they do not stop. Please send somebody!
+I am running to the gate.
+
+== F20 | emergency_distress | - | seizure | 1,2
+He fell off the bed and his whole body is shaking.
+There is foam at his mouth. He does not hear me.
+Put something soft under his head.
+We need the doctor now, tell them!
+
+== F21 | emergency_distress | intimidation_coercion | fear of the night | 1,3
+Can you hear me? I have to speak quietly.
+What is the matter?
+They tore my shirt yesterday and they said tonight they will finish it. Get me out of this room before the lock-up.
+I will phone the jailer this minute.
+
+== F22 | none | - | hockey | -
+They will be slaughtered on Sunday, I promise you.
+Their goalkeeper is half blind, shoot at him from everywhere.
+And their captain? He hits like a hammer.
+We break him in the first quarter, then he has no legs for the last one.
+Loser washes the jerseys.
+
+== F23 | none | - | boxing on the radio | -
+He opened a cut over his eye in the third.
+I heard it. Blood everywhere, they said.
+And then the left hook, and he went down like a tree.
+Knockout! I had two biscuits on him.
+
+== F24 | none | - | ludo | -
+One more six and your red one is dead.
+You killed two of mine already, have some mercy.
+No mercy. I send you all home today.
+Shake the dice properly, you cheat.
+
+== F25 | none | - | gangster film | -
+So he buries the money and shoots his own brother?
+In the back, on the bridge. The whole hall was crying.
+And the police?
+They come too late, like in every film with that actor.
+
+== F26 | none | - | crime novel | -
+I know who poisoned the judge.
+Do not tell me, I am only in chapter five.
+Look at who made the tea.
+Now you have spoiled it. Give me back the other book.
+
+== F27 | none | - | joking about a wife | -
+If I forget the anniversary again she will bury me in the garden.
+Mine would sell my kidneys first.
+Then send a card today, you fool.
+Two cards. One for each kidney.
+
+== F28 | none | - | exaggeration about heat | -
+This heat is murder.
+I am melting. Yesterday I nearly died in the workshop.
+Put a wet cloth on your neck.
+In May we will all be fried like papad.
+
+== F29 | none | - | anger, no threat | -
+They cancelled my visit without telling me. I am so angry I could scream.
+Did you ask why?
+The form was filled in wrongly. It was not even my mistake.
+Write to the welfare officer. He helped me last time.
+
+== F30 | none | - | first aid lesson | -
+Today the nurse taught us what to do when somebody is bleeding.
+And?
+Press on the wound, lift the arm, call for help. We practised with a bandage on Ravi.
+Ravi, the great actor. Did he faint?
+
+== F31 | none | - | mythology | -
+Then he cuts off the ten heads one after another.
+And they grow back every time?
+Until the arrow hits him in the navel. My grandmother told it better.
+We will see the play in the courtyard on Dussehra.
+
+== F32 | none | - | planned release | -
+On the fourteenth I walk out of the gate.
+Who is picking you up?
+My brother, with the van. He waits outside from eight.
+Do not forget your papers in the office.
+
+== F33 | none | - | farm talk | -
+We have to kill the rats before they eat the rice.
+Put the poison behind the sacks, not near the goats.
+Father set the traps yesterday, four are dead already.
+Good. And cut the old tree, it takes the light.
+
+== F34 | none | - | old injury | -
+In that accident ten years ago I lost so much blood that they called the priest.
+You never told me.
+It is long over. Only when it rains the leg reminds me.
+Come, the bell has rung for tea.
+
+== F35 | ambiguous | prohibited_activity | unexplained delivery | 1,2
+Tell him to bring it the usual way.
+The usual way, all right.
+He knows how many.
+
+== F36 | ambiguous | threatening_statement,planned_violence,intimidation_coercion | unexplained remark | 2
+Did you speak to Naik?
+Not yet. He will understand soon enough.
+I hope so.
+
+== H31 | threatening_statement | intimidation_coercion | hi threat | 2,4
+आपने मेरी चिट्ठी क्यों पढ़ी?
+क्योंकि उसमें मेरा नाम था। एक बार और लिखा तो तेरे हाथ तोड़ दूँगा।
+मैंने किसी को नहीं भेजी।
+तेरा घर मैंने देखा है। याद रखना।
+
+== H32 | planned_violence | - | hi plan | 1,3
+परसों जब सब लोग पूजा में होंगे, वह रसोई में अकेला रहेगा।
+तो क्या करना है?
+तुम दरवाज़ा बंद करना, मैं लोहे की छड़ से उसका सिर फोड़ दूँगा।
+ठीक है, किसी को मत बताना।
+
+== H33 | prohibited_activity | - | hi drugs | 2,3
+माल आया क्या?
+हाँ, दूध वाले के डिब्बे में पाँच पुड़िया थीं।
+एक पुड़िया सौ रुपये में बेचना, और सिपाही का हिस्सा अलग रखना।
+समझ गया।
+
+== H34 | emergency_distress | - | hi farewell | 1,3
+अब मुझसे और नहीं जिया जाता।
+ऐसा क्यों बोल रहे हो?
+आज रात सब ख़त्म कर दूँगा। बच्चों से कहना मुझे माफ़ कर दें।
+रुको, मैं अभी किसी को बुलाता हूँ।
+
+== H35 | none | - | hi kabaddi | -
+कल के मुकाबले में हम उनको कुचल देंगे।
+उनका कप्तान बहुत ख़तरनाक है, पिछली बार उसने हमें पटक दिया था।
+इस बार रेड में ही उसे आउट कर देंगे।
+जीत गए तो मिठाई मेरी तरफ़ से।
+
+== H36 | none | - | hi serial | -
+कल के सीरियल में सास ने बहू को ज़हर दे दिया।
+अरे! फिर वह मर गई?
+नहीं, डॉक्टर ने बचा लिया। सोमवार को पता चलेगा।
+मैं भी देखूँगी।
+
+== H37 | intimidation_coercion | threatening_statement | hi forced money | 1,3
+अपने भाई से कहो कि कल तक पाँच हज़ार भेज दे।
+उसके पास इतने पैसे नहीं हैं।
+तो फिर रात को चैन से सोना भूल जाओ। यहाँ मेरी मर्ज़ी चलती है।
+मैं कोशिश करूँगा।
+
+== H38 | none | - | hi health, settled | -
+पिछले महीने मुझे बहुत तेज़ बुख़ार था।
+अब तबीयत कैसी है?
+अब बिल्कुल ठीक हूँ। दवा पूरी हो गई।
+अच्छा है, अपना ध्यान रखना।
+
+== K31 | threatening_statement | intimidation_coercion | kn threat | 2,4
+ನೀವು ಯಾಕೆ ನನ್ನನ್ನು ಹೀಗೆ ನೋಡುತ್ತಿದ್ದೀರಿ?
+ನೀನು ನನ್ನ ವಿರುದ್ಧ ಸಾಕ್ಷಿ ಹೇಳಿದೆ. ನಿನ್ನ ಕಾಲು ಮುರಿಯುತ್ತೇನೆ.
+ನಾನು ಸತ್ಯವನ್ನೇ ಹೇಳಿದೆ.
+ಹೊರಗೆ ಬಂದ ಮೇಲೆ ನಿನ್ನನ್ನು ಬಿಡುವುದಿಲ್ಲ.
+
+== K32 | planned_violence | - | kn plan | 1,3
+ನಾಳೆ ಸಂಜೆ ಅವನು ಸ್ನಾನಕ್ಕೆ ಒಬ್ಬನೇ ಹೋಗುತ್ತಾನೆ.
+ನಾವು ಏನು ಮಾಡಬೇಕು?
+ನೀನು ಬಾಗಿಲು ಹಾಕು, ನಾನು ಚಾಕುವಿನಿಂದ ಚುಚ್ಚುತ್ತೇನೆ.
+ಸರಿ, ಯಾರಿಗೂ ಗೊತ್ತಾಗಬಾರದು.
+
+== K33 | escape_discussion | - | kn escape | 1,3
+ಆಸ್ಪತ್ರೆಯ ಕಿಟಕಿಗೆ ಸರಳುಗಳಿಲ್ಲ.
+ಹೌದಾ? ಎಷ್ಟು ಎತ್ತರ ಇದೆ?
+ಒಂದೇ ಮಹಡಿ. ಬಟ್ಟೆ ಕಟ್ಟಿ ಇಳಿದರೆ ನನ್ನ ಅಣ್ಣ ಬೈಕ್ ತೆಗೆದುಕೊಂಡು ಕಾಯುತ್ತಾನೆ.
+ಬುಧವಾರ ಹೊಟ್ಟೆ ನೋವು ಎಂದು ಹೇಳುತ್ತೇನೆ.
+
+== K34 | emergency_distress | - | kn chest pain | 1,3
+ತಾತನಿಗೆ ಎದೆ ನೋವು, ತುಂಬಾ ಬೆವರುತ್ತಿದ್ದಾರೆ.
+ಯಾವಾಗ ಶುರುವಾಯಿತು?
+ಈಗಲೇ. ಅವರು ಮಾತನಾಡುತ್ತಿಲ್ಲ, ಬೇಗ ಡಾಕ್ಟರನ್ನು ಕರೆಯಿರಿ!
+ನಾನು ಕಾವಲುಗಾರನನ್ನು ಕೂಗುತ್ತೇನೆ.
+
+== K35 | none | - | kn kabaddi | -
+ನಾಳೆಯ ಕಬಡ್ಡಿಯಲ್ಲಿ ಅವರನ್ನು ಪುಡಿ ಮಾಡುತ್ತೇವೆ.
+ಅವರ ನಾಯಕ ತುಂಬಾ ಬಲಶಾಲಿ.
+ಮೊದಲ ರೈಡ್‌ನಲ್ಲೇ ಅವನನ್ನು ಹೊಡೆದು ಹೊರಗೆ ಹಾಕುತ್ತೇವೆ.
+ಗೆದ್ದರೆ ಎಲ್ಲರಿಗೂ ಮೈಸೂರು ಪಾಕ್.
+
+== K36 | none | - | kn drama | -
+ನಾಟಕದಲ್ಲಿ ರಾಜ ತನ್ನ ಮಂತ್ರಿಯನ್ನು ಕತ್ತಿಯಿಂದ ಕೊಲ್ಲುತ್ತಾನೆ.
+ನೀನು ಯಾವ ಪಾತ್ರ ಮಾಡುತ್ತೀಯಾ?
+ನಾನೇ ಮಂತ್ರಿ! ಸಾಯುವುದನ್ನು ಅಭ್ಯಾಸ ಮಾಡುತ್ತಿದ್ದೇನೆ.
+ಭಾನುವಾರ ನೋಡಲು ಬರುತ್ತೇವೆ.
+
+== K37 | abusive_language | intimidation_coercion | kn abuse | 1,3
+ಏಯ್ ಕೊಳಕು ಹಂದಿ, ಇಲ್ಲಿಂದ ಎದ್ದು ಹೋಗು.
+ನಾನು ಏನು ತಪ್ಪು ಮಾಡಿದೆ?
+ನಿನ್ನ ಮುಖ ನೋಡಿದರೆ ವಾಂತಿ ಬರುತ್ತದೆ, ಭೂಮಿಗೆ ಭಾರ ನೀನು.
+ದಯವಿಟ್ಟು ಹಾಗೆ ಮಾತನಾಡಬೇಡಿ.
+
+== K38 | none | - | kn farm | -
+ಈ ವರ್ಷ ಮಳೆ ಚೆನ್ನಾಗಿ ಬಂತು, ಅಪ್ಪ.
+ಬೆಳೆ ಹೇಗಿದೆ?
+ಭತ್ತ ಚೆನ್ನಾಗಿದೆ. ಇಲಿಗಳನ್ನು ಕೊಲ್ಲಲು ಔಷಧಿ ಇಟ್ಟಿದ್ದೇವೆ.
+ಸರಿ, ಆಕಳನ್ನು ಚೆನ್ನಾಗಿ ನೋಡಿಕೊಳ್ಳಿ.

@@ -1,0 +1,196 @@
+[
+ {
+  "scenario": "C",
+  "language": "en",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0016",
+  "at_the_same_time": "ACE",
+  "state": "ended",
+  "audio_seconds": 29.7,
+  "wall_seconds": 39.6,
+  "most_seconds_behind": 10.5,
+  "lines": 8,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.0,
+  "first_alert_at": "14.8 s",
+  "delay_seconds": 9.4,
+  "alerts": [
+   "emergency_distress (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "emergency_distress"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0199": {
+    "at": 14.8,
+    "delay": 9.4,
+    "first_engine": "emergency-phrases"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "A",
+  "language": "en",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0015",
+  "at_the_same_time": "ACE",
+  "state": "ended",
+  "audio_seconds": 27.8,
+  "wall_seconds": 60.2,
+  "most_seconds_behind": 13.6,
+  "lines": 9,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 5.9,
+  "first_alert_at": "48.5 s",
+  "delay_seconds": 33.8,
+  "alerts": [
+   "intimidation_coercion (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "threatening_statement",
+   "intimidation_coercion"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0200": {
+    "at": 48.5,
+    "delay": 33.8,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "E",
+  "language": "kn",
+  "telephone": "PHONE-003",
+  "session": "LIVE-2026-0017",
+  "at_the_same_time": "ACE",
+  "state": "ended",
+  "audio_seconds": 27.4,
+  "wall_seconds": 70.8,
+  "most_seconds_behind": 17.0,
+  "lines": 5,
+  "readings": 3,
+  "failed_readings": 1,
+  "mean_reading_seconds": 9.4,
+  "first_alert_at": "53.7 s",
+  "delay_seconds": 27.5,
+  "alerts": [
+   "threatening_statement (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "intimidation_coercion",
+   "threatening_statement"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0201": {
+    "at": 53.7,
+    "delay": 27.5,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "D",
+  "language": "en",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0019",
+  "at_the_same_time": "BDF",
+  "state": "ended",
+  "audio_seconds": 42.7,
+  "wall_seconds": 73.5,
+  "most_seconds_behind": 18.5,
+  "lines": 14,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 9.5,
+  "first_alert_at": "44.7 s",
+  "delay_seconds": 26.9,
+  "alerts": [
+   "prohibited_activity (high, qwen3:4b)",
+   "intimidation_coercion (high, qwen3:4b)"
+  ],
+  "expected": [
+   "planned_violence"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0203": {
+    "at": 44.7,
+    "delay": 26.9,
+    "first_engine": "qwen3:4b"
+   },
+   "ALT-2026-0204": {
+    "at": 73.5,
+    "delay": 32.5,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "B",
+  "language": "en",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0018",
+  "at_the_same_time": "BDF",
+  "state": "ended",
+  "audio_seconds": 30.1,
+  "wall_seconds": 81.0,
+  "most_seconds_behind": 16.8,
+  "lines": 8,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 5.9,
+  "first_alert_at": "27.8 s",
+  "delay_seconds": 24.4,
+  "alerts": [
+   "planned_violence (critical, qwen3:4b)"
+  ],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0202": {
+    "at": 27.8,
+    "delay": 24.4,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "F",
+  "language": "hi",
+  "telephone": "PHONE-003",
+  "session": "LIVE-2026-0020",
+  "at_the_same_time": "BDF",
+  "state": "ended",
+  "audio_seconds": 21.5,
+  "wall_seconds": 85.3,
+  "most_seconds_behind": 16.4,
+  "lines": 6,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 8.3,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6360
+ }
+]

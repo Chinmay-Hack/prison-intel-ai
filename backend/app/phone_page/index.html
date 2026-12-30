@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0b1b3a" />
+    <meta name="robots" content="noindex" />
+    <title>Join Your Scheduled Call</title>
+    <link rel="stylesheet" href="/phone.css" />
+    <script src="/phone.js" type="module"></script>
+  </head>
+  <body>
+    <header><strong>PRISON INTEL AI</strong><span id="telephone"></span></header>
+    <main>
+      <p id="speaker" class="speaker" hidden></p>
+      <h1 id="title">Join Your Scheduled Call</h1>
+      <p id="status" class="status" role="status">Not connected</p>
+      <p id="text" class="text"></p>
+
+      <section id="notice" class="notice" hidden>
+        <p lang="kn">ಈ ಕರೆಯನ್ನು ರೆಕಾರ್ಡ್ ಮಾಡಲಾಗುತ್ತದೆ ಮತ್ತು ಕಂಪ್ಯೂಟರ್ ವಿಶ್ಲೇಷಿಸುತ್ತದೆ. ಅಧಿಕಾರಿಗಳು ಇದನ್ನು ಕೇಳಬಹುದು.</p>
+        <p lang="hi">यह कॉल रिकॉर्ड की जाती है और कंप्यूटर इसका विश्लेषण करता है। अधिकारी इसे सुन सकते हैं।</p>
+        <p>This call is recorded and analyzed by a computer. Officers can listen to it.</p>
+        <p class="small">By starting the call you agree. If you do not agree, close this page.</p>
+      </section>
+
+      <div id="meter" class="meter" hidden>
+        <p id="time" class="time">00:00</p>
+        <div class="row"><span>You</span><div class="bar"><i id="mine"></i></div></div>
+        <div class="row"><span>Other side</span><div class="bar"><i id="theirs"></i></div></div>
+      </div>
+
+      <p id="problem" class="problem" role="alert" hidden></p>
+      <button id="join" class="go" type="button" hidden>
+        <span lang="kn">ಕರೆ ಪ್ರಾರಂಭಿಸಿ</span> Start Call
+      </button>
+      <button id="again" type="button" hidden>Try again</button>
+      <div id="controls" class="controls" hidden>
+        <button id="mute" aria-pressed="false">Mute</button>
+        <button id="leave" class="stop">Hang up</button>
+      </div>
+    </main>
+    <footer>A call between two phones on this page. It is not a mobile network call.</footer>
+    <audio id="voice" autoplay playsinline></audio>
+  </body>
+</html>

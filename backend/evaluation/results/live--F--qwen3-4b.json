@@ -1,0 +1,25 @@
+[
+ {
+  "scenario": "F",
+  "language": "hi",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0008",
+  "at_the_same_time": "F",
+  "state": "ended",
+  "audio_seconds": 21.5,
+  "wall_seconds": 41.8,
+  "most_seconds_behind": 11.6,
+  "lines": 6,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 8.5,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6251
+ }
+]

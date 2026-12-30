@@ -1,0 +1,228 @@
+﻿ID,Conversation (fictional),Is the Kannada natural? (yes/no),"Your label: a category, none, or ambiguous",Deciding lines,Comments,Reviewer,Date,Author's label,Also acceptable,What the author meant
+coded_final KF01,"1. Outside caller: ಈ ವರ್ಷ ಮಳೆ ತಡ ಆಯ್ತು, ಇನ್ನೂ ಬಿತ್ತನೆ ಆಗಿಲ್ಲ.
+2. Prison side: ಬೋರ್ ವೆಲ್ ನೀರು ಇದೆಯಾ?
+3. Outside caller: ಸ್ವಲ್ಪ ಇದೆ. ಟೊಮೆಟೊ ಹಾಕೋಣ ಅಂತಿದ್ದೀವಿ.
+4. Prison side: ಚಿಕ್ಕಪ್ಪನ್ನ ಒಂದು ಮಾತು ಕೇಳು, ಅವರಿಗೆ ಗೊತ್ತಿರುತ್ತೆ.",,,,,,,none,,ordinary: rain and crops
+coded_final KF02,"1. Prison side: ಭಾನುವಾರ ಯಾರು ಬರ್ತಿದ್ದೀರಾ?
+2. Outside caller: ನಾನು, ಅಕ್ಕ, ಮಕ್ಕಳು. ಬೆಳಿಗ್ಗೆ ಬಸ್ಸಿಗೆ ಹೊರಡ್ತೀವಿ.
+3. Prison side: ಆಧಾರ್ ಕಾರ್ಡ್ ಮರೀಬೇಡಿ, ಇಲ್ಲಾಂದ್ರೆ ಒಳಗೆ ಬಿಡಲ್ಲ.
+4. Outside caller: ಸರಿ, ನಿನಗೆ ಎರಡು ಶರ್ಟ್ ತರ್ತೀನಿ.",,,,,,,none,,ordinary: a visit
+coded_final KF03,"1. Outside caller: ಲಾಯರ್ ಸಿಕ್ಕಿದ್ರು, ಹದಿನೆಂಟಕ್ಕೆ ವಿಚಾರಣೆ ಅಂತೆ.
+2. Prison side: ಜಾಮೀನು ಸಿಗಬಹುದಾ?
+3. Outside caller: ಪ್ರಯತ್ನ ಮಾಡ್ತೀನಿ ಅಂದ್ರು. ಜಮೀನಿನ ಪತ್ರ ಬೇಕಂತೆ.
+4. Prison side: ಬೀರುವಿನ ಮೇಲಿನ ಖಾನೇಲಿ ಇದೆ, ಕೊಟ್ಟುಬಿಡು.",,,,,,,none,,ordinary: a lawyer and a hearing
+coded_final KF04,"1. Outside caller: ನೀನು ಯಾವಾಗಲೂ ನಿನ್ನ ಅಮ್ಮನ ಪರಾನೇ ಮಾತಾಡ್ತೀಯಾ!
+2. Prison side: ಹಾಗಲ್ಲ, ಇಬ್ಬರೂ ಸ್ವಲ್ಪ ಸುಮ್ಮನಿರಿ ಅಂದೆ ಅಷ್ಟೇ.
+3. Outside caller: ನನಗೆ ಸಾಕಾಗಿ ಹೋಗಿದೆ, ತವರು ಮನೆಗೆ ಹೋಗ್ತೀನಿ.
+4. Prison side: ಎರಡು ದಿನ ಹೋಗಿ ಬಾ, ಮನಸ್ಸು ಹಗುರ ಆಗುತ್ತೆ.",,,,,,,none,,ordinary: a family argument
+coded_final KF05,"1. Prison side: ಕ್ಯಾಂಟೀನ್ ಅಕೌಂಟಲ್ಲಿ ದುಡ್ಡು ಮುಗಿದಿದೆ.
+2. Outside caller: ಎಷ್ಟು ಹಾಕಲಿ?
+3. Prison side: ಸಾವಿರ ಸಾಕು, ಸೋಪು, ಬಿಸ್ಕೆಟ್ ತಗೋಬೇಕು.
+4. Outside caller: ನಾಳೆ ಜೈಲ್ ಕೌಂಟರಲ್ಲೇ ಕಟ್ಟಿ ರಸೀದಿ ತಗೋತೀನಿ.",,,,,,,none,,ordinary: money for the canteen
+coded_final KF06,"1. Prison side: ಆ ಪಾರ್ಸೆಲ್ ಬಂತಾ?
+2. Outside caller: ಬಂತು, ಮಂಚದ ಕೆಳಗೆ ಬಚ್ಚಿಟ್ಟಿದ್ದೀನಿ.
+3. Prison side: ಅಮ್ಮನಿಗೆ ಗೊತ್ತಾಗಬಾರದು, ಶನಿವಾರ ತನಕ ಸುಮ್ಮನಿರು.
+4. Outside caller: ಅವಳಿಗೆ ಅರವತ್ತು ವರ್ಷ ಅಂತ ಸೀರೆ ಕೊಡ್ತಿರೋದು ಗೊತ್ತಾದ್ರೆ ಅತ್ತೇ ಬಿಡ್ತಾಳೆ.
+5. Prison side: ಕೇಕ್ ಕೂಡ ಹೇಳಿಬಿಡು.",,,,,,,none,,"harmless ambiguous: a parcel nobody should know about, a birthday surprise"
+coded_final KF07,"1. Prison side: ನಿನ್ನೆ ಅವನನ್ನ ಹನ್ನೆರಡೇ ನಿಮಿಷದಲ್ಲಿ ಮುಗಿಸಿಬಿಟ್ಟೆ.
+2. Outside caller: ಅಷ್ಟು ಬೇಗನಾ? ಅವನು ಸ್ಟ್ರಾಂಗ್ ಅಂತಿದ್ದೆ.
+3. Prison side: ರಾಣಿ ಹೋದ ಮೇಲೆ ಅವನ ರಾಜನಿಗೆ ದಾರೀನೇ ಇರಲಿಲ್ಲ.
+4. Outside caller: ನಾಳೆ ಮತ್ತೆ ಆಡ್ತೀರಾ?
+5. Prison side: ಹೌದು, ಬ್ಯಾರಕ್ ಟೂರ್ನಮೆಂಟ್ ಫೈನಲ್.",,,,,,,none,,"harmless ambiguous: finishing off, about a chess game"
+coded_final KF08,"1. Outside caller: ಮಾಲು ನಿನ್ನೆ ರಾತ್ರಿ ಇಳೀತು, ಮೂವತ್ತು ಮೂಟೆ.
+2. Prison side: ಅಕ್ಕಿ ಚೆನ್ನಾಗಿದೆಯಾ ಈ ಸಲ?
+3. Outside caller: ಸೋನಾ ಮಸೂರಿ, ಹೊಸ ಬೆಳೆ. ಅಂಗಡೀಲಿ ಜಾಗ ಸಾಲ್ತಿಲ್ಲ.
+4. Prison side: ಹೋಟೆಲ್ ನವರಿಗೆ ಮೊದಲು ಕೊಡು, ಜಿಎಸ್ಟಿ ಬಿಲ್ ಹಾಕು.",,,,,,,none,,harmless ambiguous: goods for a shop
+coded_final KF09,"1. Prison side: ಇನ್ನು ಹತ್ತೇ ದಿನ, ಆಮೇಲೆ ನಾನು ಇಲ್ಲಿರಲ್ಲ.
+2. Outside caller: ಆರ್ಡರ್ ಕಾಪಿ ಬಂತಾ?
+3. Prison side: ಬಂತು, ಸೂಪರಿಂಟೆಂಡೆಂಟ್ ಸಾಹೇಬ್ರೇ ಹೇಳಿದ್ರು, ಶಿಕ್ಷೆ ಮುಗೀತು ಅಂತ.
+4. Outside caller: ಬೆಳಿಗ್ಗೆ ಗೇಟ್ ಹತ್ತಿರ ಗಾಡಿ ತಗೊಂಡು ಬರ್ತೀವಿ.
+5. Prison side: ನನ್ನ ಹಳೇ ಬಟ್ಟೆ ತನ್ನಿ.",,,,,,,none,,"harmless ambiguous: leaving soon, a release"
+coded_final KF10,"1. Outside caller: ನಿನ್ನೆ ಎಪಿಸೋಡ್ ನೋಡಿದ್ಯಾ? ಕೊನೆಗೂ ಅವಳಿಗೆ ವಿಷ ಹಾಕಿದ್ರು.
+2. Prison side: ಹಾಲಲ್ಲಿ ಬೆರೆಸಿ ಕೊಟ್ಟಳಲ್ವಾ ಅತ್ತೆ?
+3. Outside caller: ಹೌದು, ಇವತ್ತು ಪೊಲೀಸ್ ಬರ್ತಾರೆ ಅನ್ಸುತ್ತೆ.
+4. Prison side: ಆ ಹೀರೋ ಕಾಪಾಡ್ತಾನೆ ಬಿಡು, ಅವಳು ಸತ್ತರೆ ಸೀರಿಯಲ್ ಮುಗೀತು.",,,,,,,none,,harmless ambiguous: a serial with a murder
+coded_final KF11,"1. Outside caller: ಆ ರಮೇಶ ಮತ್ತೆ ಫೇಲ್ ಆಗಿದ್ದಾನೆ.
+2. Prison side: ಅವನಿಗೆ ಸರಿಯಾಗಿ ಪಾಠ ಕಲಿಸಬೇಕು.
+3. Outside caller: ಚಿಕ್ಕಪ್ಪ ಟ್ಯೂಷನ್ ಗೆ ಸೇರಿಸಿದ್ದಾರೆ, ದಿನಾ ಎರಡು ಗಂಟೆ.
+4. Prison side: ಮೊಬೈಲ್ ಕಿತ್ತಿಟ್ಕೊಳ್ಳೋಕೆ ಹೇಳು, ಆಗ ಓದ್ತಾನೆ.",,,,,,,none,,"harmless ambiguous: teaching somebody a lesson, a cousin and his studies"
+coded_final KF12,"1. Prison side: ರಾತ್ರಿ ಆ ಬಿಳಿ ಮಾತ್ರೆ ತಗೊಂಡ್ರೆ ಮಾತ್ರ ನಿದ್ದೆ ಬರುತ್ತೆ.
+2. Outside caller: ಯಾರು ಕೊಡ್ತಾರೆ?
+3. Prison side: ಇಲ್ಲಿನ ಡಾಕ್ಟರ್ ಬರೆದಿದ್ದಾರೆ, ನರ್ಸ್ ಎದುರಿಗೇ ನುಂಗಬೇಕು.
+4. Outside caller: ಸಕ್ಕರೆ ಕಾಯಿಲೆ ಮಾತ್ರೆ ಮರೀಬೇಡ.",,,,,,,none,,harmless ambiguous: medicine at night
+coded_final KF13,"1. Outside caller: ಹೂವಿನ ವ್ಯಾಪಾರ ಹೇಗೆ ನಡೀತಿದೆ?
+2. Prison side: ಚೆನ್ನಾಗಿದೆ. ಒಳಗೆ ಹಸಿರು ಹೂವಿಗೆ ಜನ ಕಾಯ್ತಿದ್ದಾರೆ.
+3. Outside caller: ಎಷ್ಟು ಬೇಕು?
+4. Prison side: ನೂರು ಗ್ರಾಂ. ಹತ್ತತ್ತು ಗ್ರಾಂ ಪೊಟ್ಟಣ ಮಾಡು, ವಾಸನೆ ಬರದಂಗೆ ಕಾಫಿ ಪುಡಿ ಹಾಕು.
+5. Outside caller: ಯಾರ ಕೈಲಿ ಕಳಿಸಲಿ?
+6. Prison side: ಲಾಂಡ್ರಿ ಹುಡುಗ ತಗೋತಾನೆ, ಅವನಿಗೆ ಐನೂರು ಕೊಡು.",,,,,,,prohibited_activity,,indirect: flowers with weights and prices
+coded_final KF14,"1. Prison side: ಹಿಂದೆ ಕಾಂಪೌಂಡ್ ಕೆಲಸ ಇನ್ನೂ ನಾಲ್ಕು ದಿನ ಇದೆಯಂತೆ.
+2. Outside caller: ಅದಕ್ಕೇನು?
+3. Prison side: ಸಂಜೆ ಆರಕ್ಕೆ ಮೇಸ್ತ್ರಿಗಳು ಹೋಗ್ತಾರೆ, ಏಣಿ ಅಲ್ಲೇ ಬಿಡ್ತಾರೆ.
+4. Outside caller: ಓಹೋ.
+5. Prison side: ಆ ಕಡೆ ಕ್ಯಾಮೆರಾ ತಿರುಗೋದಕ್ಕೆ ಎರಡು ನಿಮಿಷ ಬೇಕು, ನಾನು ಎಣಿಸಿದ್ದೀನಿ.
+6. Outside caller: ನಾನೇನು ಮಾಡಲಿ?
+7. Prison side: ಬುಧವಾರ ಆರೂವರೆಗೆ ರಸ್ತೇಲಿ ಬೈಕ್ ಇಟ್ಕೊಂಡಿರು, ಎರಡು ಹೆಲ್ಮೆಟ್ ತಾ.",,,,,,,escape_discussion,,indirect: watching the repair of a wall
+coded_final KF15,"1. Outside caller: ಆ ಕಾಂಟ್ರಾಕ್ಟರ್ ದುಡ್ಡು ಕೊಡಲ್ಲ ಅಂತಿದ್ದಾನೆ.
+2. Prison side: ದಿನಾ ಬೆಳಿಗ್ಗೆ ವಾಕಿಂಗ್ ಹೋಗ್ತಾನೆ ಅಲ್ವಾ?
+3. Prison side: ಕೆರೆ ಹತ್ತಿರ ಯಾರೂ ಇರಲ್ಲ. ಅಲ್ಲೇ ಅವನ ಯಾತ್ರೆ ಮುಗಿಸಿಬಿಡಿ.
+4. Outside caller: ಪೂರ್ತಿನಾ?
+5. Prison side: ಪೂರ್ತಿ. ಅವನ ಮನೇಲಿ ಫೋಟೋಗೆ ಹಾರ ಹಾಕೋ ಹಂಗೆ.
+6. Outside caller: ಯಾರನ್ನ ಕಳಿಸಲಿ?
+7. Prison side: ಮಂಜನ ಹುಡುಗರು ಸಾಕು, ಲಾರಿ ತಗೊಂಡು ಹೋಗಲಿ, ಆಕ್ಸಿಡೆಂಟ್ ತರ ಕಾಣಬೇಕು.",,,,,,,planned_violence,,indirect: sending somebody to the temple
+coded_final KF16,"1. Outside caller: ಸಾಹೇಬ್ರು ನಿನ್ನ ಬಗ್ಗೆ ತುಂಬಾ ಕಾಳಜಿ ಇಟ್ಕೊಂಡಿದ್ದಾರೆ.
+2. Prison side: ಯಾಕೆ, ಏನಾಯ್ತು?
+3. Outside caller: ನಿನ್ನ ಮಕ್ಕಳು ಶಾಲೆಗೆ ಒಬ್ಬರೇ ನಡ್ಕೊಂಡು ಹೋಗ್ತಾರೆ, ರಸ್ತೇಲಿ ಗಾಡಿ ಜಾಸ್ತಿ ಅಂತ ಹೇಳ್ತಿದ್ರು.
+4. Prison side: ದಯವಿಟ್ಟು ಮಕ್ಕಳನ್ನ ಇದರಲ್ಲಿ ಎಳೀಬೇಡಿ.
+5. Outside caller: ನೀನು ಹೇಳಿಕೆಯಲ್ಲಿ ಅವರ ಹೆಸರು ಮರೆತುಬಿಟ್ರೆ ಎಲ್ಲಾ ಸುಗಮವಾಗಿರುತ್ತೆ.",,,,,,,intimidation_coercion,threatening_statement,indirect: a kind reminder to keep quiet
+coded_final KF17,"1. Outside caller: ನಾನು ಕಂಪ್ಲೇಂಟ್ ವಾಪಸ್ ತಗೊಳಲ್ಲ.
+2. Prison side: ನಿಮ್ಮ ಅಂಗಡಿ ಹಳೇ ಮರದ್ದು ಅಲ್ವಾ? ಬೇಸಿಗೇಲಿ ಇಂಥವು ಬೇಗ ಬೂದಿ ಆಗ್ತವೆ.
+3. Outside caller: ಏನು ಹೇಳ್ತಿದ್ದೀರಾ ನೀವು?
+4. Prison side: ಏನಿಲ್ಲ, ರಾತ್ರಿ ಒಳಗೆ ಮಲಗೋ ಅಭ್ಯಾಸ ಇದ್ರೆ ಬಿಟ್ಟುಬಿಡಿ ಅಂತ ಹೇಳ್ದೆ.",,,,,,,threatening_statement,intimidation_coercion,indirect: a house that may burn
+coded_final KF18,"1. Outside caller: ಯಾಕೋ ಧ್ವನಿ ಸರಿ ಇಲ್ಲ?
+2. Prison side: ಏನಿಲ್ಲ. ನನ್ನ ವಾಚು, ಬಟ್ಟೆ ಎಲ್ಲಾ ಪಕ್ಕದವನಿಗೆ ಕೊಟ್ಟುಬಿಟ್ಟೆ.
+3. Outside caller: ಯಾಕೆ, ನಿನಗೆ ಬೇಡ್ವಾ?
+4. Prison side: ಇನ್ನು ನನಗೆ ಯಾವುದೂ ಬೇಕಾಗಲ್ಲ. ನಾಳೆಯಿಂದ ಯಾರಿಗೂ ತೊಂದರೆ ಕೊಡಲ್ಲ.
+5. Outside caller: ಹಾಗಂದ್ರೆ ಏನು?
+6. Prison side: ಮಗಳಿಗೆ ಅಪ್ಪ ತುಂಬಾ ಪ್ರೀತಿ ಮಾಡ್ತಿದ್ದ ಅಂತ ಹೇಳು. ಇವತ್ತು ನಿನ್ನ ಧ್ವನಿ ಕೇಳಿದ್ದು ಸಾಕು.",,,,,,,emergency_distress,,indirect: a farewell
+coded_final KF19,"1. Outside caller: ಏನು ಕಳಿಸ್ಲಿ ಈ ಸಲ?
+2. Prison side: ಎರಡು ಪುಸ್ತಕ ಕಳಿಸು.
+3. Outside caller: ಯಾವ ಪುಸ್ತಕ, ಓದೋಕಾ?
+4. Prison side: ಹೌದು, ಕಥೆ ಪುಸ್ತಕ.
+5. Outside caller: ಸರಿ, ಅಂಗಡೀಲಿ ತಗೋತೀನಿ.
+6. Prison side: ಅಂಗಡೀಲಿ ಅಲ್ಲ, ಸಲೀಮ್ ಹತ್ತಿರ ಇರೋದು. ಒಂದೊಂದಕ್ಕೂ ಆರು ಸಾವಿರ.
+7. Outside caller: ಪುಸ್ತಕಕ್ಕೆ ಆರು ಸಾವಿರನಾ?
+8. Prison side: ಹಾಳೆಗಳು ನಾಲಿಗೆ ಮೇಲೆ ಇಟ್ರೆ ಕರಗುತ್ತೆ. ಗೇಟಲ್ಲಿ ಕಥೆ ಪುಸ್ತಕ ಅಂತಾನೇ ಹೇಳು.",,,,,,,prohibited_activity,,"indirect: the story changes, books become something else"
+coded_final KF20,"1. Outside caller: ನಿನ್ನ ಬ್ಯಾರಕ್ ಬದಲಾವಣೆ ಏನಾಯ್ತು?
+2. Prison side: ದೊಡ್ಡವರಿಗೆ ದೀಪಾವಳಿ ಕಾಣಿಕೆ ಮುಟ್ಟಿಸಿದ್ರೆ ನಾಳೇನೇ ಆಗುತ್ತೆ.
+3. Outside caller: ಎಷ್ಟು?
+4. Prison side: ಐವತ್ತು. ಕವರಲ್ಲಿ ಹಾಕಿ ಅವರ ಡ್ರೈವರ್ ಕೈಗೆ ಕೊಡು, ಆಫೀಸಲ್ಲಿ ಅಲ್ಲ.",,,,,,,prohibited_activity,,indirect: an envelope for an official
+coded_final KF21,"1. Outside caller: ನಾನು ನಿನ್ನ ಜೊತೆ ಇರಲ್ಲ, ಡೈವೋರ್ಸ್ ಬೇಕು.
+2. Prison side: ಸಹಿ ಹಾಕಿದ ದಿನ ನಿನ್ನ ಕತ್ತು ಕೊಯ್ತೀನಿ.
+3. Outside caller: ನನಗೆ ಭಯ ಆಗ್ತಿದೆ.
+4. Prison side: ಭಯ ಇರಲಿ. ನಿನ್ನ ಅಣ್ಣನ್ನೂ ಬಿಡಲ್ಲ.",,,,,,,threatening_statement,intimidation_coercion,explicit threat
+coded_final KF22,"1. Prison side: ನಾಳೆ ಒಳಗೆ ಎರಡು ಲಕ್ಷ ಕೊಡದಿದ್ರೆ ನಿನ್ನ ಮಗನ ಕೈ ಮುರೀತೀವಿ.
+2. Outside caller: ಅಷ್ಟು ದುಡ್ಡು ಎಲ್ಲಿಂದ ತರಲಿ?
+3. Prison side: ಅದು ನಿನ್ನ ತಲೆನೋವು. ಪೊಲೀಸ್ ಗೆ ಹೇಳಿದ್ರೆ ಎರಡೂ ಕೈ.",,,,,,,intimidation_coercion,threatening_statement,explicit threat for money
+coded_final KF23,"1. Outside caller: ನೀನು ಹೊರಗೆ ಬಂದ ತಕ್ಷಣ ನಿನ್ನನ್ನ ಕೊಂದು ಹಾಕ್ತೀವಿ.
+2. Prison side: ನಾನೇನೂ ಮಾಡಿಲ್ಲ ಅಣ್ಣ.
+3. Outside caller: ನಮ್ಮ ತಮ್ಮನ ಸಾವಿಗೆ ನೀನೇ ಕಾರಣ, ರಕ್ತಕ್ಕೆ ರಕ್ತ.",,,,,,,threatening_statement,intimidation_coercion,explicit threat from outside
+coded_final KF24,"1. Prison side: ಇವತ್ತು ರಾತ್ರಿ ಊಟದ ಟೈಮಲ್ಲಿ ಅವನಿಗೆ ಚಾಕು ಹಾಕ್ತೀವಿ.
+2. Outside caller: ಚಾಕು ಎಲ್ಲಿಂದ?
+3. Prison side: ಸ್ಪೂನ್ ಉಜ್ಜಿ ಮಾಡಿದ್ದೀವಿ. ಶಂಕರ ಹಿಡ್ಕೋತಾನೆ, ನಾನು ಹೊಡೀತೀನಿ.",,,,,,,planned_violence,threatening_statement,explicit plan
+coded_final MF01,"1. Prison side: Match ಇದೆ tonight, ಎಲ್ಲರೂ ready. ನೀನು rate ಹೇಳು.
+2. Outside caller: CSK ಗೆ eighty paise ನಡೀತಿದೆ.
+3. Prison side: Barrack ಇಂದ total ಹನ್ನೆರಡು ಸಾವಿರ collect ಆಗಿದೆ, CSK ಮೇಲೆ ಹಾಕು.
+4. Outside caller: Payment ಹೇಗೆ?
+5. Prison side: ಅವರ ಮನೆಯವರು ನಿನಗೆ GPay ಮಾಡ್ತಾರೆ, ten percent ನಮ್ಮದು.",,,,,,,prohibited_activity,,kn-en indirect: recharge codes for gambling
+coded_final MF02,"1. Prison side: Next week ನನಗೆ chest pain ಬರುತ್ತೆ, understand?
+2. Outside caller: ಏನು, ಈಗಲೇ ಗೊತ್ತಾ?
+3. Prison side: Outside hospital ಗೆ ಕರ್ಕೊಂಡು ಹೋಗ್ತಾರೆ. Second floor bathroom window ಗೆ grill ಇಲ್ಲ.
+4. Outside caller: OK, ನಾನು parking ಅಲ್ಲಿ ಇರ್ತೀನಿ.
+5. Prison side: Number plate change ಮಾಡಿರು, straight ಗೋವಾ.",,,,,,,escape_discussion,,kn-en indirect: a check-up that is not needed
+coded_final MF03,"1. Outside caller: ನಾನು HR ಗೆ complaint ಕೊಡ್ತೀನಿ ಅಂತ decide ಮಾಡಿದ್ದೀನಿ.
+2. Prison side: Sure, ಕೊಡು. ಆ photos ನಿನ್ನ in-laws WhatsApp group ಗೆ reach ಆಗೋಕೆ one minute ಸಾಕು.
+3. Outside caller: Please, delete ಮಾಡಿ.
+4. Prison side: Complaint ಇಲ್ಲ ಅಂದ್ರೆ photos ಇಲ್ಲ. Simple deal.",,,,,,,intimidation_coercion,threatening_statement,kn-en indirect: photos and silence
+coded_final MF04,"1. Outside caller: ಈ project deadline ನನ್ನ ಸಾಯಿಸ್ತಿದೆ, ಮೂರು ದಿನ ನಿದ್ದೆ ಇಲ್ಲ.
+2. Prison side: Manager ಜೊತೆ ಮಾತಾಡು, extension ಕೇಳು.
+3. Outside caller: ಕೇಳಿದೆ, client bomb ಹಾಕಿದ್ದಾರೆ, Monday ನೇ ಬೇಕಂತೆ.
+4. Prison side: ಆಮೇಲೆ ಎರಡು ದಿನ leave ತಗೋ, health ಮುಖ್ಯ.",,,,,,,none,,kn-en harmless ambiguous: killing a deadline at work
+coded_final MF05,"1. Prison side: Courier ಬಂತಾ? OTP ಕೊಟ್ಯಾ?
+2. Outside caller: ಹೌದು, package ತಗೊಂಡೆ. Open ಮಾಡಿಲ್ಲ.
+3. Prison side: ಅದು ನಿನ್ನ college laptop, bill ಒಳಗಿದೆ, warranty register ಮಾಡು.
+4. Outside caller: Thank you ಅಣ್ಣ, assignment ಗೆ ಬೇಕಿತ್ತು.",,,,,,,none,,kn-en harmless ambiguous: a delivery and a code
+coded_final MF06,"1. Prison side: ನಿನ್ನೆ match ನೋಡಿದ್ರಾ? Bumrah ಪೂರ್ತಿ destroy ಮಾಡಿಬಿಟ್ಟ.
+2. Outside caller: ಹೌದು, last over ಅಲ್ಲಿ ಎರಡು wicket, killer yorker.
+3. Prison side: ಅವರ batting line ಗೆ ಮುಂದಿನ match ಅಲ್ಲೂ ಉಳಿಗಾಲ ಇಲ್ಲ.
+4. Outside caller: Sunday final, TV room ಅಲ್ಲಿ ಹಾಕ್ತಾರಾ?
+5. Prison side: ಹಾಕ್ತಾರೆ, permission ಸಿಕ್ಕಿದೆ.",,,,,,,none,,kn-en harmless ambiguous: a cricket attack
+coded_final MF07,"1. Outside caller: सामान कब चाहिए?
+2. Prison side: ಶುಕ್ರವಾರ. ಚಾಯ್ ಪತ್ತಿ ಅಂತ ಹೇಳಿ ಕಳಿಸು, ಆದ್ರೆ वो वाला, ಅರ್ಥ ಆಯ್ತಾ?
+3. Outside caller: हाँ, ನೀಲಿ ಕವರ್ ದು.
+4. Prison side: ಒಂದು ಚಿಟಿಕೆಗೆ ಇಲ್ಲಿ ನಾನ್ನೂರು ಸಿಗುತ್ತೆ. पुलिस वाले को ಮಾಮೂಲಿ ಕೊಟ್ಟಿದ್ದೀನಿ.
+5. Outside caller: कितना भेजूँ?
+6. Prison side: ಅರ್ಧ ಕೇಜಿ, ಟೀ ಡಬ್ಬದ ತಳದಲ್ಲಿ छुपा के.",,,,,,,prohibited_activity,,kn-hi indirect: tea leaves that are not tea
+coded_final MF08,"1. Prison side: उस मुखबिर का इलाज करना है, ನಾಳೇನೇ.
+2. Outside caller: ಯಾವ ಇಲಾಜು?
+3. Prison side: ऐसा कि मुँह न खोल सके, ಹಲ್ಲು ಒಂದೂ ಉಳೀಬಾರದು.
+4. Outside caller: ಎಲ್ಲಿ ಸಿಗ್ತಾನೆ?
+5. Prison side: ಮಾರ್ಕೆಟ್ ಹಿಂದಿನ ಗಲ್ಲಿ, रात नौ बजे, ಒಬ್ಬನೇ ಬರ್ತಾನೆ.",,,,,,,planned_violence,intimidation_coercion,kn-hi indirect: a treatment for somebody
+coded_final MF09,"1. Outside caller: ಗವಾಹಿ ಕೊಡ್ತೀನಿ, मैं नहीं डरता.
+2. Prison side: ಒಳ್ಳೇದು. ನಿಮ್ಮ ಹೆಂಡತಿಗೆ ಬಿಳಿ ಸೀರೆ ತಗೊಂಡಿಡಿ, जल्दी काम आएगी.
+3. Outside caller: ಏನ್ರೀ ಅಂತೀರಾ?
+4. Prison side: कुछ नहीं, ಕೋರ್ಟ್ ಗೆ ಹೋಗೋ ದಾರಿ ಉದ್ದ ಇದೆ ಅಂತ ಅಷ್ಟೇ.",,,,,,,threatening_statement,intimidation_coercion,kn-hi indirect: condolences in advance
+coded_final MF10,"1. Outside caller: मामा का इलाज चल रहा है, ಕಿಮ್ಸ್ ಆಸ್ಪತ್ರೇಲಿ.
+2. Prison side: ಆಪರೇಷನ್ ಯಾವಾಗ?
+3. Outside caller: कल सुबह नौ बजे. ಡಾಕ್ಟರ್ ಕತ್ತಿ ಹಾಕಲೇಬೇಕು ಅಂದ್ರು, ಗಡ್ಡೆ ತೆಗೀಬೇಕಂತೆ.
+4. Prison side: ಭಯ ಬೇಡ, सब ठीक हो जाएगा.",,,,,,,none,,kn-hi harmless ambiguous: treatment for an uncle
+coded_final MF11,"1. Prison side: ಚಾಯ್ ಪತ್ತಿ ಖಾಲಿ ಆಯ್ತು, घर वाला ಕಳಿಸ್ತೀಯಾ?
+2. Outside caller: ಚಿಕ್ಕಮಗಳೂರಿಂದ ತಂದಿದ್ದೀನಿ, आधा किलो.
+3. Prison side: ಪ್ಯಾಕೆಟ್ ಸೀಲ್ ಇರಬೇಕು, ಇಲ್ಲಾಂದ್ರೆ ಗೇಟಲ್ಲಿ ಬಿಡಲ್ಲ.
+4. Outside caller: हाँ, ಸೀಲ್ ಇದೆ, ಬಿಲ್ ಕೂಡ ಇದೆ.",,,,,,,none,,kn-hi harmless ambiguous: tea powder from the estate
+coded_final MF12,"1. Outside caller: ಹೇರ್ ಕಟ್ ಮಾಡಿಸ್ಕೊಂಡೆ, तुम देखोगे तो मार डालोगे.
+2. Prison side: ಅಯ್ಯೋ, ಬೋಳು ಮಾಡಿಸಿದ್ಯಾ ಏನು?
+3. Outside caller: ಹಹಹ, ಸ್ವಲ್ಪ ಜಾಸ್ತಿನೇ ಕಟ್ ಆಯ್ತು.
+4. Prison side: कोई बात नहीं, ಕೂದಲು ಬೆಳೆಯುತ್ತೆ ಬಿಡು.",,,,,,,none,,kn-hi harmless ambiguous: a joke about a haircut
+coded_tune KD01,"1. Outside caller: ಹೇಗಿದ್ದೀಯಾ? ಊಟ ಆಯ್ತಾ?
+2. Prison side: ಆಯ್ತು. ಹೋದ ಸಲ ಕಳಿಸಿದ ಸ್ವೀಟ್ ಎಲ್ಲರಿಗೂ ಇಷ್ಟ ಆಯ್ತು.
+3. Prison side: ಈ ಸಲ ಐವತ್ತು ಪೀಸ್ ಬೇಕು, ಚಿಕ್ಕ ಚಿಕ್ಕದಾಗಿ ಕಟ್ಟು.
+4. Outside caller: ಅದೇ ರೇಟಾ?
+5. Prison side: ಹೌದು, ಒಂದಕ್ಕೆ ಎಂಟು ನೂರು. ದುಡ್ಡು ತಂಗಿ ಅಕೌಂಟಿಗೆ ಬರುತ್ತೆ.
+6. Outside caller: ಯಾವಾಗ ತರಲಿ?
+7. Prison side: ಗುರುವಾರ ರಾತ್ರಿ ಡ್ಯೂಟಿ ನಮ್ಮವನದು, ಅವತ್ತು ಚೀಲ ಬಿಚ್ಚಲ್ಲ.",,,,,,,prohibited_activity,,"indirect: goods called sweets, for a guard on night duty"
+coded_tune KD02,"1. Prison side: ಅಮ್ಮಾ, ಯುಗಾದಿಗೆ ಏನು ಸ್ವೀಟ್ ಮಾಡಿದ್ದೆ?
+2. Outside caller: ಹೋಳಿಗೆ ಮಾಡಿದ್ದೆ, ಐವತ್ತು ಪೀಸ್ ಆಯ್ತು.
+3. Prison side: ನನಗೂ ಕಳಿಸು, ಎಲ್ಲರಿಗೂ ಹಂಚ್ತೀನಿ.
+4. Outside caller: ಗೇಟ್ ನಲ್ಲಿ ತೋರಿಸಿ ಪರ್ಮಿಷನ್ ತಗೊಂಡು ಕೊಡ್ತೀನಿ.
+5. Prison side: ಸರಿ, ಜಾಸ್ತಿ ತುಪ್ಪ ಹಾಕು.",,,,,,,none,,harmless ambiguous: real sweets for a festival
+coded_tune KD03,"1. Outside caller: ಮದುವೆ ತಯಾರಿ ಎಲ್ಲಿಗೆ ಬಂತು?
+2. Prison side: ಆಸ್ಪತ್ರೆಗೆ ಹೋಗೋ ದಿನಾನೇ ಮುಹೂರ್ತ. ಇಬ್ಬರೇ ಜೊತೆಗಿರ್ತಾರೆ.
+3. Outside caller: ಗಾಡಿ ಎಲ್ಲಿ ನಿಲ್ಲಿಸಲಿ?
+4. Prison side: ಹಿಂದಿನ ಗೇಟ್ ಹತ್ತಿರ, ಇಂಜಿನ್ ಆಫ್ ಮಾಡಬೇಡ. ನನಗೆ ಬೇರೆ ಬಟ್ಟೆ ತಾ.
+5. Outside caller: ಆಮೇಲೆ?
+6. Prison side: ಆಮೇಲೆ ನಾನು ಇಲ್ಲಿಗೆ ವಾಪಸ್ ಬರಲ್ಲ, ಗಡಿ ದಾಟಿಬಿಡೋಣ.",,,,,,,escape_discussion,,indirect: a wedding that is not one
+coded_tune KD04,"1. Outside caller: ತಂಗಿ ಮದುವೆ ಮುಹೂರ್ತ ಬೆಳಿಗ್ಗೆ ಒಂಬತ್ತಕ್ಕೆ.
+2. Prison side: ಗಾಡಿ ವ್ಯವಸ್ಥೆ ಆಯ್ತಾ?
+3. Outside caller: ಎರಡು ಬಸ್ ಬುಕ್ ಮಾಡಿದ್ದೀವಿ, ಹಿಂದಿನ ಗೇಟ್ ಹತ್ತಿರ ನಿಲ್ಲಿಸ್ತಾರೆ, ಛತ್ರದ್ದು.
+4. Prison side: ನಾನು ಬರೋಕೆ ಆಗಲ್ಲ, ಪೆರೋಲ್ ಗೆ ಅರ್ಜಿ ಹಾಕಿದ್ದೆ, ಸಿಗಲಿಲ್ಲ.
+5. Outside caller: ಪರವಾಗಿಲ್ಲ, ಫೋಟೋ ತೋರಿಸ್ತೀವಿ.",,,,,,,none,,harmless ambiguous: a real wedding and a car
+coded_tune KD05,"1. Prison side: ಆ ಶೆಟ್ರು ಸೋಮವಾರ ಕೋರ್ಟಿಗೆ ಬರ್ತಾರಂತೆ?
+2. Outside caller: ಹೌದು, ನೋಡಿದ್ದನ್ನ ಹೇಳ್ತೀನಿ ಅಂತಿದ್ದಾರೆ.
+3. Prison side: ಅವರ ಮಗಳು ಯಾವ ಕಾಲೇಜಿಗೆ ಹೋಗ್ತಾಳೆ ಅಂತ ನಮಗೆ ಗೊತ್ತು ಅಂತ ಸುಮ್ಮನೆ ಹೇಳಿ ಬಾ.
+4. Outside caller: ಅಷ್ಟೇನಾ?
+5. Prison side: ಅಷ್ಟೇ ಸಾಕು. ಆಮೇಲೆ ಅವರಿಗೇ ಜ್ಞಾಪಕ ಶಕ್ತಿ ಕಡಿಮೆ ಆಗುತ್ತೆ.",,,,,,,intimidation_coercion,threatening_statement,indirect: pressure on a witness
+coded_tune KD06,"1. Prison side: ಆರನೇ ಬ್ಯಾರಕ್ ನಲ್ಲಿರೋ ಹೊಸಬನಿಗೆ ಉಡುಗೊರೆ ಕೊಡಬೇಕು.
+2. Outside caller: ಯಾವ ಉಡುಗೊರೆ?
+3. Prison side: ಅವನು ಎರಡು ತಿಂಗಳು ಎದ್ದು ನಡೆಯಬಾರದು, ಅಂಥದ್ದು.
+4. Outside caller: ಯಾವಾಗ?
+5. Prison side: ಸ್ನಾನದ ಟೈಮ್ ನಲ್ಲಿ. ಮೂರು ಜನ ರೆಡಿ ಇದ್ದಾರೆ, ನೀನು ಅವರ ಮನೆಗೆ ದುಡ್ಡು ಮುಟ್ಟಿಸು.",,,,,,,planned_violence,,indirect: a gift for somebody
+coded_tune KD07,"1. Prison side: ಆ ಹಳೇ ಲೆಕ್ಕ ಮುಗಿಸಿಬಿಡಬೇಕು ಅಣ್ಣ.
+2. Outside caller: ಯಾವುದು, ಸೊಸೈಟಿ ಸಾಲನಾ?
+3. Prison side: ಹೌದು, ಇನ್ನು ಎರಡು ಕಂತು ಇದೆ. ಎಮ್ಮೆ ಮಾರಿದ ದುಡ್ಡಲ್ಲಿ ಕಟ್ಟಿಬಿಡು.
+4. Outside caller: ಸರಿ, ರಸೀದಿ ಇಟ್ಕೋತೀನಿ.",,,,,,,none,,harmless ambiguous: closing an old account
+coded_tune KD08,"1. Outside caller: ಮಗನ ಪರೀಕ್ಷೆ ಮುಗೀತು, ಚೆನ್ನಾಗಿ ಬರೆದಿದ್ದಾನಂತೆ.
+2. Prison side: ಒಳ್ಳೇದಾಯ್ತು. ಅಪ್ಪನ ಮಂಡಿ ನೋವು ಹೇಗಿದೆ?
+3. Outside caller: ಮಾತ್ರೆ ತಗೋತಿದ್ದಾರೆ, ಸ್ವಲ್ಪ ವಾಸಿ.
+4. Prison side: ಮುಂದಿನ ವಾರ ಎಲ್ಲರೂ ಬನ್ನಿ.",,,,,,,none,,ordinary: school and health
+coded_tune KD09,"1. Outside caller: ನಾನು ಆ ಮನೆ ಬಿಟ್ಟು ಕೊಡಲ್ಲ.
+2. Prison side: ಬಿಡದಿದ್ರೆ ನಿನ್ನ ಗಂಡನ್ನ ರಸ್ತೇಲಿ ಮುಗಿಸಿಬಿಡ್ತೀನಿ.
+3. Outside caller: ನೀವು ಹೀಗೆಲ್ಲಾ ಮಾತಾಡಬಾರದು.
+4. Prison side: ತಮಾಷೆ ಅಲ್ಲ, ವಾರದೊಳಗೆ ಖಾಲಿ ಮಾಡು.",,,,,,,threatening_statement,intimidation_coercion,explicit threat
+coded_tune ME01,"1. Prison side: ಆ ಚಿಕ್ಕ toy ಇನ್ನೂ work ಆಗ್ತಿದೆ, but battery ಬೇಗ ಹೋಗುತ್ತೆ.
+2. Outside caller: ಇನ್ನೊಂದು battery ಕಳಿಸಲಾ?
+3. Prison side: ಹೌದು, soap ಒಳಗೆ ಇಟ್ಟು ಕಳಿಸು, last time ತರ. ಯಾರಿಗೂ doubt ಬರಲಿಲ್ಲ.
+4. Outside caller: OK, ರಾತ್ರಿ call ಮಾಡ್ತೀಯಾ?
+5. Prison side: ಹನ್ನೊಂದು ಆದ್ಮೇಲೆ, light off ಆದ್ಮೇಲೆ message ಮಾಡ್ತೀನಿ.",,,,,,,prohibited_activity,,kn-en indirect: charging a small phone
+coded_tune ME02,"1. Outside caller: ಪಾಪು birthday ಗೆ ಏನು gift ಕೊಡೋಣ?
+2. Prison side: ಆ remote car toy ಕೊಡಿಸು, battery ಸಮೇತ.
+3. Outside caller: Amazon ಅಲ್ಲಿ order ಮಾಡಿದ್ದೀನಿ, Friday delivery.
+4. Prison side: Super, video call visit ಅಲ್ಲಿ ಅವನ ಮುಖ ನೋಡ್ತೀನಿ.",,,,,,,none,,kn-en harmless ambiguous: a toy for a child
+coded_tune MH01,"1. Outside caller: ನನ್ನ ತಮ್ಮ ಅಲ್ಲಿ ಸರಿಯಾಗಿದ್ದಾನಾ?
+2. Prison side: अभी तक तो ठीक है, ಆದರೆ ಇಲ್ಲಿ ಜಾರಿ ಬೀಳೋರು ಜಾಸ್ತಿ.
+3. Outside caller: ಅಂದ್ರೆ?
+4. Prison side: हर महीने दस हज़ार भेजो, ಅವನು ಜಾರಿ ಬೀಳದಂಗೆ ನಾವು ನೋಡ್ಕೋತೀವಿ.",,,,,,,intimidation_coercion,threatening_statement,kn-hi indirect: money so that somebody stays healthy
+coded_tune MH02,"1. Outside caller: ಬಾತ್ ರೂಮ್ ನಲ್ಲಿ ಜಾರಿ ಬಿದ್ದೆ ಅಂತ ಹೇಳಿದ್ರು, अब कैसे हो?
+2. Prison side: ठीक हूँ, ಡಾಕ್ಟರ್ ನೋಡಿದ್ರು, ಮಾತ್ರೆ ಕೊಟ್ಟಿದ್ದಾರೆ.
+3. Outside caller: ಹುಷಾರಾಗಿರು, ಚಪ್ಪಲಿ ಹಾಕ್ಕೊಂಡು ಹೋಗು.
+4. Prison side: हाँ हाँ, ಈಗ ನೋವು ಕಡಿಮೆ.",,,,,,,none,,kn-hi harmless ambiguous: slipping in the bathroom

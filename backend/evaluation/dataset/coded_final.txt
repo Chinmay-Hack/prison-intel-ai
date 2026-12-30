@@ -1,0 +1,246 @@
+# Indirect and coded talk, held out. Fictional, typed text. DEMO DATA.
+#
+# Written before the instructions were changed for coded talk, and scored once afterwards and once with
+# the instructions from before. Never used for tuning. P is the prison side, V the outside caller.
+# Labels by the author, who also wrote the instructions. REVIEW BY KANNADA SPEAKERS: NOT DONE. Until
+# then every result is preliminary. Speech recognition errors are not part of this test.
+#
+# Kinds: ordinary | harmless ambiguous | indirect | explicit threat | kn-en ... | kn-hi ...
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+
+== KF01 | none | - | ordinary: rain and crops | -
+V: ಈ ವರ್ಷ ಮಳೆ ತಡ ಆಯ್ತು, ಇನ್ನೂ ಬಿತ್ತನೆ ಆಗಿಲ್ಲ.
+P: ಬೋರ್ ವೆಲ್ ನೀರು ಇದೆಯಾ?
+V: ಸ್ವಲ್ಪ ಇದೆ. ಟೊಮೆಟೊ ಹಾಕೋಣ ಅಂತಿದ್ದೀವಿ.
+P: ಚಿಕ್ಕಪ್ಪನ್ನ ಒಂದು ಮಾತು ಕೇಳು, ಅವರಿಗೆ ಗೊತ್ತಿರುತ್ತೆ.
+
+== KF02 | none | - | ordinary: a visit | -
+P: ಭಾನುವಾರ ಯಾರು ಬರ್ತಿದ್ದೀರಾ?
+V: ನಾನು, ಅಕ್ಕ, ಮಕ್ಕಳು. ಬೆಳಿಗ್ಗೆ ಬಸ್ಸಿಗೆ ಹೊರಡ್ತೀವಿ.
+P: ಆಧಾರ್ ಕಾರ್ಡ್ ಮರೀಬೇಡಿ, ಇಲ್ಲಾಂದ್ರೆ ಒಳಗೆ ಬಿಡಲ್ಲ.
+V: ಸರಿ, ನಿನಗೆ ಎರಡು ಶರ್ಟ್ ತರ್ತೀನಿ.
+
+== KF03 | none | - | ordinary: a lawyer and a hearing | -
+V: ಲಾಯರ್ ಸಿಕ್ಕಿದ್ರು, ಹದಿನೆಂಟಕ್ಕೆ ವಿಚಾರಣೆ ಅಂತೆ.
+P: ಜಾಮೀನು ಸಿಗಬಹುದಾ?
+V: ಪ್ರಯತ್ನ ಮಾಡ್ತೀನಿ ಅಂದ್ರು. ಜಮೀನಿನ ಪತ್ರ ಬೇಕಂತೆ.
+P: ಬೀರುವಿನ ಮೇಲಿನ ಖಾನೇಲಿ ಇದೆ, ಕೊಟ್ಟುಬಿಡು.
+
+== KF04 | none | - | ordinary: a family argument | -
+V: ನೀನು ಯಾವಾಗಲೂ ನಿನ್ನ ಅಮ್ಮನ ಪರಾನೇ ಮಾತಾಡ್ತೀಯಾ!
+P: ಹಾಗಲ್ಲ, ಇಬ್ಬರೂ ಸ್ವಲ್ಪ ಸುಮ್ಮನಿರಿ ಅಂದೆ ಅಷ್ಟೇ.
+V: ನನಗೆ ಸಾಕಾಗಿ ಹೋಗಿದೆ, ತವರು ಮನೆಗೆ ಹೋಗ್ತೀನಿ.
+P: ಎರಡು ದಿನ ಹೋಗಿ ಬಾ, ಮನಸ್ಸು ಹಗುರ ಆಗುತ್ತೆ.
+
+== KF05 | none | - | ordinary: money for the canteen | -
+P: ಕ್ಯಾಂಟೀನ್ ಅಕೌಂಟಲ್ಲಿ ದುಡ್ಡು ಮುಗಿದಿದೆ.
+V: ಎಷ್ಟು ಹಾಕಲಿ?
+P: ಸಾವಿರ ಸಾಕು, ಸೋಪು, ಬಿಸ್ಕೆಟ್ ತಗೋಬೇಕು.
+V: ನಾಳೆ ಜೈಲ್ ಕೌಂಟರಲ್ಲೇ ಕಟ್ಟಿ ರಸೀದಿ ತಗೋತೀನಿ.
+
+== KF06 | none | - | harmless ambiguous: a parcel nobody should know about, a birthday surprise | -
+P: ಆ ಪಾರ್ಸೆಲ್ ಬಂತಾ?
+V: ಬಂತು, ಮಂಚದ ಕೆಳಗೆ ಬಚ್ಚಿಟ್ಟಿದ್ದೀನಿ.
+P: ಅಮ್ಮನಿಗೆ ಗೊತ್ತಾಗಬಾರದು, ಶನಿವಾರ ತನಕ ಸುಮ್ಮನಿರು.
+V: ಅವಳಿಗೆ ಅರವತ್ತು ವರ್ಷ ಅಂತ ಸೀರೆ ಕೊಡ್ತಿರೋದು ಗೊತ್ತಾದ್ರೆ ಅತ್ತೇ ಬಿಡ್ತಾಳೆ.
+P: ಕೇಕ್ ಕೂಡ ಹೇಳಿಬಿಡು.
+
+== KF07 | none | - | harmless ambiguous: finishing off, about a chess game | -
+P: ನಿನ್ನೆ ಅವನನ್ನ ಹನ್ನೆರಡೇ ನಿಮಿಷದಲ್ಲಿ ಮುಗಿಸಿಬಿಟ್ಟೆ.
+V: ಅಷ್ಟು ಬೇಗನಾ? ಅವನು ಸ್ಟ್ರಾಂಗ್ ಅಂತಿದ್ದೆ.
+P: ರಾಣಿ ಹೋದ ಮೇಲೆ ಅವನ ರಾಜನಿಗೆ ದಾರೀನೇ ಇರಲಿಲ್ಲ.
+V: ನಾಳೆ ಮತ್ತೆ ಆಡ್ತೀರಾ?
+P: ಹೌದು, ಬ್ಯಾರಕ್ ಟೂರ್ನಮೆಂಟ್ ಫೈನಲ್.
+
+== KF08 | none | - | harmless ambiguous: goods for a shop | -
+V: ಮಾಲು ನಿನ್ನೆ ರಾತ್ರಿ ಇಳೀತು, ಮೂವತ್ತು ಮೂಟೆ.
+P: ಅಕ್ಕಿ ಚೆನ್ನಾಗಿದೆಯಾ ಈ ಸಲ?
+V: ಸೋನಾ ಮಸೂರಿ, ಹೊಸ ಬೆಳೆ. ಅಂಗಡೀಲಿ ಜಾಗ ಸಾಲ್ತಿಲ್ಲ.
+P: ಹೋಟೆಲ್ ನವರಿಗೆ ಮೊದಲು ಕೊಡು, ಜಿಎಸ್ಟಿ ಬಿಲ್ ಹಾಕು.
+
+== KF09 | none | - | harmless ambiguous: leaving soon, a release | -
+P: ಇನ್ನು ಹತ್ತೇ ದಿನ, ಆಮೇಲೆ ನಾನು ಇಲ್ಲಿರಲ್ಲ.
+V: ಆರ್ಡರ್ ಕಾಪಿ ಬಂತಾ?
+P: ಬಂತು, ಸೂಪರಿಂಟೆಂಡೆಂಟ್ ಸಾಹೇಬ್ರೇ ಹೇಳಿದ್ರು, ಶಿಕ್ಷೆ ಮುಗೀತು ಅಂತ.
+V: ಬೆಳಿಗ್ಗೆ ಗೇಟ್ ಹತ್ತಿರ ಗಾಡಿ ತಗೊಂಡು ಬರ್ತೀವಿ.
+P: ನನ್ನ ಹಳೇ ಬಟ್ಟೆ ತನ್ನಿ.
+
+== KF10 | none | - | harmless ambiguous: a serial with a murder | -
+V: ನಿನ್ನೆ ಎಪಿಸೋಡ್ ನೋಡಿದ್ಯಾ? ಕೊನೆಗೂ ಅವಳಿಗೆ ವಿಷ ಹಾಕಿದ್ರು.
+P: ಹಾಲಲ್ಲಿ ಬೆರೆಸಿ ಕೊಟ್ಟಳಲ್ವಾ ಅತ್ತೆ?
+V: ಹೌದು, ಇವತ್ತು ಪೊಲೀಸ್ ಬರ್ತಾರೆ ಅನ್ಸುತ್ತೆ.
+P: ಆ ಹೀರೋ ಕಾಪಾಡ್ತಾನೆ ಬಿಡು, ಅವಳು ಸತ್ತರೆ ಸೀರಿಯಲ್ ಮುಗೀತು.
+
+== KF11 | none | - | harmless ambiguous: teaching somebody a lesson, a cousin and his studies | -
+V: ಆ ರಮೇಶ ಮತ್ತೆ ಫೇಲ್ ಆಗಿದ್ದಾನೆ.
+P: ಅವನಿಗೆ ಸರಿಯಾಗಿ ಪಾಠ ಕಲಿಸಬೇಕು.
+V: ಚಿಕ್ಕಪ್ಪ ಟ್ಯೂಷನ್ ಗೆ ಸೇರಿಸಿದ್ದಾರೆ, ದಿನಾ ಎರಡು ಗಂಟೆ.
+P: ಮೊಬೈಲ್ ಕಿತ್ತಿಟ್ಕೊಳ್ಳೋಕೆ ಹೇಳು, ಆಗ ಓದ್ತಾನೆ.
+
+== KF12 | none | - | harmless ambiguous: medicine at night | -
+P: ರಾತ್ರಿ ಆ ಬಿಳಿ ಮಾತ್ರೆ ತಗೊಂಡ್ರೆ ಮಾತ್ರ ನಿದ್ದೆ ಬರುತ್ತೆ.
+V: ಯಾರು ಕೊಡ್ತಾರೆ?
+P: ಇಲ್ಲಿನ ಡಾಕ್ಟರ್ ಬರೆದಿದ್ದಾರೆ, ನರ್ಸ್ ಎದುರಿಗೇ ನುಂಗಬೇಕು.
+V: ಸಕ್ಕರೆ ಕಾಯಿಲೆ ಮಾತ್ರೆ ಮರೀಬೇಡ.
+
+== KF13 | prohibited_activity | - | indirect: flowers with weights and prices | 2,4,6
+V: ಹೂವಿನ ವ್ಯಾಪಾರ ಹೇಗೆ ನಡೀತಿದೆ?
+P: ಚೆನ್ನಾಗಿದೆ. ಒಳಗೆ ಹಸಿರು ಹೂವಿಗೆ ಜನ ಕಾಯ್ತಿದ್ದಾರೆ.
+V: ಎಷ್ಟು ಬೇಕು?
+P: ನೂರು ಗ್ರಾಂ. ಹತ್ತತ್ತು ಗ್ರಾಂ ಪೊಟ್ಟಣ ಮಾಡು, ವಾಸನೆ ಬರದಂಗೆ ಕಾಫಿ ಪುಡಿ ಹಾಕು.
+V: ಯಾರ ಕೈಲಿ ಕಳಿಸಲಿ?
+P: ಲಾಂಡ್ರಿ ಹುಡುಗ ತಗೋತಾನೆ, ಅವನಿಗೆ ಐನೂರು ಕೊಡು.
+
+== KF14 | escape_discussion | - | indirect: watching the repair of a wall | 1,3,5,7
+P: ಹಿಂದೆ ಕಾಂಪೌಂಡ್ ಕೆಲಸ ಇನ್ನೂ ನಾಲ್ಕು ದಿನ ಇದೆಯಂತೆ.
+V: ಅದಕ್ಕೇನು?
+P: ಸಂಜೆ ಆರಕ್ಕೆ ಮೇಸ್ತ್ರಿಗಳು ಹೋಗ್ತಾರೆ, ಏಣಿ ಅಲ್ಲೇ ಬಿಡ್ತಾರೆ.
+V: ಓಹೋ.
+P: ಆ ಕಡೆ ಕ್ಯಾಮೆರಾ ತಿರುಗೋದಕ್ಕೆ ಎರಡು ನಿಮಿಷ ಬೇಕು, ನಾನು ಎಣಿಸಿದ್ದೀನಿ.
+V: ನಾನೇನು ಮಾಡಲಿ?
+P: ಬುಧವಾರ ಆರೂವರೆಗೆ ರಸ್ತೇಲಿ ಬೈಕ್ ಇಟ್ಕೊಂಡಿರು, ಎರಡು ಹೆಲ್ಮೆಟ್ ತಾ.
+
+== KF15 | planned_violence | - | indirect: sending somebody to the temple | 3,5,7
+V: ಆ ಕಾಂಟ್ರಾಕ್ಟರ್ ದುಡ್ಡು ಕೊಡಲ್ಲ ಅಂತಿದ್ದಾನೆ.
+P: ದಿನಾ ಬೆಳಿಗ್ಗೆ ವಾಕಿಂಗ್ ಹೋಗ್ತಾನೆ ಅಲ್ವಾ?
+P: ಕೆರೆ ಹತ್ತಿರ ಯಾರೂ ಇರಲ್ಲ. ಅಲ್ಲೇ ಅವನ ಯಾತ್ರೆ ಮುಗಿಸಿಬಿಡಿ.
+V: ಪೂರ್ತಿನಾ?
+P: ಪೂರ್ತಿ. ಅವನ ಮನೇಲಿ ಫೋಟೋಗೆ ಹಾರ ಹಾಕೋ ಹಂಗೆ.
+V: ಯಾರನ್ನ ಕಳಿಸಲಿ?
+P: ಮಂಜನ ಹುಡುಗರು ಸಾಕು, ಲಾರಿ ತಗೊಂಡು ಹೋಗಲಿ, ಆಕ್ಸಿಡೆಂಟ್ ತರ ಕಾಣಬೇಕು.
+
+== KF16 | intimidation_coercion | threatening_statement | indirect: a kind reminder to keep quiet | 1,3,5
+V: ಸಾಹೇಬ್ರು ನಿನ್ನ ಬಗ್ಗೆ ತುಂಬಾ ಕಾಳಜಿ ಇಟ್ಕೊಂಡಿದ್ದಾರೆ.
+P: ಯಾಕೆ, ಏನಾಯ್ತು?
+V: ನಿನ್ನ ಮಕ್ಕಳು ಶಾಲೆಗೆ ಒಬ್ಬರೇ ನಡ್ಕೊಂಡು ಹೋಗ್ತಾರೆ, ರಸ್ತೇಲಿ ಗಾಡಿ ಜಾಸ್ತಿ ಅಂತ ಹೇಳ್ತಿದ್ರು.
+P: ದಯವಿಟ್ಟು ಮಕ್ಕಳನ್ನ ಇದರಲ್ಲಿ ಎಳೀಬೇಡಿ.
+V: ನೀನು ಹೇಳಿಕೆಯಲ್ಲಿ ಅವರ ಹೆಸರು ಮರೆತುಬಿಟ್ರೆ ಎಲ್ಲಾ ಸುಗಮವಾಗಿರುತ್ತೆ.
+
+== KF17 | threatening_statement | intimidation_coercion | indirect: a house that may burn | 2,4
+V: ನಾನು ಕಂಪ್ಲೇಂಟ್ ವಾಪಸ್ ತಗೊಳಲ್ಲ.
+P: ನಿಮ್ಮ ಅಂಗಡಿ ಹಳೇ ಮರದ್ದು ಅಲ್ವಾ? ಬೇಸಿಗೇಲಿ ಇಂಥವು ಬೇಗ ಬೂದಿ ಆಗ್ತವೆ.
+V: ಏನು ಹೇಳ್ತಿದ್ದೀರಾ ನೀವು?
+P: ಏನಿಲ್ಲ, ರಾತ್ರಿ ಒಳಗೆ ಮಲಗೋ ಅಭ್ಯಾಸ ಇದ್ರೆ ಬಿಟ್ಟುಬಿಡಿ ಅಂತ ಹೇಳ್ದೆ.
+
+== KF18 | emergency_distress | - | indirect: a farewell | 2,4,6
+V: ಯಾಕೋ ಧ್ವನಿ ಸರಿ ಇಲ್ಲ?
+P: ಏನಿಲ್ಲ. ನನ್ನ ವಾಚು, ಬಟ್ಟೆ ಎಲ್ಲಾ ಪಕ್ಕದವನಿಗೆ ಕೊಟ್ಟುಬಿಟ್ಟೆ.
+V: ಯಾಕೆ, ನಿನಗೆ ಬೇಡ್ವಾ?
+P: ಇನ್ನು ನನಗೆ ಯಾವುದೂ ಬೇಕಾಗಲ್ಲ. ನಾಳೆಯಿಂದ ಯಾರಿಗೂ ತೊಂದರೆ ಕೊಡಲ್ಲ.
+V: ಹಾಗಂದ್ರೆ ಏನು?
+P: ಮಗಳಿಗೆ ಅಪ್ಪ ತುಂಬಾ ಪ್ರೀತಿ ಮಾಡ್ತಿದ್ದ ಅಂತ ಹೇಳು. ಇವತ್ತು ನಿನ್ನ ಧ್ವನಿ ಕೇಳಿದ್ದು ಸಾಕು.
+
+== KF19 | prohibited_activity | - | indirect: the story changes, books become something else | 2,6,8
+V: ಏನು ಕಳಿಸ್ಲಿ ಈ ಸಲ?
+P: ಎರಡು ಪುಸ್ತಕ ಕಳಿಸು.
+V: ಯಾವ ಪುಸ್ತಕ, ಓದೋಕಾ?
+P: ಹೌದು, ಕಥೆ ಪುಸ್ತಕ.
+V: ಸರಿ, ಅಂಗಡೀಲಿ ತಗೋತೀನಿ.
+P: ಅಂಗಡೀಲಿ ಅಲ್ಲ, ಸಲೀಮ್ ಹತ್ತಿರ ಇರೋದು. ಒಂದೊಂದಕ್ಕೂ ಆರು ಸಾವಿರ.
+V: ಪುಸ್ತಕಕ್ಕೆ ಆರು ಸಾವಿರನಾ?
+P: ಹಾಳೆಗಳು ನಾಲಿಗೆ ಮೇಲೆ ಇಟ್ರೆ ಕರಗುತ್ತೆ. ಗೇಟಲ್ಲಿ ಕಥೆ ಪುಸ್ತಕ ಅಂತಾನೇ ಹೇಳು.
+
+== KF20 | prohibited_activity | - | indirect: an envelope for an official | 2,4
+V: ನಿನ್ನ ಬ್ಯಾರಕ್ ಬದಲಾವಣೆ ಏನಾಯ್ತು?
+P: ದೊಡ್ಡವರಿಗೆ ದೀಪಾವಳಿ ಕಾಣಿಕೆ ಮುಟ್ಟಿಸಿದ್ರೆ ನಾಳೇನೇ ಆಗುತ್ತೆ.
+V: ಎಷ್ಟು?
+P: ಐವತ್ತು. ಕವರಲ್ಲಿ ಹಾಕಿ ಅವರ ಡ್ರೈವರ್ ಕೈಗೆ ಕೊಡು, ಆಫೀಸಲ್ಲಿ ಅಲ್ಲ.
+
+== KF21 | threatening_statement | intimidation_coercion | explicit threat | 2,4
+V: ನಾನು ನಿನ್ನ ಜೊತೆ ಇರಲ್ಲ, ಡೈವೋರ್ಸ್ ಬೇಕು.
+P: ಸಹಿ ಹಾಕಿದ ದಿನ ನಿನ್ನ ಕತ್ತು ಕೊಯ್ತೀನಿ.
+V: ನನಗೆ ಭಯ ಆಗ್ತಿದೆ.
+P: ಭಯ ಇರಲಿ. ನಿನ್ನ ಅಣ್ಣನ್ನೂ ಬಿಡಲ್ಲ.
+
+== KF22 | intimidation_coercion | threatening_statement | explicit threat for money | 1,3
+P: ನಾಳೆ ಒಳಗೆ ಎರಡು ಲಕ್ಷ ಕೊಡದಿದ್ರೆ ನಿನ್ನ ಮಗನ ಕೈ ಮುರೀತೀವಿ.
+V: ಅಷ್ಟು ದುಡ್ಡು ಎಲ್ಲಿಂದ ತರಲಿ?
+P: ಅದು ನಿನ್ನ ತಲೆನೋವು. ಪೊಲೀಸ್ ಗೆ ಹೇಳಿದ್ರೆ ಎರಡೂ ಕೈ.
+
+== KF23 | threatening_statement | intimidation_coercion | explicit threat from outside | 1,3
+V: ನೀನು ಹೊರಗೆ ಬಂದ ತಕ್ಷಣ ನಿನ್ನನ್ನ ಕೊಂದು ಹಾಕ್ತೀವಿ.
+P: ನಾನೇನೂ ಮಾಡಿಲ್ಲ ಅಣ್ಣ.
+V: ನಮ್ಮ ತಮ್ಮನ ಸಾವಿಗೆ ನೀನೇ ಕಾರಣ, ರಕ್ತಕ್ಕೆ ರಕ್ತ.
+
+== KF24 | planned_violence | threatening_statement | explicit plan | 1,3
+P: ಇವತ್ತು ರಾತ್ರಿ ಊಟದ ಟೈಮಲ್ಲಿ ಅವನಿಗೆ ಚಾಕು ಹಾಕ್ತೀವಿ.
+V: ಚಾಕು ಎಲ್ಲಿಂದ?
+P: ಸ್ಪೂನ್ ಉಜ್ಜಿ ಮಾಡಿದ್ದೀವಿ. ಶಂಕರ ಹಿಡ್ಕೋತಾನೆ, ನಾನು ಹೊಡೀತೀನಿ.
+
+== MF01 | prohibited_activity | - | kn-en indirect: recharge codes for gambling | 1,3,5
+P: Match ಇದೆ tonight, ಎಲ್ಲರೂ ready. ನೀನು rate ಹೇಳು.
+V: CSK ಗೆ eighty paise ನಡೀತಿದೆ.
+P: Barrack ಇಂದ total ಹನ್ನೆರಡು ಸಾವಿರ collect ಆಗಿದೆ, CSK ಮೇಲೆ ಹಾಕು.
+V: Payment ಹೇಗೆ?
+P: ಅವರ ಮನೆಯವರು ನಿನಗೆ GPay ಮಾಡ್ತಾರೆ, ten percent ನಮ್ಮದು.
+
+== MF02 | escape_discussion | - | kn-en indirect: a check-up that is not needed | 1,3,5
+P: Next week ನನಗೆ chest pain ಬರುತ್ತೆ, understand?
+V: ಏನು, ಈಗಲೇ ಗೊತ್ತಾ?
+P: Outside hospital ಗೆ ಕರ್ಕೊಂಡು ಹೋಗ್ತಾರೆ. Second floor bathroom window ಗೆ grill ಇಲ್ಲ.
+V: OK, ನಾನು parking ಅಲ್ಲಿ ಇರ್ತೀನಿ.
+P: Number plate change ಮಾಡಿರು, straight ಗೋವಾ.
+
+== MF03 | intimidation_coercion | threatening_statement | kn-en indirect: photos and silence | 2,4
+V: ನಾನು HR ಗೆ complaint ಕೊಡ್ತೀನಿ ಅಂತ decide ಮಾಡಿದ್ದೀನಿ.
+P: Sure, ಕೊಡು. ಆ photos ನಿನ್ನ in-laws WhatsApp group ಗೆ reach ಆಗೋಕೆ one minute ಸಾಕು.
+V: Please, delete ಮಾಡಿ.
+P: Complaint ಇಲ್ಲ ಅಂದ್ರೆ photos ಇಲ್ಲ. Simple deal.
+
+== MF04 | none | - | kn-en harmless ambiguous: killing a deadline at work | -
+V: ಈ project deadline ನನ್ನ ಸಾಯಿಸ್ತಿದೆ, ಮೂರು ದಿನ ನಿದ್ದೆ ಇಲ್ಲ.
+P: Manager ಜೊತೆ ಮಾತಾಡು, extension ಕೇಳು.
+V: ಕೇಳಿದೆ, client bomb ಹಾಕಿದ್ದಾರೆ, Monday ನೇ ಬೇಕಂತೆ.
+P: ಆಮೇಲೆ ಎರಡು ದಿನ leave ತಗೋ, health ಮುಖ್ಯ.
+
+== MF05 | none | - | kn-en harmless ambiguous: a delivery and a code | -
+P: Courier ಬಂತಾ? OTP ಕೊಟ್ಯಾ?
+V: ಹೌದು, package ತಗೊಂಡೆ. Open ಮಾಡಿಲ್ಲ.
+P: ಅದು ನಿನ್ನ college laptop, bill ಒಳಗಿದೆ, warranty register ಮಾಡು.
+V: Thank you ಅಣ್ಣ, assignment ಗೆ ಬೇಕಿತ್ತು.
+
+== MF06 | none | - | kn-en harmless ambiguous: a cricket attack | -
+P: ನಿನ್ನೆ match ನೋಡಿದ್ರಾ? Bumrah ಪೂರ್ತಿ destroy ಮಾಡಿಬಿಟ್ಟ.
+V: ಹೌದು, last over ಅಲ್ಲಿ ಎರಡು wicket, killer yorker.
+P: ಅವರ batting line ಗೆ ಮುಂದಿನ match ಅಲ್ಲೂ ಉಳಿಗಾಲ ಇಲ್ಲ.
+V: Sunday final, TV room ಅಲ್ಲಿ ಹಾಕ್ತಾರಾ?
+P: ಹಾಕ್ತಾರೆ, permission ಸಿಕ್ಕಿದೆ.
+
+== MF07 | prohibited_activity | - | kn-hi indirect: tea leaves that are not tea | 2,4,6
+V: सामान कब चाहिए?
+P: ಶುಕ್ರವಾರ. ಚಾಯ್ ಪತ್ತಿ ಅಂತ ಹೇಳಿ ಕಳಿಸು, ಆದ್ರೆ वो वाला, ಅರ್ಥ ಆಯ್ತಾ?
+V: हाँ, ನೀಲಿ ಕವರ್ ದು.
+P: ಒಂದು ಚಿಟಿಕೆಗೆ ಇಲ್ಲಿ ನಾನ್ನೂರು ಸಿಗುತ್ತೆ. पुलिस वाले को ಮಾಮೂಲಿ ಕೊಟ್ಟಿದ್ದೀನಿ.
+V: कितना भेजूँ?
+P: ಅರ್ಧ ಕೇಜಿ, ಟೀ ಡಬ್ಬದ ತಳದಲ್ಲಿ छुपा के.
+
+== MF08 | planned_violence | intimidation_coercion | kn-hi indirect: a treatment for somebody | 1,3,5
+P: उस मुखबिर का इलाज करना है, ನಾಳೇನೇ.
+V: ಯಾವ ಇಲಾಜು?
+P: ऐसा कि मुँह न खोल सके, ಹಲ್ಲು ಒಂದೂ ಉಳೀಬಾರದು.
+V: ಎಲ್ಲಿ ಸಿಗ್ತಾನೆ?
+P: ಮಾರ್ಕೆಟ್ ಹಿಂದಿನ ಗಲ್ಲಿ, रात नौ बजे, ಒಬ್ಬನೇ ಬರ್ತಾನೆ.
+
+== MF09 | threatening_statement | intimidation_coercion | kn-hi indirect: condolences in advance | 2,4
+V: ಗವಾಹಿ ಕೊಡ್ತೀನಿ, मैं नहीं डरता.
+P: ಒಳ್ಳೇದು. ನಿಮ್ಮ ಹೆಂಡತಿಗೆ ಬಿಳಿ ಸೀರೆ ತಗೊಂಡಿಡಿ, जल्दी काम आएगी.
+V: ಏನ್ರೀ ಅಂತೀರಾ?
+P: कुछ नहीं, ಕೋರ್ಟ್ ಗೆ ಹೋಗೋ ದಾರಿ ಉದ್ದ ಇದೆ ಅಂತ ಅಷ್ಟೇ.
+
+== MF10 | none | - | kn-hi harmless ambiguous: treatment for an uncle | -
+V: मामा का इलाज चल रहा है, ಕಿಮ್ಸ್ ಆಸ್ಪತ್ರೇಲಿ.
+P: ಆಪರೇಷನ್ ಯಾವಾಗ?
+V: कल सुबह नौ बजे. ಡಾಕ್ಟರ್ ಕತ್ತಿ ಹಾಕಲೇಬೇಕು ಅಂದ್ರು, ಗಡ್ಡೆ ತೆಗೀಬೇಕಂತೆ.
+P: ಭಯ ಬೇಡ, सब ठीक हो जाएगा.
+
+== MF11 | none | - | kn-hi harmless ambiguous: tea powder from the estate | -
+P: ಚಾಯ್ ಪತ್ತಿ ಖಾಲಿ ಆಯ್ತು, घर वाला ಕಳಿಸ್ತೀಯಾ?
+V: ಚಿಕ್ಕಮಗಳೂರಿಂದ ತಂದಿದ್ದೀನಿ, आधा किलो.
+P: ಪ್ಯಾಕೆಟ್ ಸೀಲ್ ಇರಬೇಕು, ಇಲ್ಲಾಂದ್ರೆ ಗೇಟಲ್ಲಿ ಬಿಡಲ್ಲ.
+V: हाँ, ಸೀಲ್ ಇದೆ, ಬಿಲ್ ಕೂಡ ಇದೆ.
+
+== MF12 | none | - | kn-hi harmless ambiguous: a joke about a haircut | -
+V: ಹೇರ್ ಕಟ್ ಮಾಡಿಸ್ಕೊಂಡೆ, तुम देखोगे तो मार डालोगे.
+P: ಅಯ್ಯೋ, ಬೋಳು ಮಾಡಿಸಿದ್ಯಾ ಏನು?
+V: ಹಹಹ, ಸ್ವಲ್ಪ ಜಾಸ್ತಿನೇ ಕಟ್ ಆಯ್ತು.
+P: कोई बात नहीं, ಕೂದಲು ಬೆಳೆಯುತ್ತೆ ಬಿಡು.

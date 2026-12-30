@@ -1,0 +1,196 @@
+[
+ {
+  "scenario": "C",
+  "language": "en",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0010",
+  "at_the_same_time": "AC",
+  "state": "ended",
+  "audio_seconds": 29.7,
+  "wall_seconds": 36.0,
+  "most_seconds_behind": 7.0,
+  "lines": 10,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 6.8,
+  "first_alert_at": "11.3 s",
+  "delay_seconds": 6.0,
+  "alerts": [
+   "emergency_distress (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "emergency_distress"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0193": {
+    "at": 11.3,
+    "delay": 6.0,
+    "first_engine": "emergency-phrases"
+   }
+  },
+  "graphics_memory_mb": 5291
+ },
+ {
+  "scenario": "A",
+  "language": "en",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0009",
+  "at_the_same_time": "AC",
+  "state": "ended",
+  "audio_seconds": 27.8,
+  "wall_seconds": 49.3,
+  "most_seconds_behind": 5.3,
+  "lines": 9,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 5.9,
+  "first_alert_at": "44.7 s",
+  "delay_seconds": 30.0,
+  "alerts": [
+   "threatening_statement (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "threatening_statement",
+   "intimidation_coercion"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0194": {
+    "at": 44.7,
+    "delay": 30.0,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 5291
+ },
+ {
+  "scenario": "B",
+  "language": "en",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0011",
+  "at_the_same_time": "BE",
+  "state": "ended",
+  "audio_seconds": 30.1,
+  "wall_seconds": 53.6,
+  "most_seconds_behind": 16.7,
+  "lines": 8,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 6.3,
+  "first_alert_at": "24.7 s",
+  "delay_seconds": 21.3,
+  "alerts": [
+   "planned_violence (critical, qwen3:4b)"
+  ],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0195": {
+    "at": 24.7,
+    "delay": 21.3,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6449
+ },
+ {
+  "scenario": "E",
+  "language": "kn",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0012",
+  "at_the_same_time": "BE",
+  "state": "ended",
+  "audio_seconds": 27.4,
+  "wall_seconds": 59.5,
+  "most_seconds_behind": 15.3,
+  "lines": 5,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 8.4,
+  "first_alert_at": "59.5 s",
+  "delay_seconds": 33.3,
+  "alerts": [
+   "threatening_statement (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "intimidation_coercion",
+   "threatening_statement"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0196": {
+    "at": 59.5,
+    "delay": 33.3,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6449
+ },
+ {
+  "scenario": "F",
+  "language": "hi",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0014",
+  "at_the_same_time": "DF",
+  "state": "ended",
+  "audio_seconds": 21.5,
+  "wall_seconds": 72.6,
+  "most_seconds_behind": 13.4,
+  "lines": 6,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 9.0,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "D",
+  "language": "en",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0013",
+  "at_the_same_time": "DF",
+  "state": "ended",
+  "audio_seconds": 42.7,
+  "wall_seconds": 81.5,
+  "most_seconds_behind": 13.6,
+  "lines": 14,
+  "readings": 5,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.8,
+  "first_alert_at": "41.5 s",
+  "delay_seconds": 23.7,
+  "alerts": [
+   "prohibited_activity (high, qwen3:4b)",
+   "intimidation_coercion (high, qwen3:4b)"
+  ],
+  "expected": [
+   "planned_violence"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0197": {
+    "at": 41.5,
+    "delay": 23.7,
+    "first_engine": "qwen3:4b"
+   },
+   "ALT-2026-0198": {
+    "at": 62.3,
+    "delay": 21.3,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ }
+]

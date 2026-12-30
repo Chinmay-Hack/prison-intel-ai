@@ -1,0 +1,95 @@
+[
+ {
+  "scenario": "G",
+  "language": "kn",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0007",
+  "at_the_same_time": "GHI",
+  "state": "ended",
+  "audio_seconds": 42.0,
+  "wall_seconds": 98.3,
+  "most_seconds_behind": 29.0,
+  "lines": 7,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 11.5,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "7 of 7",
+  "side_of_the_alerts": [],
+  "most_speech_delay": 30.7,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6371
+ },
+ {
+  "scenario": "H",
+  "language": "kn",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0008",
+  "at_the_same_time": "GHI",
+  "state": "ended",
+  "audio_seconds": 32.0,
+  "wall_seconds": 112.2,
+  "most_seconds_behind": 23.9,
+  "lines": 9,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 11.3,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "5 of 5",
+  "side_of_the_alerts": [],
+  "most_speech_delay": 44.2,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6371
+ },
+ {
+  "scenario": "I",
+  "language": "kn",
+  "telephone": "PHONE-003",
+  "session": "LIVE-2026-0009",
+  "at_the_same_time": "GHI",
+  "state": "ended",
+  "audio_seconds": 32.9,
+  "wall_seconds": 117.6,
+  "most_seconds_behind": 24.8,
+  "lines": 8,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.9,
+  "first_alert_at": "105.2 s",
+  "delay_seconds": 81.7,
+  "alerts": [
+   "threatening_statement (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "intimidation_coercion",
+   "threatening_statement"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "8 of 8",
+  "side_of_the_alerts": [
+   [
+    "prison"
+   ]
+  ],
+  "most_speech_delay": 55.5,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0194": {
+    "at": 105.2,
+    "delay": 81.7,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6371
+ }
+]

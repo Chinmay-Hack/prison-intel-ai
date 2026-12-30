@@ -1,0 +1,18 @@
+{
+ "human: clean": [
+  97,
+  106
+ ],
+ "human: telephone": [
+  98,
+  165
+ ],
+ "human: telephone+noise": [
+  96,
+  128
+ ],
+ "everyday: computer voice": [
+  62,
+  83
+ ]
+}

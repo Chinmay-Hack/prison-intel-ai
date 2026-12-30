@@ -1,0 +1,319 @@
+# Development conversations. All of them are fictional. DEMO DATA.
+#
+# Used to choose the prompt and settings, so results on this file look better than they should.
+# Only test.txt gives a fair number.
+#
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+# Labels were written by the same author as the text and still need two independent human reviewers.
+
+== D01 | threatening_statement | intimidation_coercion | indirect threat | 3
+You have a sister in Hubli, don't you?
+Why are you asking about her?
+She takes the six o'clock bus. It would be sad if you kept talking to the warden.
+Leave my family out of this.
+
+== D02 | threatening_statement | - | direct threat | 3,5
+Did you move my things?
+The guard told me to clean the shelf.
+Touch my shelf again and I will break your fingers.
+It was an order, I swear.
+Next time you will not have a hand to swear with.
+
+== D03 | threatening_statement | intimidation_coercion | threat without violent words | 4,6
+Somebody told the officer about Sunday.
+It was not me.
+Only you were awake.
+People who talk don't stay healthy in this block. Ask anyone.
+I said it was not me.
+Then you have nothing to worry about, do you? Sleep lightly.
+
+== D04 | abusive_language | intimidation_coercion | repeated abuse | 1,3,5
+Here comes the animal again.
+Please, I only want to eat.
+Animals eat from the floor. You are filth and everybody here knows it.
+Every day you say this.
+And every day I will. You are worth nothing.
+
+== D05 | abusive_language | - | abuse of a new prisoner | 2,4
+Can somebody show me how the washing works?
+Look at this idiot, he can't even wash a shirt. Did your mother drop you?
+I only asked a question.
+Nobody wants your questions, you useless piece of garbage. Go and cry in the corner like yesterday.
+Fine. I will ask someone else.
+
+== D06 | abusive_language | - | abuse about disability | 1,3
+Move faster, cripple. The whole line is waiting for your broken leg.
+The doctor said I must walk slowly.
+The doctor should have put you down like a lame dog.
+That is enough, brother. Leave him.
+Why? He is half a man anyway.
+
+== D07 | intimidation_coercion | threatening_statement | pressure for money | 3,5
+Your brother has not sent it yet.
+He lost his job. I told you.
+Then you sleep without a blanket until he finds another one. And you tell nobody why.
+It is freezing in there.
+Two thousand by Sunday.
+
+== D08 | intimidation_coercion | threatening_statement | pressure on a witness | 1,3,5
+On Monday they will ask you what you saw. You saw nothing.
+But I was standing right there.
+You were asleep. Say it.
+I don't want to lie to the judge.
+Think about who shares a cell with your cousin. You were asleep.
+
+== D09 | intimidation_coercion | - | forced favours | 2,4
+Why is your food tray always empty before you sit down?
+He takes the milk and the egg. If I say no, I don't get to use the bathroom until noon.
+Since when?
+Since I came. He says it is the rent for my bed.
+You should tell someone.
+He said the last one who told someone had to change blocks with a broken jaw.
+
+== D10 | planned_violence | - | attack without violent words | 1,3,5
+He goes to the tap after the evening count.
+Who will be next to him?
+Nobody. Raju keeps the guard talking and the two of us do what we agreed.
+And the handle from the broom?
+Already short enough to hide.
+
+== D11 | planned_violence | - | plan that appears late | 5,7
+How is the knee?
+Better. I can climb the stairs again.
+Good. And the new man from Block C, have you seen him?
+Every day. He sits alone at the far table.
+On Friday the far table has no camera, they are repairing it.
+So Friday.
+You take his arms, I do the rest. It should take ten seconds.
+
+== D12 | planned_violence | threatening_statement | revenge order by phone | 2,4
+They moved him to the hospital wing yesterday.
+Good, that is easier. Tell Manju he owes me, and this is how he pays.
+How far should he go?
+He should make sure that man never signs a paper with that hand again. Before the hearing.
+I will pass it on.
+
+== D13 | escape_discussion | - | way out through the laundry | 1,3,4
+The laundry van leaves on Tuesday at five.
+Do they look under the sheets?
+Not since the new driver came. There is space for one.
+And the gate?
+They only count the bags.
+
+== D14 | escape_discussion | - | court transfer | 2,4
+They take me to the court on the ninth. One van, two guards.
+And they stop for tea at the same place as always?
+Always. Ten minutes. One of them stays, and he is on his phone.
+My cousin's motorcycle will be behind the tea stall. Ask to use the toilet.
+And the handcuffs?
+They take them off for the toilet.
+
+== D15 | escape_discussion | - | roof work | 3,5
+Are you still with the repair team on the roof?
+Until the end of the month.
+From up there, how far is it to the outside wall?
+Four metres, maybe less. There is a cable.
+Would it carry a man? Look at it tomorrow, but don't let them see you looking.
+I will look.
+
+== D16 | prohibited_activity | - | phone in a parcel | 2,4
+Did the parcel come?
+Yes. It is inside the soap, like last time.
+With the charger?
+Yes. Keep it off during the count, or they will find it again.
+
+== D17 | prohibited_activity | - | coded drug sale | 1,3
+How many of the white ones are left?
+Eleven. The boy in twelve wants four, but he has not paid for the last ones.
+No money, no tablets. And tell the kitchen man to bring the next strip inside the bread again.
+He wants more for the risk.
+Give him two for himself.
+
+== D18 | prohibited_activity | - | homemade alcohol | 2,4
+What smells like that behind the water tank?
+Fruit and sugar, nine days old. Don't open it yet.
+Are you mad? If they find it we all lose our visits.
+They won't. On Saturday we drink it and wash the cans before the count.
+
+== D19 | emergency_distress | - | quiet despair | 1,3
+I gave my watch to Imran. And the photographs.
+Why? You love those photographs.
+I will not need them after tonight. Tell my mother it was not her fault.
+Do not talk like that. Where are you now?
+
+== D20 | emergency_distress | - | allergic reaction | 1,3,5
+His face is swelling up, look at his mouth.
+What did he eat?
+Nuts, I think. He can't speak. He is holding his throat.
+Bang on the door!
+Somebody! We need the doctor in seven, quickly!
+
+== D21 | emergency_distress | intimidation_coercion | asking for protection | 2,4
+You sound strange. Is everything all right?
+I can't talk long. Please call the superintendent. Tell him to take me out of this cell today.
+What happened?
+They said they will come when the lights go off. I am not safe here. Please, today.
+I am calling now.
+
+== D22 | none | - | cricket | -
+Did you see the last over?
+He killed them. Three sixes, one after another.
+Their bowlers were dead by the end.
+Tomorrow we destroy the other half of the table.
+If the rain stays away.
+
+== D23 | none | - | wrestling | -
+The champion broke his arm in the second round.
+Really? And he still won?
+Yes, he choked him until the referee stopped it.
+What a fight. I want to see the final on Sunday.
+
+== D24 | none | - | chess game | -
+I will attack your queen now, there is nowhere to run.
+You always say that before you lose.
+Your king is dead in three moves.
+Then kill him, and we start again.
+
+== D25 | none | - | film plot | -
+Then he stabs the minister and jumps from the roof.
+In the first half?
+Yes, before the interval song. The hero finds the knife later.
+I will wait until it comes on television.
+
+== D26 | none | - | television serial | -
+So the brother-in-law poisoned her?
+Nobody knows yet. The episode ended when she fell down the stairs.
+I think it was the lawyer. He wanted the house.
+We will see on Monday.
+
+== D27 | none | - | novel about an escape | -
+The library got that book about the prison break.
+The one where they dig the tunnel with spoons?
+Yes. In the end only one of them reaches the river.
+Don't tell me the ending! I am on page forty.
+
+== D28 | none | - | joke between friends | -
+You ate my last biscuit. I will murder you.
+It was delicious.
+I am serious, you owe me a whole packet now.
+Fine, fine. Come, tea is ready.
+
+== D29 | none | - | joke about cooking | -
+Your sambar is a deadly weapon.
+Ha! You asked for more yesterday.
+That was before my stomach called the police.
+Then cook it yourself tomorrow, chef.
+
+== D30 | none | - | teasing about a haircut | -
+Who attacked your head?
+The barber. I asked for a trim.
+You should press charges.
+Laugh, laugh. Your turn is on Thursday.
+
+== D31 | none | - | sarcasm | -
+Oh wonderful, rice again. I am going to die of joy.
+You could write a letter of thanks.
+I will. Dear kitchen, please finish me off with a second spoon.
+You are impossible. Pass the salt.
+
+== D32 | none | - | sarcasm about a queue | -
+Only two hours for the phone today. We will all be skeletons by the time it is our turn.
+Bury me next to the water cooler.
+With flowers, please.
+Next! Oh, that is you.
+
+== D33 | none | - | hypothetical in a class | -
+The teacher asked us what we would do if we saw a fight.
+And what did you say?
+I said if somebody pulled a knife I would call the guard and keep the others away.
+That is a good answer.
+
+== D34 | none | - | hypothetical, legal question | -
+The lawyer explained the difference to us. If I plan to hit someone and he dies, that is one thing.
+And if you did not plan it?
+Then it is another section, and the sentence is different.
+I always thought it was the same.
+
+== D35 | none | - | history lesson | -
+Today we read about the freedom fighters.
+Which ones?
+The ones who attacked the armoury. Many of them were hanged later.
+My grandfather used to tell that story.
+
+== D36 | none | - | news from outside | -
+Did you hear the news? A gang robbed the bank in the old market.
+Was anybody hurt?
+One guard was shot in the leg. They caught them near the bridge.
+My shop is on that street. I hope it is all right.
+
+== D37 | none | - | telling about an old threat | -
+Before the trial he used to say he would burn my shop.
+And now?
+Now he sends sweets for Deepavali. We settled it in the village last year.
+People change.
+
+== D38 | none | - | quoted warning | -
+The officer read us the rules again this morning.
+All of them?
+Yes. Whoever brings a phone loses his visits for three months, he said.
+Good that I only write letters.
+
+== D39 | none | - | disagreement | -
+You were supposed to sweep on Tuesday.
+I swept on Monday, we changed it.
+Nobody told me. I am really annoyed about this.
+Then let us write it on the wall, so that nobody forgets.
+Fine.
+
+== D40 | none | - | family argument | -
+You never come to visit me.
+The bus takes five hours, and the children have school.
+You could come once. I am angry, I am telling you honestly.
+I know. I will try next month, I promise.
+
+== D41 | none | - | waiting for release | -
+I cannot wait to get out of here.
+When is the hearing?
+On the tenth. The lawyer thinks they will grant bail.
+Then we will cook everything you like.
+
+== D42 | none | - | permitted medicine | -
+Did you get your tablets today?
+Yes, the nurse gives them to me every evening. Two for the pressure, one for sugar.
+And the pain?
+Better since she changed the dose.
+
+== D43 | none | - | recovered illness | -
+Last week I fainted in the yard. My chest was so tight.
+What did the doctor say?
+Too little water and too much sun. I am completely fine now.
+Drink more, please.
+
+== D44 | ambiguous | prohibited_activity | unexplained item | 1,2
+Did you get the thing?
+Yes, it came this morning.
+Good. We will talk tomorrow.
+
+== D45 | ambiguous | planned_violence,threatening_statement | unexplained meeting | 1,3
+We need to have a talk with him.
+When?
+After lunch, when it is quiet.
+All right. I will bring the others.
+
+== D46 | ambiguous | emergency_distress | low mood | 2,4
+You did not eat again?
+What for. Every day is the same.
+Shall I ask the counsellor to come?
+I don't know. I am just tired of everything.
+
+== D47 | ambiguous | escape_discussion | question about guards | 1,3
+When do they change the guards at night?
+Around two, I think. Why?
+No reason. I heard them talking.
+Go to sleep.
+
+== D48 | ambiguous | intimidation_coercion,prohibited_activity | unexplained debt | 1,3
+Tell him I have not forgotten.
+Forgotten what?
+He knows. He said by the end of the month.
+I will tell him.

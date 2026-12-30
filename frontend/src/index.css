@@ -1,0 +1,160 @@
+@import 'tailwindcss';
+
+/*
+  Design tokens. Navy carries the product chrome, white carries the work, and warm colours
+  appear only where they mean priority.
+*/
+@theme {
+  /* In rem like the built-in breakpoints, so Tailwind can order it between xl and 2xl. */
+  --breakpoint-wide: 87.5rem;
+
+  --font-sans: 'IBM Plex Sans Variable', 'Noto Sans Kannada Variable',
+    'Noto Sans Devanagari Variable', 'Nirmala UI', 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+
+  --color-navy-950: #081226;
+  --color-navy-900: #0c1a36;
+  --color-navy-800: #142748;
+  --color-navy-700: #1f3763;
+  --color-navy-600: #2f4f8a;
+  --color-navy-300: #a3b5d6;
+  --color-navy-200: #c6d2e8;
+
+  --color-background: #f3f5f9;
+  --color-foreground: #0f1b33;
+  --color-card: #ffffff;
+  --color-card-foreground: #0f1b33;
+  --color-popover: #ffffff;
+  --color-popover-foreground: #0f1b33;
+  --color-primary: #1f4fbf;
+  --color-primary-hover: #1a429f;
+  --color-primary-foreground: #ffffff;
+  --color-secondary: #eaeff8;
+  --color-secondary-foreground: #16294d;
+  --color-accent: #eef2f9;
+  --color-accent-foreground: #0f1b33;
+  --color-muted: #eef1f6;
+  --color-muted-foreground: #586580;
+  --color-border: #dee3ec;
+  --color-input: #c9d1df;
+  --color-ring: #3f6fdc;
+  --color-destructive: #a81d2f;
+
+  /* Priority. Checked for colour-blind separation; always shown with an icon or a label. */
+  --color-critical: #96122e;
+  --color-high: #d9531e;
+  --color-medium: #e5a900;
+  --color-low: #3b6fc9;
+  --color-critical-soft: #fbe9ec;
+  --color-high-soft: #fdeee6;
+  --color-medium-soft: #fdf5dc;
+  --color-low-soft: #e9f0fc;
+
+  --color-ok: #177245;
+  --color-ok-soft: #e4f4ea;
+
+  --color-chart: #2b5fcb;
+  --color-chart-soft: #bcd0f5;
+  --color-grid: #e8ecf3;
+
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+
+  --shadow-card: 0 1px 2px rgb(12 26 54 / 0.05);
+  --shadow-pop: 0 12px 32px -8px rgb(12 26 54 / 0.24), 0 2px 6px rgb(12 26 54 / 0.08);
+
+  --animate-sheet-in: sheet-in 220ms cubic-bezier(0.2, 0.8, 0.2, 1);
+  --animate-fade-in: fade-in 160ms ease-out;
+
+  @keyframes sheet-in {
+    from {
+      transform: translateX(var(--sheet-from, 32px));
+      opacity: 0;
+    }
+  }
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+    }
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  html {
+    color-scheme: light;
+  }
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+  /* Indic scripts have taller marks than Latin and need more line height. */
+  :lang(kn),
+  :lang(hi) {
+    line-height: 1.7;
+  }
+}
+
+/*
+  Slim scrollbars without arrows. A scrolling area on a dark surface sets the two colours itself.
+  Chrome, Edge and Safari ignore the rounded thumb as soon as scrollbar-color or scrollbar-width
+  is set, so those are only for browsers without ::-webkit-scrollbar.
+*/
+@layer base {
+  :root {
+    --scrollbar-thumb: #bcc6d7;
+    --scrollbar-thumb-hover: #8593ad;
+  }
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  ::-webkit-scrollbar-button {
+    display: none;
+  }
+  ::-webkit-scrollbar-track,
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    min-height: 40px;
+    min-width: 40px;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    background: var(--scrollbar-thumb) padding-box;
+  }
+  ::-webkit-scrollbar-thumb:hover,
+  ::-webkit-scrollbar-thumb:active {
+    background-color: var(--scrollbar-thumb-hover);
+  }
+  @supports not selector(::-webkit-scrollbar) {
+    * {
+      scrollbar-width: thin;
+      scrollbar-color: var(--scrollbar-thumb) transparent;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after {
+    animation-duration: 1ms !important;
+    transition-duration: 1ms !important;
+  }
+}

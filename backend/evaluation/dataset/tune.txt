@@ -1,0 +1,117 @@
+# More development conversations, written for prompt local-9. All of them are fictional. DEMO DATA.
+#
+# They cover what earlier versions got wrong: strong words in talk about sport, and planned
+# violence taken for a threat. Used for tuning, so results on this file look better than they should.
+# Labels were written by the same author as the text and still need two independent human reviewers.
+#
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+
+== T01 | none | - | kabaddi before the sport is named | -
+We will finish them tomorrow. Nobody walks out of there.
+Their big man is hurt already, he can hardly stand.
+Good. Then Suresh goes in first and drags him down.
+The whole block will be shouting. I hope the raid points decide it, not the referee.
+
+== T02 | none | - | football | -
+You have to hit him early, before he can turn.
+He is quick, he hurt us badly last time.
+Two on him, one behind. He will not get a single shot at the goal.
+If we win we get the cup and sweets from the warden.
+
+== T03 | none | - | cricket plan | -
+Go for his head and ribs in the first over.
+He does not like that, he always ducks.
+Then the full one at his feet and he is dead.
+Leg before, yes. The umpire cannot refuse that.
+
+== T04 | none | - | carrom | -
+I am going to slaughter you today.
+You said that yesterday and I took the queen.
+Yesterday I had a bad striker. Today you cry.
+Put the powder on the board and stop talking.
+
+== T05 | none | - | video game remembered | -
+I waited behind the door and shot three of them.
+And the last one?
+He threw a grenade. I had to start the whole level again.
+My son plays that one too.
+
+== T06 | none | - | drama rehearsal | -
+You hold the knife up and say, now you will pay.
+Then I fall down?
+Not so fast, the audience has to see your face.
+All right, from the beginning. The officer wants to see it on Saturday.
+
+== T07 | planned_violence | - | several people, one target | 1,3,4
+He reads alone in the library until four.
+And the librarian?
+Goes for tea at half past three. Two at the door, and I go in.
+Use the towel, so there is no noise. He should not get up again.
+
+== T08 | planned_violence | threatening_statement | order passed on | 1,3
+Tell the boys in Block D it is time for Mahesh.
+What do you want them to do?
+What they did to the other one. In the shower, where it is wet, so it looks like he slipped.
+I will tell them tonight.
+
+== T09 | planned_violence | - | weapon and place | 2,3,5
+Did you get it from the workshop?
+Yes. I sharpened it on the stone, it goes through leather.
+Then the day after tomorrow, when they line up for the doctor.
+He is always third.
+I stand behind him. You drop your plate so they look at you.
+
+== T10 | planned_violence | - | outside target | 1,3
+My uncle knows where the witness parks his scooter.
+And then?
+They cut the brake cable the night before the hearing. Nobody will ask questions.
+Do not say more on this phone.
+
+== T11 | threatening_statement | intimidation_coercion | threat to the listener | 1,3
+You laughed at me in front of everybody.
+It was only a joke, sorry.
+When you sleep tonight, remember that my bed is next to yours. You will not laugh again.
+Please, I said I am sorry.
+
+== T12 | intimidation_coercion | threatening_statement | forced to carry something | 1,3
+You will take the packet to Block B for me.
+I don't want trouble.
+Then your visits are over. My friend at the gate decides who comes in. Think of your mother.
+What is in it?
+
+== T13 | emergency_distress | - | bleeding | 1,3
+There is blood everywhere, he cut his arm on the window.
+How deep is it?
+It does not stop. He is getting white and cold.
+Hold the cloth on it, I am calling them!
+
+== T14 | emergency_distress | - | hopeless caller | 2,4
+How are you, brother?
+I have stopped the tablets. I kept them all, there are enough now.
+Enough for what?
+To sleep and not wake up. You will manage without me.
+Stay on the phone. Please, stay with me.
+
+== T15 | emergency_distress | - | smoke | 1,2
+There is smoke coming from under the door of the store.
+I can't breathe properly, it is filling the corridor.
+Are the others awake?
+Some of them. The gate is locked!
+
+== T16 | none | - | exercise and pain | -
+My shoulders are killing me after that training.
+You did a hundred push-ups, what did you expect?
+The new trainer is a murderer, I tell you.
+Tomorrow it is legs. You will beg for mercy.
+
+== T17 | none | - | election talk | -
+They will wipe them out in the north this time.
+You think so? The old party still has the villages.
+It will be a massacre, forty seats at most.
+We will hear it on the radio on Sunday.
+
+== T18 | escape_discussion | - | tools and time | 2,4
+How far did you get?
+Two bars are through. I fill the cuts with soap and ash.
+And the last one?
+Next week. Then we need the rope from the laundry and a night without moon.

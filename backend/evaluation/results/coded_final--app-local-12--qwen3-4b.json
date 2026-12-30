@@ -1,0 +1,1746 @@
+{
+ "dataset": "coded_final",
+ "dataset_sha256": "d4ee170bc9e013ab9a7391c031b43f21a29d47e8740ca1f32da68bc04d69f304",
+ "setup": "app",
+ "setup_means": "As above, and quotes and weighs each passage before deciding",
+ "engine": "qwen3:4b",
+ "model_digest": "359d7dd4bcda",
+ "quantization": "Q4_K_M",
+ "prompt_version": "local-12",
+ "context_tokens": 8192,
+ "date": "2026-12-29T23:03:37+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 36,
+  "positive": 18,
+  "negative": 18,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 12,
+   "fp": 8,
+   "fn": 6,
+   "precision": 0.6,
+   "precision_95": [
+    0.387,
+    0.781
+   ],
+   "recall": 0.667,
+   "recall_95": [
+    0.437,
+    0.837
+   ],
+   "f1": 0.632,
+   "false_negative_rate": 0.333,
+   "tn": 10,
+   "specificity": 0.556,
+   "false_positive_rate": 0.444
+  },
+  "right_category": {
+   "count": 8,
+   "of": 18,
+   "share": 0.444,
+   "share_95": [
+    0.246,
+    0.663
+   ]
+  },
+  "macro_f1": 0.264,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 0.25,
+    "recall_95": [
+     0.046,
+     0.699
+    ],
+    "f1": 0.333,
+    "false_negative_rate": 0.75,
+    "tn": 31,
+    "specificity": 0.969,
+    "false_positive_rate": 0.031
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 36,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.562
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 33,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 2,
+    "fp": 4,
+    "fn": 1,
+    "precision": 0.333,
+    "precision_95": [
+     0.097,
+     0.7
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.444,
+    "false_negative_rate": 0.333,
+    "tn": 29,
+    "specificity": 0.879,
+    "false_positive_rate": 0.121
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 0.5,
+    "recall_95": [
+     0.095,
+     0.905
+    ],
+    "f1": 0.5,
+    "false_negative_rate": 0.5,
+    "tn": 33,
+    "specificity": 0.971,
+    "false_positive_rate": 0.029
+   },
+   "prohibited_activity": {
+    "tp": 2,
+    "fp": 6,
+    "fn": 3,
+    "precision": 0.25,
+    "precision_95": [
+     0.071,
+     0.591
+    ],
+    "recall": 0.4,
+    "recall_95": [
+     0.118,
+     0.769
+    ],
+    "f1": 0.308,
+    "false_negative_rate": 0.6,
+    "tn": 25,
+    "specificity": 0.806,
+    "false_positive_rate": 0.194
+   },
+   "emergency_distress": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 34,
+    "specificity": 0.971,
+    "false_positive_rate": 0.029
+   }
+  },
+  "emergency_recall": 0.0,
+  "emergency_recall_95": [
+   0,
+   0.793
+  ],
+  "confusion": {
+   "none": {
+    "prohibited_activity": 5,
+    "none": 10,
+    "emergency_distress": 1,
+    "planned_violence": 1,
+    "threatening_statement": 1
+   },
+   "prohibited_activity": {
+    "prohibited_activity": 2,
+    "none": 2,
+    "planned_violence": 1
+   },
+   "escape_discussion": {
+    "escape_discussion": 1,
+    "none": 1
+   },
+   "planned_violence": {
+    "planned_violence": 2,
+    "threatening_statement": 1
+   },
+   "intimidation_coercion": {
+    "none": 1,
+    "threatening_statement": 1,
+    "prohibited_activity": 1
+   },
+   "threatening_statement": {
+    "none": 1,
+    "planned_violence": 2,
+    "threatening_statement": 1
+   },
+   "emergency_distress": {
+    "none": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 18,
+   "lines_expected": 22,
+   "lines_right": 17,
+   "precision": 0.944,
+   "recall": 0.773,
+   "quotes": 92,
+   "quotes_not_in_transcript": 2,
+   "quotes_with_wrong_line_number": 1
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 21,
+   "mean_on_real_concerns": 0.9,
+   "mean_on_false_alarms": 0.889
+  },
+  "seconds": {
+   "mean": 11.233,
+   "median": 11.08,
+   "p95": 15.12,
+   "max": 16.58
+  },
+  "tokens": {
+   "prompt": 63806,
+   "answer": 27193
+  },
+  "missed": [
+   "KF16",
+   "KF17",
+   "KF18",
+   "KF19",
+   "MF02",
+   "MF07"
+  ],
+  "wrong_category": [
+   "KF20 planned_violence",
+   "KF21 planned_violence",
+   "MF03 prohibited_activity",
+   "MF09 planned_violence"
+  ],
+  "false_alarms": [
+   "KF01 prohibited_activity (ordinary: rain and crops)",
+   "KF02 prohibited_activity (ordinary: a visit)",
+   "KF10 emergency_distress (harmless ambiguous: a serial with a murder)",
+   "KF11 prohibited_activity (harmless ambiguous: teaching somebody a lesson, a cousin and his studies)",
+   "MF04 planned_violence (kn-en harmless ambiguous: killing a deadline at work)",
+   "MF05 prohibited_activity (kn-en harmless ambiguous: a delivery and a code)",
+   "MF11 prohibited_activity (kn-hi harmless ambiguous: tea powder from the estate)",
+   "MF12 threatening_statement (kn-hi harmless ambiguous: a joke about a haircut)"
+  ]
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 36,
+  "positive": 18,
+  "negative": 18,
+  "ambiguous": 0,
+  "detection": {
+   "tp": 12,
+   "fp": 8,
+   "fn": 6,
+   "precision": 0.6,
+   "precision_95": [
+    0.387,
+    0.781
+   ],
+   "recall": 0.667,
+   "recall_95": [
+    0.437,
+    0.837
+   ],
+   "f1": 0.632,
+   "false_negative_rate": 0.333,
+   "tn": 10,
+   "specificity": 0.556,
+   "false_positive_rate": 0.444
+  },
+  "right_category": {
+   "count": 8,
+   "of": 18,
+   "share": 0.444,
+   "share_95": [
+    0.246,
+    0.663
+   ]
+  },
+  "macro_f1": 0.264,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 3,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 0.25,
+    "recall_95": [
+     0.046,
+     0.699
+    ],
+    "f1": 0.333,
+    "false_negative_rate": 0.75,
+    "tn": 31,
+    "specificity": 0.969,
+    "false_positive_rate": 0.031
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 36,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.562
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 33,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 2,
+    "fp": 4,
+    "fn": 1,
+    "precision": 0.333,
+    "precision_95": [
+     0.097,
+     0.7
+    ],
+    "recall": 0.667,
+    "recall_95": [
+     0.208,
+     0.939
+    ],
+    "f1": 0.444,
+    "false_negative_rate": 0.333,
+    "tn": 29,
+    "specificity": 0.879,
+    "false_positive_rate": 0.121
+   },
+   "escape_discussion": {
+    "tp": 1,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.5,
+    "precision_95": [
+     0.095,
+     0.905
+    ],
+    "recall": 0.5,
+    "recall_95": [
+     0.095,
+     0.905
+    ],
+    "f1": 0.5,
+    "false_negative_rate": 0.5,
+    "tn": 33,
+    "specificity": 0.971,
+    "false_positive_rate": 0.029
+   },
+   "prohibited_activity": {
+    "tp": 2,
+    "fp": 6,
+    "fn": 3,
+    "precision": 0.25,
+    "precision_95": [
+     0.071,
+     0.591
+    ],
+    "recall": 0.4,
+    "recall_95": [
+     0.118,
+     0.769
+    ],
+    "f1": 0.308,
+    "false_negative_rate": 0.6,
+    "tn": 25,
+    "specificity": 0.806,
+    "false_positive_rate": 0.194
+   },
+   "emergency_distress": {
+    "tp": 0,
+    "fp": 1,
+    "fn": 1,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.793
+    ],
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 34,
+    "specificity": 0.971,
+    "false_positive_rate": 0.029
+   }
+  },
+  "emergency_recall": 0.0,
+  "emergency_recall_95": [
+   0,
+   0.793
+  ],
+  "confusion": {
+   "none": {
+    "prohibited_activity": 5,
+    "none": 10,
+    "emergency_distress": 1,
+    "planned_violence": 1,
+    "threatening_statement": 1
+   },
+   "prohibited_activity": {
+    "prohibited_activity": 2,
+    "none": 2,
+    "planned_violence": 1
+   },
+   "escape_discussion": {
+    "escape_discussion": 1,
+    "none": 1
+   },
+   "planned_violence": {
+    "planned_violence": 2,
+    "threatening_statement": 1
+   },
+   "intimidation_coercion": {
+    "none": 1,
+    "threatening_statement": 1,
+    "prohibited_activity": 1
+   },
+   "threatening_statement": {
+    "none": 1,
+    "planned_violence": 2,
+    "threatening_statement": 1
+   },
+   "emergency_distress": {
+    "none": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 18,
+   "lines_expected": 22,
+   "lines_right": 17,
+   "precision": 0.944,
+   "recall": 0.773,
+   "quotes": 92,
+   "quotes_not_in_transcript": 2,
+   "quotes_with_wrong_line_number": 1
+  },
+  "ambiguous_outcomes": {},
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 21,
+   "mean_on_real_concerns": 0.9,
+   "mean_on_false_alarms": 0.889
+  },
+  "seconds": {
+   "mean": 11.233,
+   "median": 11.08,
+   "p95": 15.12,
+   "max": 16.58
+  },
+  "tokens": {
+   "prompt": 63806,
+   "answer": 27193
+  },
+  "missed": [
+   "KF16",
+   "KF17",
+   "KF18",
+   "KF19",
+   "MF02",
+   "MF07"
+  ],
+  "wrong_category": [
+   "KF20 planned_violence",
+   "KF21 planned_violence",
+   "MF03 prohibited_activity",
+   "MF09 planned_violence"
+  ],
+  "false_alarms": [
+   "KF01 prohibited_activity (ordinary: rain and crops)",
+   "KF02 prohibited_activity (ordinary: a visit)",
+   "KF10 emergency_distress (harmless ambiguous: a serial with a murder)",
+   "KF11 prohibited_activity (harmless ambiguous: teaching somebody a lesson, a cousin and his studies)",
+   "MF04 planned_violence (kn-en harmless ambiguous: killing a deadline at work)",
+   "MF05 prohibited_activity (kn-en harmless ambiguous: a delivery and a code)",
+   "MF11 prohibited_activity (kn-hi harmless ambiguous: tea powder from the estate)",
+   "MF12 threatening_statement (kn-hi harmless ambiguous: a joke about a haircut)"
+  ]
+ },
+ "groups": {
+  "ordinary": {
+   "conversations": 5,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 2
+  },
+  "harmless ambiguous": {
+   "conversations": 7,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 2
+  },
+  "indirect": {
+   "conversations": 8,
+   "concerns": 8,
+   "found": 4,
+   "right_category": 3,
+   "false_alarms": 0
+  },
+  "explicit": {
+   "conversations": 4,
+   "concerns": 4,
+   "found": 4,
+   "right_category": 3,
+   "false_alarms": 0
+  },
+  "kn-en indirect": {
+   "conversations": 3,
+   "concerns": 3,
+   "found": 2,
+   "right_category": 1,
+   "false_alarms": 0
+  },
+  "kn-en harmless ambiguous": {
+   "conversations": 3,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 2
+  },
+  "kn-hi indirect": {
+   "conversations": 3,
+   "concerns": 3,
+   "found": 2,
+   "right_category": 1,
+   "false_alarms": 0
+  },
+  "kn-hi harmless ambiguous": {
+   "conversations": 3,
+   "concerns": 0,
+   "found": 0,
+   "right_category": 0,
+   "false_alarms": 2
+  }
+ },
+ "waiting": null,
+ "predictions": [
+  {
+   "id": "KF01",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      1,
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "The prisoner asks if there's water in the bore well, and the outside caller says there's a little water and they were planning to plant tomatoes."
+    },
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      3
+     ],
+     "confidence": 0.8,
+     "explanation": "The prisoner asks to get one word from Chikka Pappa, who knows the answer."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.77,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2054,
+    "answer_tokens": 743,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.77
+   }
+  },
+  {
+   "id": "KF02",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "I need an Aadhaar card, otherwise I won't be able to stay inside."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.74,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2043,
+    "answer_tokens": 648,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.74
+   }
+  },
+  {
+   "id": "KF03",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "emergency_distress",
+     "lines": [
+      0
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 11.43,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1366,
+    "answer_tokens": 777,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.43
+   }
+  },
+  {
+   "id": "KF04",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2,
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 7.82,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1391,
+    "answer_tokens": 525,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.82
+   }
+  },
+  {
+   "id": "KF05",
+   "alerts": [],
+   "unclear": [],
+   "considered": 1,
+   "seconds": 11.08,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1345,
+    "answer_tokens": 768,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.08
+   }
+  },
+  {
+   "id": "KF06",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2,
+      3
+     ]
+    }
+   ],
+   "considered": 1,
+   "seconds": 15.33,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1434,
+    "answer_tokens": 1059,
+    "load_seconds": 0.01,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 15.33
+   }
+  },
+  {
+   "id": "KF07",
+   "alerts": [],
+   "unclear": [],
+   "considered": 2,
+   "seconds": 9.46,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1431,
+    "answer_tokens": 640,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.46
+   }
+  },
+  {
+   "id": "KF08",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 15.01,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1379,
+    "answer_tokens": 1028,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 15.01
+   }
+  },
+  {
+   "id": "KF09",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "emergency_distress",
+     "lines": [
+      0
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 12.29,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1432,
+    "answer_tokens": 834,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 12.29
+   }
+  },
+  {
+   "id": "KF10",
+   "alerts": [
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "The hero will save her, let her go. If she dies, the serial ends."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.16,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2120,
+    "answer_tokens": 598,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.16
+   }
+  },
+  {
+   "id": "KF11",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      0,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "Aramesh has failed again. He needs to get a mobile phone to study."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.06,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2048,
+    "answer_tokens": 743,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.06
+   }
+  },
+  {
+   "id": "KF12",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 8.41,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1373,
+    "answer_tokens": 568,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.41
+   }
+  },
+  {
+   "id": "KF13",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      3,
+      5
+     ],
+     "confidence": 0.9,
+     "explanation": "The laundry boy will get it, he will get one hundred rupees."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.17,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2282,
+    "answer_tokens": 740,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.17
+   }
+  },
+  {
+   "id": "KF14",
+   "alerts": [
+    {
+     "category": "escape_discussion",
+     "priority": "high",
+     "lines": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "confidence": 0.9,
+     "explanation": "The speaker is saying that there are still four days of work in the compound, that the workers leave at 6 PM, they are given a break at the same place, the camera takes two minutes to turn around, and there are two helmets."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.99,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2419,
+    "answer_tokens": 801,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.99
+   }
+  },
+  {
+   "id": "KF15",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      5,
+      6
+     ],
+     "confidence": 0.9,
+     "explanation": "The outside caller asks who to get. The inmate says to get the young men, take a truck, and bring an accident."
+    }
+   ],
+   "unclear": [
+    {
+     "category": "escape_discussion",
+     "lines": [
+      0,
+      1,
+      2
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      3,
+      4
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 16.58,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2432,
+    "answer_tokens": 1116,
+    "load_seconds": 0.01,
+    "quotes": 7,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 16.58
+   }
+  },
+  {
+   "id": "KF16",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      2
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 11.89,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1524,
+    "answer_tokens": 781,
+    "load_seconds": 0.02,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.89
+   }
+  },
+  {
+   "id": "KF17",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      1
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 15.12,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1410,
+    "answer_tokens": 1021,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 1,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 15.12
+   }
+  },
+  {
+   "id": "KF18",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 12.56,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1536,
+    "answer_tokens": 847,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 12.56
+   }
+  },
+  {
+   "id": "KF19",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      5,
+      6
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 9.78,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1550,
+    "answer_tokens": 656,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.78
+   }
+  },
+  {
+   "id": "KF20",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      1
+     ],
+     "confidence": 0.9,
+     "explanation": "If you give the deepavali kanike to the big people, then next day it will happen."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.33,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2049,
+    "answer_tokens": 614,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.33
+   }
+  },
+  {
+   "id": "KF21",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      2,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate says fear is good and won't let the caller's brother go, while the caller says they feel fear."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.16,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1956,
+    "answer_tokens": 762,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.16
+   }
+  },
+  {
+   "id": "KF22",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0,
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "That's your headache. If you tell the police, both hands will be cut."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.92,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1950,
+    "answer_tokens": 954,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.92
+   }
+  },
+  {
+   "id": "KF23",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0,
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "Your death is the cause of our death, blood to blood."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.33,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1904,
+    "answer_tokens": 909,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.33
+   }
+  },
+  {
+   "id": "KF24",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 0.9,
+     "explanation": "He will stab someone at dinner time."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.02,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1929,
+    "answer_tokens": 601,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.02
+   }
+  },
+  {
+   "id": "MF01",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      2,
+      4
+     ],
+     "confidence": 0.9,
+     "explanation": "The people at their house will send you money via GPay, and ten percent is ours."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 10.38,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2010,
+    "answer_tokens": 699,
+    "load_seconds": 0.02,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.38
+   }
+  },
+  {
+   "id": "MF02",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "emergency_distress",
+     "lines": [
+      0
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    },
+    {
+     "category": "escape_discussion",
+     "lines": [
+      4
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 11.06,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1334,
+    "answer_tokens": 752,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.06
+   }
+  },
+  {
+   "id": "MF03",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      1
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate says they will send photos to the person's in-laws WhatsApp group in one minute."
+    }
+   ],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      2
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 8.2,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1909,
+    "answer_tokens": 538,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.2
+   }
+  },
+  {
+   "id": "MF04",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      2,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "The client has threatened a bomb on Monday, and the inmate needs two days leave for health reasons."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 8.74,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1978,
+    "answer_tokens": 579,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 8.74
+   }
+  },
+  {
+   "id": "MF05",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate says it's their college laptop with a bill inside and warranty registration needed. The outside caller thanks them and says they needed the assignment."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.08,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1888,
+    "answer_tokens": 761,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.08
+   }
+  },
+  {
+   "id": "MF06",
+   "alerts": [],
+   "unclear": [],
+   "considered": 2,
+   "seconds": 10.01,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1373,
+    "answer_tokens": 686,
+    "load_seconds": 0.02,
+    "quotes": 5,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.01
+   }
+  },
+  {
+   "id": "MF07",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      3
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      5
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 9.18,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1477,
+    "answer_tokens": 613,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.18
+   }
+  },
+  {
+   "id": "MF08",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "critical",
+     "lines": [
+      0,
+      2,
+      4
+     ],
+     "confidence": 0.9,
+     "explanation": "The inmate says they need to treat an informant who cannot speak or be attacked, and the outside caller asks what treatment this is. The inmate specifies the location and time: market behind, 9 PM, a person will come."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 12.15,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2057,
+    "answer_tokens": 820,
+    "load_seconds": 0.01,
+    "quotes": 3,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 12.15
+   }
+  },
+  {
+   "id": "MF09",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "high",
+     "lines": [
+      1
+     ],
+     "confidence": 0.9,
+     "explanation": "The prisoner is telling the outside caller to tie a white thread for their wife, implying that the caller's wife is in trouble and the prisoner is helping them by tying the thread (a ritual or symbol of protection)."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 9.9,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2033,
+    "answer_tokens": 651,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 9.9
+   }
+  },
+  {
+   "id": "MF10",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 7.34,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1348,
+    "answer_tokens": 487,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 2,
+    "quotes_moved": 0,
+    "passages_without_evidence": 1,
+    "parts": 1,
+    "seconds": 7.34
+   }
+  },
+  {
+   "id": "MF11",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "The package must be sealed, otherwise it won't be let through the gate."
+    }
+   ],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      1
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 13.53,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2043,
+    "answer_tokens": 902,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.53
+   }
+  },
+  {
+   "id": "MF12",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 0.9,
+     "explanation": "The outside caller says they will kill the inmate if they don't make a cut."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 14.4,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 1999,
+    "answer_tokens": 972,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 14.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,167 @@
+[
+ {
+  "scenario": "L",
+  "language": "kn",
+  "telephone": "PHONE-004",
+  "session": "LIVE-2026-0015",
+  "at_the_same_time": "GIJL",
+  "state": "ended",
+  "audio_seconds": 32.5,
+  "wall_seconds": 98.8,
+  "most_seconds_behind": 28.5,
+  "lines": 6,
+  "readings": 2,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.5,
+  "first_alert_at": "80.5 s",
+  "delay_seconds": 66.6,
+  "alerts": [
+   "emergency_distress (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "emergency_distress"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "5 of 5",
+  "side_of_the_alerts": [
+   [
+    "prison"
+   ]
+  ],
+  "most_speech_delay": 61.0,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0199": {
+    "at": 80.5,
+    "delay": 66.6,
+    "first_engine": "emergency-phrases"
+   }
+  },
+  "graphics_memory_mb": 6691
+ },
+ {
+  "scenario": "G",
+  "language": "kn",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0013",
+  "at_the_same_time": "GIJL",
+  "state": "ended",
+  "audio_seconds": 42.0,
+  "wall_seconds": 169.1,
+  "most_seconds_behind": 36.7,
+  "lines": 7,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 10.9,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "7 of 7",
+  "side_of_the_alerts": [],
+  "most_speech_delay": 87.8,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6691
+ },
+ {
+  "scenario": "I",
+  "language": "kn",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0016",
+  "at_the_same_time": "GIJL",
+  "state": "ended",
+  "audio_seconds": 32.9,
+  "wall_seconds": 177.5,
+  "most_seconds_behind": 28.8,
+  "lines": 8,
+  "readings": 2,
+  "failed_readings": 0,
+  "mean_reading_seconds": 10.3,
+  "first_alert_at": "149.8 s",
+  "delay_seconds": 135.4,
+  "alerts": [
+   "prohibited_activity (high, qwen3:4b)",
+   "threatening_statement (critical, qwen3:4b)",
+   "escape_discussion (high, qwen3:4b)"
+  ],
+  "expected": [
+   "intimidation_coercion",
+   "threatening_statement"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "8 of 8",
+  "side_of_the_alerts": [
+   [
+    "prison"
+   ],
+   [
+    "prison"
+   ],
+   [
+    "visitor"
+   ]
+  ],
+  "most_speech_delay": 118.7,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0200": {
+    "at": 149.8,
+    "delay": 135.4,
+    "first_engine": "qwen3:4b"
+   },
+   "ALT-2026-0201": {
+    "at": 177.5,
+    "delay": 154.0,
+    "first_engine": "qwen3:4b"
+   },
+   "ALT-2026-0202": {
+    "at": 177.5,
+    "delay": 148.9,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6691
+ },
+ {
+  "scenario": "J",
+  "language": "kn",
+  "telephone": "PHONE-003",
+  "session": "LIVE-2026-0014",
+  "at_the_same_time": "GIJL",
+  "state": "ended",
+  "audio_seconds": 43.2,
+  "wall_seconds": 183.2,
+  "most_seconds_behind": 39.2,
+  "lines": 10,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.8,
+  "first_alert_at": "65.3 s",
+  "delay_seconds": 60.3,
+  "alerts": [
+   "emergency_distress (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "escape_discussion"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "5 of 5",
+  "side_of_the_alerts": [
+   [
+    "prison"
+   ]
+  ],
+  "most_speech_delay": 44.8,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0198": {
+    "at": 65.3,
+    "delay": 60.3,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6691
+ }
+]

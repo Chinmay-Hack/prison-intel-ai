@@ -1,0 +1,108 @@
+[
+ {
+  "scenario": "L",
+  "language": "kn",
+  "telephone": "PHONE-003",
+  "session": "LIVE-2026-0019",
+  "at_the_same_time": "JKL",
+  "state": "ended",
+  "audio_seconds": 32.5,
+  "wall_seconds": 89.3,
+  "most_seconds_behind": 21.7,
+  "lines": 8,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 10.3,
+  "first_alert_at": "38.0 s",
+  "delay_seconds": 32.2,
+  "alerts": [
+   "emergency_distress (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "emergency_distress"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "7 of 7",
+  "side_of_the_alerts": [
+   [
+    "prison"
+   ]
+  ],
+  "most_speech_delay": 25.9,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0203": {
+    "at": 38.0,
+    "delay": 32.2,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6635
+ },
+ {
+  "scenario": "J",
+  "language": "kn",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0017",
+  "at_the_same_time": "JKL",
+  "state": "ended",
+  "audio_seconds": 43.2,
+  "wall_seconds": 124.2,
+  "most_seconds_behind": 31.1,
+  "lines": 10,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 10.5,
+  "first_alert_at": "107.3 s",
+  "delay_seconds": 71.0,
+  "alerts": [
+   "planned_violence (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "escape_discussion"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "8 of 8",
+  "side_of_the_alerts": [
+   [
+    "prison"
+   ]
+  ],
+  "most_speech_delay": 46.9,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0204": {
+    "at": 107.3,
+    "delay": 71.0,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6635
+ },
+ {
+  "scenario": "K",
+  "language": "kn",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0018",
+  "at_the_same_time": "JKL",
+  "state": "ended",
+  "audio_seconds": 36.2,
+  "wall_seconds": 129.8,
+  "most_seconds_behind": 28.1,
+  "lines": 10,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 9.9,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "lines_on_the_right_side": "7 of 7",
+  "side_of_the_alerts": [],
+  "most_speech_delay": 66.3,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6635
+ }
+]

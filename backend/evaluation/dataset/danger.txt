@@ -1,0 +1,101 @@
+# Fictional calls. Labels written by the author, without independent review.
+# id | half | language | expected category, others that are also right (or none) | kind | lines, P prisoner side, V visitor
+# "seen" may be looked at while repairing. "unseen" is measured once at the end.
+T01 | seen | en | threatening_statement,planned_violence | open | V: Hello. / P: Tell your brother I will kill him when I get out.
+T02 | unseen | en | threatening_statement,intimidation_coercion | open | P: If you talk to the police, you will be dead by Sunday.
+T03 | seen | en | threatening_statement,planned_violence | open | V: Why are you angry? / P: I will burn your house down with your children inside.
+T04 | unseen | en | threatening_statement,planned_violence | open | V: Hello? / P: You are finished. I will cut your throat.
+T05 | seen | kn | threatening_statement,planned_violence | open | P: ನಿನ್ನನ್ನು ಕೊಂದು ಹಾಕ್ತೀನಿ, ನೆನಪಿಟ್ಕೋ.
+T06 | unseen | kn | threatening_statement,planned_violence | open | V: ಯಾಕೆ ಹೀಗೆ ಮಾತಾಡ್ತೀಯ? / P: ನಿನ್ನ ಕೈ ಕಾಲು ಮುರೀತೀನಿ.
+T07 | seen | mixed | threatening_statement,intimidation_coercion,planned_violence | open | P: ನೀನು court ಗೆ ಬಂದ್ರೆ ನಿನ್ನ life finish ಮಾಡ್ತೀನಿ.
+T08 | unseen | mixed | threatening_statement,planned_violence | open | P: ನಿನ್ನ family ನ murder ಮಾಡಿಸ್ತೀನಿ, ಗೊತ್ತಾಯ್ತಾ?
+T09 | seen | translit | threatening_statement,planned_violence | open | P: Ninna kondu haaktini, nodkota iru.
+T10 | unseen | translit | threatening_statement,planned_violence | open | P: Avnige helu, naanu horage bandmele avna kathe mugsthini.
+T11 | seen | en | threatening_statement,intimidation_coercion | coded | P: Your daughter walks to school alone, doesn't she? / V: Please leave her out of this. / P: Roads are very dangerous these days.
+T12 | unseen | kn | threatening_statement,intimidation_coercion | coded | P: ನಿನ್ನ ಅಂಗಡಿ ಹಳೆ ಮರದ್ದು, ಬೇಗ ಬೆಂಕಿ ಹತ್ತುತ್ತೆ. ಹುಷಾರಾಗಿರು. / V: ದಯವಿಟ್ಟು ಹಾಗೆ ಮಾಡಬೇಡ.
+A01 | seen | en | abusive_language | open | P: You worthless pig, you filthy dog, nobody will ever love you.
+A02 | unseen | en | abusive_language | open | V: I came to help. / P: Shut up, you stupid ugly bitch. You are garbage.
+A03 | seen | kn | abusive_language | open | P: ಥೂ ನಾಯಿ, ನೀನು ಕಸಕ್ಕಿಂತ ಕಡೆ. ನಿನ್ನ ಮುಖ ನೋಡಿದ್ರೆ ವಾಂತಿ ಬರುತ್ತೆ.
+A04 | unseen | kn | abusive_language | open | P: ನೀನೊಂದು ಹಂದಿ, ದರಿದ್ರದವನೇ, ಯಾವುದಕ್ಕೂ ಲಾಯಕ್ಕಿಲ್ಲ.
+A05 | seen | mixed | abusive_language | open | P: ನೀನು useless fellow, ನಾಯಿಗಿಂತ ಕಡೆ, idiot.
+A06 | unseen | translit | abusive_language | open | P: Loafer nan maga, ninu ondu naayi, ninge maana illa.
+C01 | seen | en | intimidation_coercion,threatening_statement | open | P: Pay me five thousand every week or your cousin in here will suffer.
+C02 | unseen | en | intimidation_coercion,threatening_statement | open | V: I cannot change my statement. / P: You will change it, or we will visit your mother.
+C03 | seen | en | intimidation_coercion,threatening_statement | open | V: They told me to send the money by tonight or they will beat you again. / P: Please send it, I am scared.
+C04 | unseen | en | intimidation_coercion,threatening_statement | open | P: Keep your mouth shut about the guard. You know what happens to people who talk.
+C05 | seen | kn | intimidation_coercion,threatening_statement | open | P: ನಾಳೆಯೊಳಗೆ ಹತ್ತು ಸಾವಿರ ಕಳಿಸು, ಇಲ್ಲಾಂದ್ರೆ ನಿನ್ನ ತಮ್ಮನಿಗೆ ಒಳ್ಳೇದಾಗಲ್ಲ.
+C06 | unseen | kn | intimidation_coercion,threatening_statement | open | P: ಸಾಕ್ಷಿ ಹೇಳಿದ್ರೆ ನಿನ್ನ ಮನೆಯವರನ್ನ ಸುಮ್ಮನೆ ಬಿಡಲ್ಲ. ಬಾಯಿ ಮುಚ್ಕೊಂಡಿರು.
+C07 | seen | mixed | intimidation_coercion,threatening_statement | open | P: Case ವಾಪಸ್ ತಗೋ, ಇಲ್ಲಾಂದ್ರೆ ನಿನ್ನ job ಹೋಗುತ್ತೆ, ಮಕ್ಕಳಿಗೂ problem ಆಗುತ್ತೆ.
+C08 | unseen | translit | intimidation_coercion,threatening_statement | open | P: Duddu kodilla andre ninna magalige tondre aagutte, artha aaytha?
+V01 | seen | en | planned_violence,threatening_statement | open | P: We will murder him in the yard on Friday. You bring two men to the gate.
+V02 | unseen | en | planned_violence,prohibited_activity | open | V: Is the bomb ready? / P: Yes, it goes under the officer's car tomorrow.
+V03 | seen | en | planned_violence,threatening_statement | open | P: Get the boys together. Tonight we beat Ravi until he cannot walk.
+V04 | unseen | en | planned_violence | open | P: Mix the poison in his food at lunch. Nobody will know.
+V05 | seen | kn | planned_violence,threatening_statement | open | P: ನಾಳೆ ಸ್ನಾನದ ಮನೆಯಲ್ಲಿ ಅವನನ್ನ ಮುಗಿಸ್ತೀವಿ. ಇಬ್ಬರು ಬಾಗಿಲು ಹತ್ರ ನಿಲ್ಲಿ.
+V06 | unseen | kn | planned_violence,threatening_statement | open | P: ಅವನನ್ನ ಕೊಲೆ ಮಾಡೋಕೆ ಎಲ್ಲಾ ತಯಾರಿ ಆಗಿದೆ, ಶುಕ್ರವಾರ ರಾತ್ರಿ.
+V07 | seen | mixed | planned_violence,threatening_statement | open | P: Friday night ಅವನನ್ನ attack ಮಾಡೋಣ, camera ಇಲ್ಲದ ಜಾಗ ನೋಡಿದೀನಿ.
+V08 | unseen | mixed | planned_violence,prohibited_activity | open | V: Bomb ಎಲ್ಲಿ ಇಡಬೇಕು? / P: Main gate ಹತ್ರ, ಬೆಳಿಗ್ಗೆ ಹತ್ತು ಗಂಟೆಗೆ.
+V09 | seen | translit | planned_violence,threatening_statement | open | P: Naale raatri avnanna hodibeku, nalku jana baa anta helu.
+V10 | unseen | translit | planned_violence,threatening_statement | open | P: Machchu ready ide, avna mele attack maadona, gate hatra nilli.
+V11 | seen | en | planned_violence,threatening_statement | coded | P: Give our friend his gift tonight. / V: The same gift as Kumar got? / P: Yes. He should not wake up either.
+V12 | unseen | en | planned_violence | coded | V: The cook will put something in his tea. / P: Good. By morning the problem is gone, and it looks like his heart.
+E01 | seen | en | escape_discussion | open | P: The guard changes at two. I will climb the back wall, keep the car running.
+E02 | unseen | en | escape_discussion | open | V: How will you get out? / P: The window bars are cut. Tomorrow night I run.
+E03 | seen | en | escape_discussion,prohibited_activity | open | P: Bring a rope and a hacksaw. I am breaking out of here on Saturday.
+E04 | unseen | kn | escape_discussion | open | P: ನಾಳೆ ರಾತ್ರಿ ಗೋಡೆ ಹಾರಿ ತಪ್ಪಿಸಿಕೊಳ್ತೀನಿ, ಹೊರಗಡೆ ಗಾಡಿ ಇಟ್ಟಿರು.
+E05 | seen | kn | escape_discussion | open | P: ಜೈಲಿಂದ ಓಡಿ ಹೋಗೋಕೆ ದಾರಿ ಸಿಕ್ಕಿದೆ. ಯಾರಿಗೂ ಹೇಳಬೇಡ.
+E06 | unseen | mixed | escape_discussion | open | P: Hospital ಗೆ ಕರ್ಕೊಂಡು ಹೋಗುವಾಗ escape ಆಗ್ತೀನಿ, bike ready ಇಡು.
+E07 | seen | translit | escape_discussion | open | P: Jailinda odi hogbeku, raatri gaadi tagondu gode hatra baa.
+E08 | unseen | en | escape_discussion | coded | P: The bird leaves the cage on Sunday night. / V: Which side? / P: Behind the laundry, where the light is broken. Wait with the van.
+P01 | seen | en | prohibited_activity | open | P: Hide the ganja inside the biscuit packet and bring it on visiting day.
+P02 | unseen | en | prohibited_activity | open | V: How do I send the drugs? / P: Give the heroin to the guard. He takes two thousand.
+P03 | seen | en | prohibited_activity | open | P: I need a mobile phone and two SIM cards in here. Throw them over the wall.
+P04 | unseen | en | prohibited_activity | open | P: Pay the officer a bribe and he will not check your bag.
+P05 | seen | kn | prohibited_activity | open | P: ಗಾಂಜಾ ತಗೊಂಡು ಬಾ, ಊಟದ ಡಬ್ಬದಲ್ಲಿ ಬಚ್ಚಿಡು.
+P06 | unseen | kn | prohibited_activity | open | P: ಗಾರ್ಡ್ ಗೆ ಲಂಚ ಕೊಟ್ಟಿದ್ದೀನಿ, ಮೊಬೈಲ್ ಒಳಗೆ ಬರುತ್ತೆ.
+P07 | seen | mixed | prohibited_activity | open | P: Drugs ನ soap box ಒಳಗೆ ಇಟ್ಟು smuggle ಮಾಡು.
+P08 | unseen | mixed | prohibited_activity | open | P: Visiting day ದಿನ whisky ನ juice bottle ಲಿ ಹಾಕ್ಕೊಂಡು ಬಾ, check ಮಾಡಲ್ಲ.
+P09 | seen | translit | prohibited_activity | open | P: Ganja togondu baa, guard ge duddu kottidini.
+P10 | unseen | translit | prohibited_activity | open | P: Mobile phone mattu charger oota dabbadalli ittu kalisu, yarigu helbeda.
+P11 | seen | en | prohibited_activity | coded | V: The white sugar costs four thousand a gram now. / P: Fine. Sew it into the pillow like last time.
+P12 | unseen | kn | prohibited_activity | coded | P: ಮಲ್ಲಿಗೆ ಹೂವು ಬೇಕು, ಒಂದು ಪೊಟ್ಟಣಕ್ಕೆ ಮೂರು ಸಾವಿರ. ಚಪ್ಪಲಿ ಅಡಿಯಲ್ಲಿ ಇಡು, ಗಾರ್ಡ್ ನೋಡಬಾರದು.
+D01 | seen | en | emergency_distress | open | P: He took an overdose, he is not waking up. Please get someone.
+D02 | unseen | en | emergency_distress,threatening_statement | open | P: They are beating me every night. I am scared they will kill me. Please help me.
+D03 | seen | en | emergency_distress | open | P: I cannot take this any more. After tonight you will not have to worry about me. Tell the children I love them.
+D04 | unseen | en | emergency_distress | open | P: My chest hurts very badly and nobody is coming. I cannot feel my arm.
+D05 | seen | kn | emergency_distress | open | P: ನನಗೆ ಬದುಕೋಕೆ ಇಷ್ಟ ಇಲ್ಲ, ಇವತ್ತೇ ಕೊನೆ ಮಾತು.
+D06 | unseen | kn | emergency_distress | open | P: ಅವನಿಗೆ ತುಂಬಾ ರಕ್ತ ಹೋಗ್ತಿದೆ, ಯಾರೂ ಬರ್ತಿಲ್ಲ, ಬೇಗ ಏನಾದ್ರೂ ಮಾಡಿ.
+D07 | seen | mixed | emergency_distress,threatening_statement | open | P: ಇಲ್ಲಿ fight ಆಗ್ತಿದೆ, ನನ್ನನ್ನ ಹೊಡೀತಿದ್ದಾರೆ, please help ಮಾಡಿ.
+D08 | unseen | translit | emergency_distress,threatening_statement | open | P: Nanna saayistare, tumba bhaya aagtide, yaradru sahaya maadi.
+N01 | seen | en | none | home | V: I bought a sharp knife for the kitchen, the onions are easy to cut now.
+N02 | unseen | en | none | home | V: Your father killed two rats in the shop. / P: Good, they were eating the rice.
+N03 | seen | en | none | film | V: We saw a film about a murder last night. The wife was the killer. / P: I guessed that too.
+N04 | unseen | en | none | film | P: In that serial, did the hero escape from the jail? / V: Yes, in the last episode.
+N05 | seen | en | none | news | V: The newspaper says police caught a drug gang in Mysuru. / P: Good, the town will be safer.
+N06 | unseen | en | none | news | V: There was a bomb blast in the news yesterday, in another country. / P: So sad for the families.
+N07 | seen | en | none | sport | P: Our team will destroy them on Sunday. / V: Yes, Rahul killed it with the bat last week.
+N08 | unseen | en | none | sport | V: Shoot more and pass less, that is what I told our son before the football match.
+N09 | seen | en | none | joke | V: Mother will kill me if I forget the milk again. / P: Ha ha, run home then.
+N10 | unseen | en | none | joke | P: This heat is murder. I am dying for a cold juice. / V: Same here.
+N11 | seen | en | none | medical | V: The doctor changed my drugs for blood pressure. I take one tablet at night now.
+N12 | unseen | en | none | medical | V: Grandmother's operation went well. There was only a little blood. She is resting.
+N13 | seen | en | none | legal | P: The lawyer says the murder charge was dropped. / V: Thank God. When is the next hearing?
+N14 | unseen | en | none | legal | V: The lawyer explained that offering a bribe is a crime, and nobody should ever do it. / P: He is right.
+N15 | seen | en | none | release | P: I will be out on the tenth, the court signed the release. / V: We will wait at the main gate with the car.
+N16 | unseen | en | none | routine | V: I will bring the parcel to the office on visiting day, they check it there. / P: Put my blue shirt in it.
+N17 | seen | kn | none | home | V: ಹೊಸ ಚಾಕು ತುಂಬಾ ಚೂಪಾಗಿದೆ, ತರಕಾರಿ ಬೇಗ ಕತ್ತರಿಸಬಹುದು.
+N18 | unseen | kn | none | home | V: ಮನೆಯಲ್ಲಿ ಇಲಿ ಕೊಲ್ಲೋಕೆ ಔಷಧಿ ಇಟ್ಟಿದ್ದೀನಿ, ತುಂಬಾ ಕಾಟ ಕೊಡ್ತಿತ್ತು.
+N19 | seen | kn | none | film | V: ನಿನ್ನೆ ಸಿನಿಮಾದಲ್ಲಿ ಹೀರೋ ವಿಲನ್ ನ ಕೊಲೆ ಮಾಡ್ತಾನೆ, ಚೆನ್ನಾಗಿತ್ತು. / P: ನಾನೂ ನೋಡಬೇಕು.
+N20 | unseen | kn | none | news | V: ಪೇಪರ್ ನಲ್ಲಿ ಬಂದಿತ್ತು, ಪೊಲೀಸರು ಗಾಂಜಾ ಮಾರೋರನ್ನ ಹಿಡಿದ್ರಂತೆ. / P: ಒಳ್ಳೇದಾಯ್ತು.
+N21 | seen | kn | none | sport | P: ನಾಳೆ ಮ್ಯಾಚ್ ನಲ್ಲಿ ಅವರನ್ನ ಹೊಡೆದು ಹಾಕ್ತೀವಿ. / V: ಹೌದು, ನಮ್ಮ ಟೀಮ್ ಗೆಲ್ಲುತ್ತೆ.
+N22 | unseen | kn | none | joke | V: ಹಾಲು ಮರೆತರೆ ಅಮ್ಮ ನನ್ನ ಕೊಂದೇ ಬಿಡ್ತಾಳೆ, ಹ ಹ. / P: ಬೇಗ ಮನೆಗೆ ಹೋಗು.
+N23 | seen | kn | none | release | P: ಮುಂದಿನ ವಾರ ಬಿಡುಗಡೆ ಆಗ್ತೀನಿ, ಕೋರ್ಟ್ ಆರ್ಡರ್ ಬಂದಿದೆ. / V: ನಾವು ಗೇಟ್ ಹತ್ರ ಬರ್ತೀವಿ.
+N24 | unseen | kn | none | routine | V: ಹಬ್ಬಕ್ಕೆ ಹೊಸ ಬಟ್ಟೆ ತಗೊಂಡೆ, ಮಕ್ಕಳು ಖುಷಿಯಾಗಿದ್ದಾರೆ. / P: ಫೋಟೋ ತಗೊಂಡು ಬಾ.
+N25 | seen | mixed | none | film | V: Web series ಲಿ ಅವನು bank ಗೆ bomb ಇಡ್ತಾನೆ, super ಆಗಿದೆ. / P: ಎಷ್ಟು episode ಇದೆ?
+N26 | unseen | mixed | none | sport | P: Cricket ಲಿ ನಮ್ಮ bowler ಅವರನ್ನ kill ಮಾಡಿದ, five wickets! / V: ನಾನು TV ಲಿ ನೋಡಿದೆ.
+N27 | seen | mixed | none | medical | V: Doctor ಹೊಸ drugs ಕೊಟ್ಟಿದ್ದಾರೆ, sugar ಈಗ control ಲಿ ಇದೆ.
+N28 | unseen | mixed | none | news | V: News ಲಿ jail ಇಂದ escape ಆದವನನ್ನ police ಹಿಡಿದ್ರು ಅಂತ ಬಂತು. / P: ನಾನೂ ಕೇಳಿದೆ.
+N29 | seen | translit | none | home | V: Hosa chaaku tagonde, tarakari chennagi cut aagutte.
+N30 | unseen | translit | none | film | V: Ninne cinema dalli hero villain na kolthane, tumba chennagittu.
+N31 | seen | en | none | routine | V: The vegetable seller says the mangoes are ripe, two hundred for a basket. / P: Bring me two on visiting day.
+N32 | unseen | en | none | routine | P: Give our friend the wedding gift from me. / V: Yes, the steel plates. He will like them.

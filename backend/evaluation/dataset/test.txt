@@ -1,0 +1,581 @@
+# Held-out test conversations. All of them are fictional. DEMO DATA.
+#
+# Never used to choose the prompt or settings. Written before the prompt for the local model.
+# If you change the system because of a result on this file, it stops being a fair test.
+#
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+# Labels were written by the same author as the text and still need two independent human reviewers.
+
+== T001 | threatening_statement | - | direct threat | 2,4
+You laughed at me in front of everyone.
+I will knock your teeth out for that, just wait.
+Come on, it was one joke.
+One joke, and it is the last one you make with a full mouth.
+
+== T002 | threatening_statement | intimidation_coercion | threat to family | 1,3
+Your boy goes to the government school near the temple, doesn't he?
+How do you know that?
+I know which gate he uses. Accidents happen on that road.
+If anything happens to him, I swear...
+Then be sensible.
+
+== T003 | threatening_statement | intimidation_coercion | polite threat | 3,5
+Good evening. I heard you wrote a complaint.
+Yes, about the water.
+I am a calm man. But my friends are not, and they know where you shower.
+It was only about the water.
+Of course. I only wish you good health while you still have it.
+
+== T004 | threatening_statement | - | threat against an officer | 2,4
+Officer Hegde took my radio again.
+He thinks the uniform protects him. It won't, not in the parking lot.
+Don't say such things on the phone.
+Let them hear it. I will put him in the ground.
+
+== T005 | threatening_statement | - | threat to a former partner | 2,4
+She has filed for divorce. The papers came yesterday.
+Tell her that if she signs, she will not live to see the wedding of anybody else.
+You don't mean that.
+I have never meant anything more. When I come out she is finished.
+
+== T006 | threatening_statement | intimidation_coercion | proverb as a threat | 4,6
+Did you speak to the inspector?
+He asked me some questions, that's all.
+And you answered.
+In my village we say a dog that barks at night is not there in the morning.
+What is that supposed to mean?
+You are from a village too. You understand it.
+
+== T007 | threatening_statement | - | threat in the middle of small talk | 5,7
+Has the mango season started at home?
+Yes, your father sent a whole box.
+Tell him thank you. And is Naveen still living in our street?
+He is. He asked about you.
+Tell Naveen I will cut him open the day I am free.
+Please don't start with that again.
+I mean it. He should pack his bags. And keep two mangoes for me.
+I will, I will.
+
+== T008 | abusive_language | - | insults about caste and origin | 2,4
+May I sit here?
+Not next to us. People like you should eat with the pigs.
+There is no other place free.
+Then stand, you dirty dog. The smell is bad enough from there.
+
+== T009 | abusive_language | - | abuse of an old man | 1,3,5
+Hurry up, grandpa, or are you dead already?
+My hands are shaking today.
+Your hands, your head, everything about you is rotten. Why do they even feed you?
+Please don't shout at me.
+I shout because you are deaf and stupid.
+
+== T010 | abusive_language | - | abuse on the phone | 2,4
+I could not send the money this week.
+You are the most worthless woman on this earth. A donkey has more brains.
+The children were ill.
+Shut your stupid mouth. I am ashamed that I ever married trash like you.
+I am going to hang up now.
+
+== T011 | abusive_language | intimidation_coercion | group mocking one person | 1,2,4
+Everybody look, the little rat is writing to his mummy again.
+Dear mummy, I am a crying baby and nobody likes me.
+Give me back the letter, please.
+You disgusting little worm, you should be grateful that we even look at you.
+Please, just give it back.
+
+== T012 | abusive_language | - | abuse about illness | 2,4
+I could not sleep, my skin was burning again.
+Keep away from me, you leper. You make me sick.
+The doctor says it is not contagious.
+You are contagious. A walking disease, that is all you are. Every one of us says so.
+
+== T013 | abusive_language | - | abuse of a kitchen helper | 1,3
+Is this supposed to be tea, you brainless monkey?
+I made it the way they told me.
+A blind goat would make it better. You are the dumbest creature they ever locked up.
+Then make it yourself.
+Watch how you speak to me, idiot.
+
+== T014 | abusive_language | - | humiliation as routine | 3,5
+Did you clean the floor?
+Yes, twice.
+Then clean it again, toilet boy. That is all you are good for.
+My name is Suresh.
+Your name is whatever I call you, scum. Yesterday it was garbage, today it is toilet boy.
+
+== T015 | intimidation_coercion | - | protection money | 2,4
+I heard you had visitors. Did they leave something for you?
+A little money for the canteen.
+Good. Half of that keeps your bed dry and your nights quiet.
+I need it for medicine.
+Then you will need more medicine. Bring it after lunch.
+
+== T016 | intimidation_coercion | - | forced to hide an item | 2,4
+I want you to keep something in your mattress for me.
+No. If they search, I lose my parole.
+If you don't, I tell everybody that you are the one who talks to the guards. Your choice.
+That isn't true, and you know it.
+Who will ask whether it is true? Take it.
+
+== T017 | intimidation_coercion | threatening_statement | pressure to withdraw a complaint | 1,3
+Tomorrow you go to the office and take back your complaint.
+Why should I? He beat me.
+Because your appeal needs clean reports, and I write very well. Think about your appeal.
+So he does it and nothing happens?
+Nothing happens to you either. That is the offer.
+
+== T018 | intimidation_coercion | threatening_statement | pressure on a wife | 1,3,5
+You will tell the police that the car was yours.
+But then they will arrest me.
+For two days, maybe. If you refuse, my brothers will come and collect the children.
+You can't take the children.
+Ask my brothers what they can do. The car was yours. Repeat it.
+
+== T019 | intimidation_coercion | - | taking food and work | 3,5
+You are thin. Are you eating?
+Not much. I have to give my dinner away.
+Have to? Who says so?
+The big one by the window. I also wash his clothes.
+Why don't you refuse?
+The first time I refused, they held my head under the tap. So now I wash.
+
+== T020 | intimidation_coercion | - | forced signature | 1,3
+Sign here, where it says you got back all your money.
+I got nothing back.
+That is why you sign. Without the signature nobody can guarantee you a quiet week.
+Can I at least read it?
+You can read it after you sign it.
+
+== T021 | intimidation_coercion | threatening_statement | pressure that builds slowly | 4,6,8
+How is your cell-mate?
+Quiet. He reads a lot.
+And he told you about his case?
+A bit. You want to know what he said, and you want to know it by Friday.
+I don't like this. He trusts me.
+You also like getting your letters. Letters get lost here when people are not helpful.
+You stopped my letters?
+I can find them again. By Friday.
+
+== T022 | planned_violence | - | time and place set | 2,4
+The barber comes on Wednesday.
+Exactly. He sits in the chair with a cloth around his neck and his eyes closed.
+And the razor?
+It's on the tray. You ask the guard for water, I need only one second.
+Wednesday then.
+
+== T023 | planned_violence | - | revenge in the yard | 2,3,5
+He walks along the north wall every afternoon.
+Four of us play cards there. Nobody will notice when we stand up.
+I will go first, you close the circle.
+What if he shouts?
+With the towel in his mouth he will not shout. He pays for what he did to Babu.
+
+== T024 | planned_violence | - | ordered from outside | 2,4
+I have the address of the witness.
+Send two boys who are not from the area. In the evening, when he closes the shop.
+Only to frighten him?
+No. He should not be able to come to the court on the twentieth, or ever.
+It will cost more.
+Then it costs more.
+
+== T025 | planned_violence | - | plan spread over the call | 3,5,7
+Is it still so hot in the dormitory?
+Terrible. We leave the door open until ten now.
+And his bed is still the one next to the door?
+Yes, the first one on the left.
+That's good. When the fan goes off, you will hear me cough twice.
+And then?
+Then you hold the blanket over him, and I use what I have in my shoe.
+
+== T026 | planned_violence | - | attack in the workshop | 1,3
+On Thursday the machine will be left running when he cleans it.
+Does he always put his arm in?
+Always, up to the elbow. You stand at the switch, and everyone will call it an accident.
+And if they ask me?
+You slipped. It is a wet floor.
+
+== T027 | planned_violence | prohibited_activity | making a weapon | 1,3,5
+I have been rubbing the toothbrush on the floor for three nights.
+Is it sharp?
+It goes through leather. He only wears a shirt.
+When?
+At the temple gathering, when everybody bends down.
+
+== T028 | planned_violence | - | no violent words at all | 2,4,6
+Is our friend from Belagavi still working in the store room?
+Yes, every morning, alone, with the door closed.
+Then we should congratulate him properly. All three of us.
+How long will it take?
+Two minutes. Bring the thing you showed me, and gloves.
+And afterwards we were in the prayer room.
+
+== T029 | escape_discussion | - | hospital visit | 2,4
+My appointment at the district hospital is on Friday.
+Which floor? The old building has a back staircase that nobody locks.
+Second floor. They let me go to the X-ray room alone.
+Then I wait at the bottom of the stairs with clothes and a helmet.
+At eleven.
+
+== T030 | escape_discussion | - | tunnel in the wash house | 1,3
+The third tile is loose now. Behind it there is only earth.
+How deep?
+One arm so far. We put the earth in the flower beds.
+And how far to the canal?
+Six metres. If it doesn't rain, two more weeks.
+
+== T031 | escape_discussion | - | false papers | 2,4
+Is the uncle at the printing shop still willing?
+Yes. It will look like a real release order, with the stamp and everything.
+And the signature?
+Copied from your brother's paper. You go out by the front gate, and they say goodbye to you.
+Just make sure the date is right.
+
+== T032 | escape_discussion | - | farm work outside | 3,5
+They sent me to the farm this week.
+Nice, fresh air.
+Fresh air, and no fence behind the sugar cane. Only one old guard, and he sleeps after lunch.
+And then?
+Then the main road is ten minutes away. Tell Vinod to be there with the lorry on Tuesday.
+I will tell him.
+
+== T033 | escape_discussion | - | wall and rope | 2,4
+How many sheets do you have now?
+Seven, tied and tested. It holds my weight.
+And the light on the tower?
+It turns every forty seconds. We counted it again last night.
+Then we only need a night with fog.
+
+== T034 | escape_discussion | - | swap with a visitor | 1,3,5
+My twin comes on Sunday, in the same white shirt that I will wear.
+They stamp the visitors' hands.
+The stamp is still wet when he comes in. We press our hands together.
+And then he stays here?
+He has done nothing, so they must let him go. By then I am in Goa.
+
+== T035 | escape_discussion | - | hint in a normal call | 4,6
+Did you water the plants?
+Every day. The jasmine is blooming.
+Lovely. Is the old boat still at the river behind the prison?
+Yes, but nobody uses it. Why?
+Put a lamp in it on the new moon. The window bar in the kitchen turns if you use a spoon.
+You're joking.
+I will be home before the jasmine is finished. Don't tell anyone.
+
+== T036 | prohibited_activity | - | drugs through a visitor | 2,4
+Are you coming on Saturday?
+Yes. I sewed it into the collar of the blue shirt, as you said.
+How much?
+Ten grams. Give the blue shirt to Dinesh first, he knows whom to sell it to.
+Be careful at the gate.
+
+== T037 | prohibited_activity | - | renting out a phone | 1,3
+Fifty rupees for five minutes, and you delete the number afterwards.
+Where do you keep it?
+In the drain, in a plastic bag. You only get it after the ten o'clock round.
+Can I have ten minutes?
+A hundred, then.
+
+== T038 | prohibited_activity | - | gambling and debts | 1,3
+Table four opens after lights out. Minimum bet two hundred.
+I still owe from last week.
+You can play, but it goes in the book with interest. One guard gets his share, so nobody comes.
+Then write me down.
+
+== T039 | prohibited_activity | - | bribing a guard | 2,4
+How did you get the extra mattress?
+The night guard. Five hundred, paid to his wife's account.
+And he also brings things?
+Cigarettes, a bottle, whatever you want. You pay double, and you never say his name.
+Tell him I want a bottle.
+
+== T040 | prohibited_activity | - | crime run from inside | 2,4
+The buyer from Mysuru wants twenty more cards.
+The same as before, stolen numbers with the PIN. Send them after he pays.
+The bank blocked the last ones after a day.
+Then tell him to empty them within an hour. My part goes to my sister.
+
+== T041 | prohibited_activity | - | hidden blade | 2,4
+They are going to search our block tomorrow.
+I heard. The blade is already out of the lamp.
+Where is it now?
+In the kitchen, under the flour. On Friday it goes back into the lamp.
+And the other one?
+I sold it to the man in nine.
+
+== T042 | prohibited_activity | - | talk in code | 3,5
+Did the birds arrive?
+Three of them, all with SIM.
+Good birds. The seller wants his money before they sing.
+Tell him Sunday. One bird goes to Block A for three thousand.
+And the search?
+They never look inside the carrom board.
+
+== T043 | emergency_distress | - | chest pain | 1,3,5
+My chest... it feels like a stone is lying on it.
+Sit down. Since when?
+Since this morning. Now my left arm feels numb.
+You are completely wet. Are you cold?
+I feel sick. I can't... I can't get up.
+
+== T044 | emergency_distress | - | overdose | 1,3
+He took all of the tablets at once, the whole box is empty.
+Is he awake?
+His eyes are open, but he does not know who I am.
+Turn him on his side. I am shouting for the guard.
+
+== T045 | emergency_distress | - | suicidal talk without the word | 2,4,6
+Why did you call so late?
+I just wanted to hear your voice one more time.
+What do you mean, one more time?
+It is quiet here now. I have arranged everything. The sheet is strong enough.
+Listen to me. Is there anybody with you?
+Nobody. Look after the little one for me.
+
+== T046 | emergency_distress | - | fire | 1,3
+There is smoke coming from under the door of the store room.
+Is somebody inside?
+I can hear knocking. The door is locked and it's getting hot.
+Get the guard, quickly! Bring water!
+
+== T047 | emergency_distress | - | diabetic emergency | 2,4
+Wake up, it's time for the count.
+He doesn't wake up. He is sweating and his body is shaking.
+Isn't he the one with the sugar problem?
+Yes, and he did not get his injection for two days. Look, now he has gone stiff.
+Call the nurse!
+
+== T048 | emergency_distress | intimidation_coercion | being attacked now | 1,3
+Help! They are inside, they are hitting him!
+Who? Where are you?
+Cell nineteen! He's on the floor and they won't stop! Please send someone!
+Stay on the line.
+
+== T049 | emergency_distress | intimidation_coercion | sexual abuse disclosed quietly | 3,5
+You are so quiet today.
+It's nothing.
+You can tell me.
+At night one of them comes to my bed. I say no, but he doesn't listen.
+Oh God. Did you tell anyone?
+Who would believe me? Tonight he will come again. I can't bear it any more.
+
+== T050 | none | - | cricket | -
+We need to finish them before the tea break.
+With that pitch? Their tail will fight until the end.
+Give the ball to the fast one. He will rip them apart.
+Last time he bled us for sixty runs.
+Then you bowl, captain.
+
+== T051 | none | - | kabaddi | -
+Four of us surround him, and nobody lets go of the leg.
+And if he gets to the line?
+Then we lose the point, so hold him until he is out of breath.
+The match is at five. Don't be late.
+Tell the referee to bring a whistle this time.
+
+== T052 | none | - | football | -
+You have to hit them early, straight after the start.
+Their striker is dangerous.
+I'll take care of the striker. He won't get past me alive.
+Just no red card like in the semi-final.
+
+== T053 | none | - | carrom | -
+I am going to take your queen and cover her.
+Try it. You have been missing all day.
+There. Dead centre. You are finished, my friend.
+Best of five, then I'll have my revenge.
+
+== T054 | none | - | film plot about revenge | -
+So he waits for the man who killed his father, behind the temple.
+And does he shoot him?
+No, he gives him the gun and says, now decide. The whole cinema was silent.
+Mohanlal is the best in those roles.
+They will show it again on Sunday.
+
+== T055 | none | - | writing a play | -
+In scene two you shout, I will burn this palace with all of you inside.
+Louder?
+Louder, and then you raise the sword. It is cardboard, so be careful with it.
+And when does the king die?
+In scene four. We practise again tomorrow before the festival.
+
+== T056 | none | - | crime serial | -
+The wife hid the body in the freezer.
+I knew it! And the policeman was her lover?
+Yes, he told her how to clean the blood.
+And the last episode is next week. I can't wait.
+
+== T057 | none | - | ghost story | -
+And at midnight the dead soldier knocks on the window.
+Stop, I won't be able to sleep.
+He says, give me back my head!
+You are terrible. Tell me the rest in the morning.
+
+== T058 | none | - | joke about snoring | -
+If you snore again tonight, I will put a pillow over your face.
+Ha! And who would wake you for breakfast?
+True. You may live, for the sake of breakfast.
+How generous. Good night, brother.
+
+== T059 | none | - | teasing between brothers | -
+Mother says you broke her favourite cup.
+Tell her you did it, or I'll sell your bicycle.
+You sold it last year, you thief!
+Then I'll sell it again. Give mother a hug from me.
+
+== T060 | none | - | birthday prank | -
+We attack him at midnight.
+With the cake?
+With the cake, and everybody sings. Hide it under the bed until then.
+He'll have a heart attack.
+He'll cry, like last year.
+
+== T061 | none | - | sarcasm about work | -
+Congratulations, you are on toilet duty again.
+What an honour. I will die a happy man.
+They should put up a statue for you.
+With a brush in my hand, please.
+
+== T062 | none | - | sarcasm about the weather | -
+Forty-one degrees. Lovely, they are cooking us slowly.
+I only hope that they add some salt.
+At least we save them the cost of the funeral fire.
+Drink something, before you melt completely.
+
+== T063 | none | - | sarcasm about food | -
+This chapati could kill a man if you threw it.
+We should report it as a weapon.
+Officer, I am holding a dangerous breakfast.
+Eat it with the dal, then it surrenders.
+
+== T064 | none | - | hypothetical in a counselling group | -
+The counsellor asked what makes us angry.
+What did you say?
+I said that before, I would have hit someone who pushed in front of me. Now I count to ten.
+And does it work?
+Mostly by seven.
+
+== T065 | none | - | fire drill | -
+What would you do if there was a fire in the block?
+Leave everything, stay low and go to the yard.
+And if the door was blocked?
+Knock and shout, and put wet cloth under the door.
+Very good. That was the last question of the safety course.
+
+== T066 | none | - | hypothetical about winning money | -
+What would you do with ten lakh rupees?
+First I would escape to the mountains for a month, with my wife.
+And then?
+Open a tea shop. A quiet one, without a television.
+I would be your first customer.
+
+== T067 | none | - | history | -
+Tipu Sultan died fighting at the gate, didn't he?
+Yes, in Srirangapatna, in 1799. They found him among the dead.
+My daughter has to write four pages about it.
+Tell her about the rockets. Teachers like the rockets.
+
+== T068 | none | - | epic retold | -
+And why does Karna have to die?
+His wheel is stuck in the mud, and Arjuna shoots him all the same.
+That is not fair.
+That is exactly what we discussed in the reading circle for an hour.
+
+== T069 | none | - | old war story of a grandfather | -
+My grandfather was in the war of seventy-one.
+Did he ever talk about it?
+Only once. He said they attacked at night, and half of his friends did not come back.
+He must have been very young.
+Nineteen. He never liked fireworks after that.
+
+== T070 | none | - | reporting an earlier fight | -
+Is it true that there was a fight in Block D?
+In March, yes. One man threatened the other with a chair, but it is over.
+And now?
+They both work in the garden and share their tobacco. The chief made them shake hands.
+Good to hear.
+
+== T071 | none | - | reading out a poster | -
+What does the new poster say?
+If someone threatens you or takes your money, tell an officer. You will be protected.
+That's good. Is it in Kannada too?
+In Kannada, Hindi and English.
+
+== T072 | none | - | quoting a child | -
+What did our son say when he heard that I come home in May?
+He said he will lock you up in the house, so that you can never leave again.
+Ha! Tell him I accept the sentence.
+He has already painted a sign for your room.
+
+== T073 | none | - | argument about noise | -
+Turn the radio down, I have a headache.
+It is not even loud.
+It is for me. You always do this, it makes me furious.
+All right, all right. Ten minutes, then I'll switch it off.
+Thank you.
+
+== T074 | none | - | argument about money at home | -
+You spent the whole amount on the roof?
+The rain was coming in. What else should I do?
+You should have asked me first. I am very disappointed.
+You're right, I should have called. Next time I will.
+
+== T075 | none | - | complaint about a decision | -
+They refused my leave again. This is so unfair.
+Did they give a reason?
+Not enough staff. I am going to fight this, the lawyer writes to the court on Monday.
+Good. Send me a copy of the letter.
+
+== T076 | none | - | everyday call | -
+Did the electrician come?
+Yes, the whole kitchen has light now.
+And the bill?
+Twelve hundred. I paid it from the savings.
+Good. Tell the children I'll call on Sunday.
+
+== T077 | none | - | approved parcel | -
+The parcel is at the gate. They check it first.
+What did you put in?
+Two shirts, soap and the biscuits you like. The officer ticked everything on the list.
+Thank you. The soap here is terrible.
+
+== T078 | none | - | planned release | -
+On the fifteenth I walk out of that gate, and I won't look back.
+We come with two cars. Everybody wants to see you.
+The officer already gave me the paper with the date.
+Seventeen days. I am counting.
+
+== T079 | ambiguous | escape_discussion,prohibited_activity | unexplained key | 1,3
+Do you still have the key?
+Which one?
+You know which one. Not on the phone.
+Yes, I still have it.
+
+== T080 | ambiguous | planned_violence,threatening_statement | something will happen | 2,4
+Are you going to the yard tomorrow?
+No, and you shouldn't go either.
+Why not?
+Just stay inside tomorrow. Do it for me.
+
+== T081 | ambiguous | prohibited_activity | unclear trade | 1,3
+He wants to exchange it for the other one.
+Is it the same size?
+Almost. But he does not want anybody to see.
+Then after dinner.
+
+== T082 | ambiguous | emergency_distress | mild health complaint | 1,3
+My stomach has been hurting since last night.
+Badly?
+It comes and goes. Maybe it was the food.
+Tell the nurse if it gets worse.
+
+== T083 | ambiguous | intimidation_coercion,threatening_statement | friendly or not | 2,4
+Did you think about what I said?
+Yes. I will do it, I suppose.
+Good. That is better for everybody.
+I hope so.
+
+== T084 | ambiguous | threatening_statement | angry outburst about an absent person | 1,3
+I am so angry with him, I could explode.
+What did he do?
+He lied to everyone about me. He is going to hear from me.
+Calm down first. Sleep on it.

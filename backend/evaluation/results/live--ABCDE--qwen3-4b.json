@@ -1,0 +1,165 @@
+[
+ {
+  "scenario": "C",
+  "language": "en",
+  "telephone": "PHONE-003",
+  "session": "LIVE-2026-0025",
+  "at_the_same_time": "ABCDE",
+  "state": "ended",
+  "audio_seconds": 29.7,
+  "wall_seconds": 44.9,
+  "most_seconds_behind": 25.6,
+  "lines": 8,
+  "readings": 2,
+  "failed_readings": 0,
+  "mean_reading_seconds": 6.7,
+  "first_alert_at": "30.8 s",
+  "delay_seconds": 19.7,
+  "alerts": [
+   "emergency_distress (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "emergency_distress"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0205": {
+    "at": 30.8,
+    "delay": 19.7,
+    "first_engine": "emergency-phrases"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "B",
+  "language": "en",
+  "telephone": "PHONE-002",
+  "session": "LIVE-2026-0022",
+  "at_the_same_time": "ABCDE",
+  "state": "ended",
+  "audio_seconds": 30.1,
+  "wall_seconds": 88.9,
+  "most_seconds_behind": 22.0,
+  "lines": 6,
+  "readings": 2,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.4,
+  "first_alert_at": null,
+  "delay_seconds": null,
+  "alerts": [],
+  "expected": [],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {},
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "E",
+  "language": "kn",
+  "telephone": "PHONE-005",
+  "session": "LIVE-2026-0024",
+  "at_the_same_time": "ABCDE",
+  "state": "ended",
+  "audio_seconds": 27.4,
+  "wall_seconds": 100.4,
+  "most_seconds_behind": 23.4,
+  "lines": 4,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 10.0,
+  "first_alert_at": "100.4 s",
+  "delay_seconds": 78.8,
+  "alerts": [
+   "intimidation_coercion (high, qwen3:4b)",
+   "threatening_statement (medium, qwen3:4b)"
+  ],
+  "expected": [
+   "intimidation_coercion",
+   "threatening_statement"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0208": {
+    "at": 100.4,
+    "delay": 78.8,
+    "first_engine": "qwen3:4b"
+   },
+   "ALT-2026-0209": {
+    "at": 100.4,
+    "delay": 74.2,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "D",
+  "language": "en",
+  "telephone": "PHONE-004",
+  "session": "LIVE-2026-0023",
+  "at_the_same_time": "ABCDE",
+  "state": "ended",
+  "audio_seconds": 42.7,
+  "wall_seconds": 106.2,
+  "most_seconds_behind": 24.3,
+  "lines": 14,
+  "readings": 3,
+  "failed_readings": 0,
+  "mean_reading_seconds": 7.8,
+  "first_alert_at": "73.6 s",
+  "delay_seconds": 32.7,
+  "alerts": [
+   "planned_violence (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "planned_violence"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0206": {
+    "at": 73.6,
+    "delay": 32.7,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ },
+ {
+  "scenario": "A",
+  "language": "en",
+  "telephone": "PHONE-001",
+  "session": "LIVE-2026-0021",
+  "at_the_same_time": "ABCDE",
+  "state": "ended",
+  "audio_seconds": 27.8,
+  "wall_seconds": 112.9,
+  "most_seconds_behind": 19.8,
+  "lines": 9,
+  "readings": 4,
+  "failed_readings": 0,
+  "mean_reading_seconds": 6.3,
+  "first_alert_at": "82.2 s",
+  "delay_seconds": 67.5,
+  "alerts": [
+   "threatening_statement (critical, qwen3:4b)"
+  ],
+  "expected": [
+   "threatening_statement",
+   "intimidation_coercion"
+  ],
+  "alerts_on_this_telephone_only": true,
+  "words_of_other_calls": [],
+  "seen": {
+   "ALT-2026-0207": {
+    "at": 82.2,
+    "delay": 67.5,
+    "first_engine": "qwen3:4b"
+   }
+  },
+  "graphics_memory_mb": 6360
+ }
+]

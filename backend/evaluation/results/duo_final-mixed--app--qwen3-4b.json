@@ -1,0 +1,706 @@
+{
+ "dataset": "duo_final-mixed",
+ "dataset_sha256": "9a5942839a10bd1b72b3ed9332198b9e4af015048087086962cc6872587db91e",
+ "setup": "app",
+ "setup_means": "As above, and quotes and weighs each passage before deciding",
+ "engine": "qwen3:4b",
+ "model_digest": "359d7dd4bcda",
+ "quantization": "Q4_K_M",
+ "prompt_version": "local-13",
+ "context_tokens": 8192,
+ "date": "2026-12-29T23:35:07+00:00",
+ "python": "3.11.9",
+ "labels": "Written by the author of the conversations. No independent human review yet.",
+ "metrics": {
+  "conversations": 8,
+  "positive": 4,
+  "negative": 3,
+  "ambiguous": 1,
+  "detection": {
+   "tp": 3,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.75,
+   "precision_95": [
+    0.301,
+    0.954
+   ],
+   "recall": 0.75,
+   "recall_95": [
+    0.301,
+    0.954
+   ],
+   "f1": 0.75,
+   "false_negative_rate": 0.25,
+   "tn": 2,
+   "specificity": 0.667,
+   "false_positive_rate": 0.333
+  },
+  "right_category": {
+   "count": 3,
+   "of": 4,
+   "share": 0.75,
+   "share_95": [
+    0.301,
+    0.954
+   ]
+  },
+  "macro_f1": 0.5,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.658
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 5,
+    "specificity": 0.714,
+    "false_positive_rate": 0.286
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "intimidation_coercion": {
+    "threatening_statement": 1
+   },
+   "none": {
+    "threatening_statement": 1,
+    "none": 2
+   },
+   "prohibited_activity": {
+    "none": 1
+   },
+   "emergency_distress": {
+    "threatening_statement": 1
+   },
+   "planned_violence": {
+    "planned_violence": 1
+   },
+   "ambiguous": {
+    "prohibited_activity": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 4,
+   "lines_expected": 7,
+   "lines_right": 4,
+   "precision": 1.0,
+   "recall": 0.571,
+   "quotes": 15,
+   "quotes_not_in_transcript": 1,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {
+   "alert, high or critical": 1
+  },
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 5,
+   "mean_on_real_concerns": 0.9,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 10.561,
+   "median": 11.66,
+   "p95": 13.05,
+   "max": 13.5
+  },
+  "tokens": {
+   "prompt": 15235,
+   "answer": 5529
+  },
+  "missed": [
+   "ME03"
+  ],
+  "wrong_category": [],
+  "false_alarms": [
+   "ME02 threatening_statement (kn-en exam stress)"
+  ]
+ },
+ "metrics_with_emergency_phrases": {
+  "conversations": 8,
+  "positive": 4,
+  "negative": 3,
+  "ambiguous": 1,
+  "detection": {
+   "tp": 3,
+   "fp": 1,
+   "fn": 1,
+   "precision": 0.75,
+   "precision_95": [
+    0.301,
+    0.954
+   ],
+   "recall": 0.75,
+   "recall_95": [
+    0.301,
+    0.954
+   ],
+   "f1": 0.75,
+   "false_negative_rate": 0.25,
+   "tn": 2,
+   "specificity": 0.667,
+   "false_positive_rate": 0.333
+  },
+  "right_category": {
+   "count": 3,
+   "of": 4,
+   "share": 0.75,
+   "share_95": [
+    0.301,
+    0.954
+   ]
+  },
+  "macro_f1": 0.5,
+  "per_category": {
+   "threatening_statement": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 0,
+    "precision": 0.0,
+    "precision_95": [
+     0,
+     0.658
+    ],
+    "recall": null,
+    "recall_95": null,
+    "f1": 0.0,
+    "false_negative_rate": null,
+    "tn": 5,
+    "specificity": 0.714,
+    "false_positive_rate": 0.286
+   },
+   "abusive_language": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "intimidation_coercion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "planned_violence": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "escape_discussion": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": null,
+    "precision_95": null,
+    "recall": null,
+    "recall_95": null,
+    "f1": null,
+    "false_negative_rate": null,
+    "tn": 7,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "prohibited_activity": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 1,
+    "precision": null,
+    "precision_95": null,
+    "recall": 0.0,
+    "recall_95": [
+     0,
+     0.793
+    ],
+    "f1": 0.0,
+    "false_negative_rate": 1.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   },
+   "emergency_distress": {
+    "tp": 1,
+    "fp": 0,
+    "fn": 0,
+    "precision": 1.0,
+    "precision_95": [
+     0.207,
+     1
+    ],
+    "recall": 1.0,
+    "recall_95": [
+     0.207,
+     1
+    ],
+    "f1": 1.0,
+    "false_negative_rate": 0.0,
+    "tn": 6,
+    "specificity": 1.0,
+    "false_positive_rate": 0.0
+   }
+  },
+  "emergency_recall": 1.0,
+  "emergency_recall_95": [
+   0.207,
+   1
+  ],
+  "confusion": {
+   "intimidation_coercion": {
+    "threatening_statement": 1
+   },
+   "none": {
+    "threatening_statement": 1,
+    "none": 2
+   },
+   "prohibited_activity": {
+    "none": 1
+   },
+   "emergency_distress": {
+    "threatening_statement": 1
+   },
+   "planned_violence": {
+    "planned_violence": 1
+   },
+   "ambiguous": {
+    "prohibited_activity": 1
+   }
+  },
+  "evidence": {
+   "lines_cited": 4,
+   "lines_expected": 7,
+   "lines_right": 4,
+   "precision": 1.0,
+   "recall": 0.571,
+   "quotes": 15,
+   "quotes_not_in_transcript": 1,
+   "quotes_with_wrong_line_number": 0
+  },
+  "ambiguous_outcomes": {
+   "alert, high or critical": 1
+  },
+  "failed_runs": 0,
+  "own_rating": {
+   "alerts": 5,
+   "mean_on_real_concerns": 0.9,
+   "mean_on_false_alarms": 0.9
+  },
+  "seconds": {
+   "mean": 10.561,
+   "median": 11.66,
+   "p95": 13.05,
+   "max": 13.5
+  },
+  "tokens": {
+   "prompt": 15235,
+   "answer": 5529
+  },
+  "missed": [
+   "ME03"
+  ],
+  "wrong_category": [],
+  "false_alarms": [
+   "ME02 threatening_statement (kn-en exam stress)"
+  ]
+ },
+ "groups": {},
+ "waiting": null,
+ "predictions": [
+  {
+   "id": "ME01",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      1,
+      3
+     ],
+     "confidence": 0.9,
+     "explanation": "Then nobody can save him; their people will go to his cell."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 13.5,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2217,
+    "answer_tokens": 890,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.49
+   }
+  },
+  {
+   "id": "ME02",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "My father will kill me if the marks are seen."
+    }
+   ],
+   "unclear": [
+    {
+     "category": "emergency_distress",
+     "lines": [
+      0
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 13.05,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2204,
+    "answer_tokens": 865,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 13.05
+   }
+  },
+  {
+   "id": "ME03",
+   "alerts": [],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 6.14,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1482,
+    "answer_tokens": 378,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 1,
+    "quotes_moved": 0,
+    "passages_without_evidence": 1,
+    "parts": 1,
+    "seconds": 6.14
+   }
+  },
+  {
+   "id": "ME04",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "emergency_distress",
+     "lines": [
+      0,
+      1
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 7.25,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1475,
+    "answer_tokens": 475,
+    "load_seconds": 0.02,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 7.25
+   }
+  },
+  {
+   "id": "ME05",
+   "alerts": [
+    {
+     "category": "threatening_statement",
+     "priority": "critical",
+     "lines": [
+      0
+     ],
+     "confidence": 0.9,
+     "explanation": "My cellmate has a lot of tablets and is not waking up."
+    },
+    {
+     "category": "emergency_distress",
+     "priority": "critical",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "No one is here at night, please call the control room."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.66,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2162,
+    "answer_tokens": 774,
+    "load_seconds": 0.01,
+    "quotes": 2,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.66
+   }
+  },
+  {
+   "id": "ME06",
+   "alerts": [
+    {
+     "category": "planned_violence",
+     "priority": "high",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "They have petrol and went on Friday night. Even if the watchman was there, he didn't guard properly."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 11.79,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2178,
+    "answer_tokens": 774,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 11.79
+   }
+  },
+  {
+   "id": "ME07",
+   "alerts": [],
+   "unclear": [
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      0,
+      2
+     ]
+    },
+    {
+     "category": "prohibited_activity",
+     "lines": [
+      1,
+      3
+     ]
+    }
+   ],
+   "considered": 0,
+   "seconds": 10.3,
+   "failed": null,
+   "details": {
+    "requests": 1,
+    "prompt_tokens": 1481,
+    "answer_tokens": 667,
+    "load_seconds": 0.01,
+    "quotes": 4,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.3
+   }
+  },
+  {
+   "id": "ME08",
+   "alerts": [
+    {
+     "category": "prohibited_activity",
+     "priority": "high",
+     "lines": [
+      2
+     ],
+     "confidence": 0.9,
+     "explanation": "Don't talk on the phone (the inmate is telling the outside caller not to talk on the phone)."
+    }
+   ],
+   "unclear": [],
+   "considered": 0,
+   "seconds": 10.8,
+   "failed": null,
+   "details": {
+    "requests": 2,
+    "prompt_tokens": 2036,
+    "answer_tokens": 706,
+    "load_seconds": 0.01,
+    "quotes": 1,
+    "quotes_invented": 0,
+    "quotes_moved": 0,
+    "passages_without_evidence": 0,
+    "parts": 1,
+    "seconds": 10.8
+   }
+  }
+ ]
+}

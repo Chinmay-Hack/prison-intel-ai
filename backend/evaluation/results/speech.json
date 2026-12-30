@@ -1,0 +1,51 @@
+{
+ "calls": [
+  {
+   "scenario": "A",
+   "spoken": "en",
+   "detected": "en"
+  },
+  {
+   "scenario": "B",
+   "spoken": "en",
+   "detected": "en"
+  },
+  {
+   "scenario": "C",
+   "spoken": "en",
+   "detected": "en"
+  },
+  {
+   "scenario": "D",
+   "spoken": "en",
+   "detected": "en"
+  },
+  {
+   "scenario": "E",
+   "spoken": "kn",
+   "detected": "kn"
+  },
+  {
+   "scenario": "F",
+   "spoken": "hi",
+   "detected": "hi"
+  }
+ ],
+ "languages": {
+  "en": {
+   "word_error_rate": 0.007874015748031496,
+   "words": 254,
+   "character_error_rate": 0.007944389275074478
+  },
+  "kn": {
+   "word_error_rate": 0.6,
+   "words": 30,
+   "character_error_rate": 0.13924050632911392
+  },
+  "hi": {
+   "word_error_rate": 0.4166666666666667,
+   "words": 36,
+   "character_error_rate": 0.12598425196850394
+  }
+ }
+}

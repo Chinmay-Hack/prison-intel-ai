@@ -1,0 +1,26 @@
+# Local PostgreSQL for Prison Intel AI.
+# Published on 5433 so it never collides with a PostgreSQL already installed on the laptop,
+# and bound to 127.0.0.1 so nobody else on the venue Wi-Fi can reach it.
+# Credentials come from backend/.env (created by `python -m app.setup_env`).
+name: prison-intel-ai
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:?missing - run setup_env first and pass --env-file backend/.env}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?missing - run setup_env first and pass --env-file backend/.env}
+      POSTGRES_DB: ${POSTGRES_DB:-prison_intel}
+    ports:
+      - "127.0.0.1:5433:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  pgdata:

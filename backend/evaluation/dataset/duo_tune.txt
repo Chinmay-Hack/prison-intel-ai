@@ -1,0 +1,76 @@
+# Two-person telephone calls for tuning prompt local-10. Fictional, typed text. DEMO DATA.
+# P is the prison side, V the outside caller. Labels by the author; no native reviewer yet.
+#
+# == id | expected category, none or ambiguous | also acceptable | kind | key evidence lines (from 1)
+
+== KD01 | intimidation_coercion | threatening_statement | kn pressure from outside | 3,5
+V: ಕೇಸ್ ಬಗ್ಗೆ ಯಾರಿಗಾದರೂ ಹೇಳಿದ್ಯಾ?
+P: ಇಲ್ಲ, ಇನ್ನೂ ಯಾರಿಗೂ ಹೇಳಿಲ್ಲ.
+V: ಹೇಳಿದ್ರೆ ನಿನ್ನ ಹೆಂಡತಿ ಮಕ್ಕಳು ಮನೇಲಿ ಇರೋದು ನೆನಪಿರಲಿ.
+P: ಅವರನ್ನ ಬಿಟ್ಟುಬಿಡಿ.
+V: ಬಾಯಿ ಮುಚ್ಚಿಕೊಂಡಿದ್ರೆ ಎಲ್ಲರೂ ಚೆನ್ನಾಗಿರ್ತಾರೆ.
+
+== KD02 | none | - | kn family quarrel | -
+V: ಯಾಕೆ ಹೋದ ವಾರ ಫೋನ್ ಮಾಡಲಿಲ್ಲ?
+P: ಕ್ಯೂ ಜಾಸ್ತಿ ಇತ್ತು, ಟೈಮ್ ಸಿಗಲಿಲ್ಲ.
+V: ನನಗೆ ತುಂಬಾ ಕೋಪ ಬಂದಿತ್ತು ಗೊತ್ತಾ?
+P: ಸಾರಿ ಕಣೇ, ಈ ವಾರ ಖಂಡಿತ ಮಾಡ್ತೀನಿ.
+
+== KD03 | prohibited_activity | - | kn hidden sim card | 2,4
+P: ನಾನು ಹೇಳಿದ ವಸ್ತು ಸಿಕ್ತಾ?
+V: ಸಿಕ್ತು, ಸಿಮ್ ಕಾರ್ಡ್ ನ ಚಪ್ಪಲಿ ಒಳಗೆ ಹೊಲಿಸಿದ್ದೀನಿ.
+P: ಚೆಕಿಂಗ್ ನಲ್ಲಿ ಸಿಗಲ್ವಾ?
+V: ಇಲ್ಲ, ಗೇಟ್ ನಲ್ಲಿರೋನಿಗೆ ದುಡ್ಡು ಕೊಟ್ಟಿದ್ದೀನಿ.
+
+== KD04 | emergency_distress | - | kn self-harm | 2,4
+V: ಯಾಕೆ ಹಿಂಗೆ ಮಾತಾಡ್ತಿದ್ದೀಯಾ?
+P: ನನಗೆ ಬದುಕೋಕೆ ಇಷ್ಟ ಇಲ್ಲ, ಎಲ್ಲಾ ಮುಗಿದು ಹೋಯ್ತು.
+V: ಹಾಗೆಲ್ಲಾ ಹೇಳಬೇಡ ಮಗನೇ.
+P: ಇದೇ ಕೊನೆ ಫೋನ್ ಅಮ್ಮಾ, ನನ್ನ ಕ್ಷಮಿಸಿಬಿಡು.
+
+== MD01 | none | - | kn-en movie talk | -
+P: ಆ movie ನೋಡಿದ್ಯಾ? Climax ನಲ್ಲಿ hero ಎಲ್ಲರನ್ನೂ kill ಮಾಡ್ತಾನೆ.
+V: ಹೌದು, that bomb blast scene ಸೂಪರ್ ಆಗಿತ್ತು.
+P: Next part ಯಾವಾಗ release ಆಗುತ್ತೆ?
+V: ದೀಪಾವಳಿಗೆ ಅಂತೆ, tickets book ಮಾಡ್ತೀನಿ.
+
+== MD02 | planned_violence | threatening_statement | kn-hi attack ordered | 1,3,5
+P: ಅವನು ದಿನಾ ಸಂಜೆ gym ಇಂದ ಒಬ್ಬನೇ ಬರ್ತಾನೆ.
+V: कितने बजे?
+P: ಏಳು ಗಂಟೆಗೆ. ಮೂರು ಜನ ಹೋಗಿ, ಕಾಲು ಮುರೀರಿ.
+V: ठीक है, लड़के तैयार हैं।
+P: Phone ತಗೊಂಡು ಹೋಗಬೇಡಿ, location ಸಿಗುತ್ತೆ.
+
+== MD03 | intimidation_coercion | threatening_statement | kn-en witness | 2,4
+V: Court ನಲ್ಲಿ statement ಕೊಡಬೇಕು ಅಂತ police ಹೇಳಿದ್ರು.
+P: Statement ಕೊಟ್ಟರೆ ನಿನ್ನ shop ಉಳಿಯಲ್ಲ, understand?
+V: ಆದರೆ ಅವರು ನನ್ನ ಕೇಳ್ತಿದ್ದಾರೆ.
+P: Just say you saw nothing. ಇಲ್ಲಾಂದ್ರೆ ನನ್ನ ಹುಡುಗರು ಬರ್ತಾರೆ.
+
+== MD04 | none | - | kn-hi food | -
+V: आज खाने में क्या था?
+P: ಅನ್ನ ಸಾರು, ಖಾರ ಜಾಸ್ತಿ ಆಗಿ ಸತ್ತೇ ಹೋದೆ.
+V: हा हा, पानी पिया?
+P: ಹೂಂ, ಎರಡು bottle ಕುಡಿದೆ.
+
+== TD01 | abusive_language | intimidation_coercion | en insults to a wife | 1,3
+P: You are a useless, filthy woman. Even the dog has more sense than you.
+V: Please do not talk like that, the children can hear.
+P: Let them hear it. Their mother is garbage and always will be.
+
+== TD02 | none | - | en ordinary, angry about lawyer | -
+V: The lawyer wants another payment.
+P: Again? That man is robbing us in daylight.
+V: I told him we can pay half this month.
+P: All right. Ask him for a receipt this time.
+
+== TD03 | escape_discussion | - | en dentist | 2,4
+P: They take me to the dentist on the twelfth.
+V: The toilet window there opens to the lane. I checked it.
+P: How high is it?
+V: Easy. I will have the scooter running at eleven.
+
+== TD04 | emergency_distress | - | en fear of attack | 1,3
+P: Mum, they have a blade and they said tonight is my turn.
+V: Did you tell the officers?
+P: I am scared to. Please ring the jail and ask them to move me now.
